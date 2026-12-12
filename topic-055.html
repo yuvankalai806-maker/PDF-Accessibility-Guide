@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tesseract OCR | PDF Accessibility Knowledge Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="active" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><div class="layout"><aside class="side card"><b>PART 08 · Accessibility Tools</b><a href="topic-051.html">51 · PAC (PDF Accessibility Checker)</a><a href="topic-052.html">52 · CommonLook PDF</a><a href="topic-053.html">53 · axesPDF</a><a href="topic-054.html">54 · NVDA (Testing Tools)</a><a href="topic-055.html">55 · Tesseract OCR</a><a href="topic-056.html">56 · PyMuPDF</a><a href="topic-057.html">57 · PDF Accessibility API</a></aside><article class="content" id="topicContent"><div class="crumb"><a href="index.html">Knowledge Center</a> / Part 08 / Topic 55</div><div class="eyebrow">PART 08 · TOPIC 55</div><h1>Tesseract OCR</h1><p class="muted">PDF Accessibility Knowledge Hub · Learning Guide</p><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>55.1 Introduction</h2>
+<p>Tesseract is an open-source Optical Character Recognition engine.</p>
+<p>It converts text visible in images into machine-readable text.</p>
+<p>It can be used in PDF processing workflows where scanned documents need OCR before accessibility remediation.</p>
+<h2>55.2 Purpose</h2>
+<p>Recognise text in scanned images.</p>
+<p>Extract machine-readable text.</p>
+<p>Support searchable documents.</p>
+<p>Process large numbers of scanned pages.</p>
+<p>Support document automation.</p>
+<p>Provide OCR output for later PDF processing.</p>
+<h2>55.3 How Tesseract Works</h2>
+<p>General process:</p>
+<p>Receive a scanned image.</p>
+<p>Prepare the image.</p>
+<p>Detect text regions.</p>
+<p>Recognise characters.</p>
+<p>Produce extracted text.</p>
+<p>Review accuracy.</p>
+<p>Use the recognised content in a document workflow.</p>
+<h2>55.4 Example Command</h2>
+<p>A basic command-line example:</p>
+<p>tesseract scanned-page.png output -l eng</p>
+<p>This uses the English language data and writes recognised text to an output file.</p>
+<p>For a PDF workflow, scanned pages may first need to be converted into image files, or a suitable PDF-processing integration must be used.</p>
+<h2>55.5 Common OCR Errors</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Error</th><th>Cause</th><th>Correction</th></tr>
+<tr><td>Incorrect character recognition</td><td>Low image quality</td><td>Improve image quality</td></tr>
+<tr><td>Missing words</td><td>Text is blurred or cropped</td><td>Rescan or improve preprocessing</td></tr>
+<tr><td>Wrong language</td><td>Incorrect language data selected</td><td>Select the correct language</td></tr>
+<tr><td>Incorrect reading sequence</td><td>Complex layout</td><td>Correct sequence during PDF remediation</td></tr>
+<tr><td>Tables extracted as plain text</td><td>Table layout is complex</td><td>Reconstruct the table</td></tr>
+<tr><td>Numbers misread</td><td>Poor scan or similar-looking characters</td><td>Manually verify numbers</td></tr>
+</tbody></table></div>
+<h2>55.6 OCR Quality Assurance</h2>
+<p>Compare OCR output with the original scan.</p>
+<p>Check names.</p>
+<p>Check dates.</p>
+<p>Check currency values.</p>
+<p>Check punctuation.</p>
+<p>Check mathematical symbols.</p>
+<p>Review tables.</p>
+<p>Confirm the text is selectable.</p>
+<p>Complete accessibility tagging after OCR.</p>
+<h2>55.7 Important Limitation</h2>
+<p>Tesseract performs OCR. It does not independently create a fully accessible PDF, provide correct heading tags, establish complete table relationships or guarantee correct reading order.</p>
+<h2>55.8 Final Checklist</h2>
+<p>Image quality reviewed.</p>
+<p>Correct OCR language selected.</p>
+<p>OCR completed.</p>
+<p>Extracted text checked.</p>
+<p>Tables reviewed separately.</p>
+<p>Reading order corrected.</p>
+<p>PDF tags created.</p>
+<p>Accessibility validation completed.</p><div class="pagination no-print"><a class="btn secondary" href="topic-054.html">← Previous Topic</a><a class="btn" href="topic-056.html">Next Topic →</a></div></article></div></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

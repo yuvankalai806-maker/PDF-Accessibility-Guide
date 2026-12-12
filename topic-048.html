@@ -1,0 +1,71 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Accessibility Error Detection | PDF Accessibility Knowledge Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="active" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><div class="layout"><aside class="side card"><b>PART 07 · Testing and Validation</b><a href="topic-041.html">41 · Automated Testing</a><a href="topic-042.html">42 · Manual Testing</a><a href="topic-043.html">43 · PDF/UA Validation</a><a href="topic-044.html">44 · Reading Order Testing</a><a href="topic-045.html">45 · Screen Reader Testing</a><a href="topic-046.html">46 · Color Contrast Testing</a><a href="topic-047.html">47 · OCR Testing</a><a href="topic-048.html">48 · Accessibility Error Detection</a><a href="topic-049.html">49 · Accessibility Reports</a><a href="topic-050.html">50 · Adobe Acrobat Pro</a></aside><article class="content" id="topicContent"><div class="crumb"><a href="index.html">Knowledge Center</a> / Part 07 / Topic 48</div><div class="eyebrow">PART 07 · TOPIC 48</div><h1>Accessibility Error Detection</h1><p class="muted">PDF Accessibility Knowledge Hub · Learning Guide</p><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>48.1 Introduction</h2>
+<p>Accessibility Error Detection is the process of identifying problems that prevent users with disabilities from accessing or understanding PDF content.</p>
+<p>It includes automated detection, manual inspection and assistive-technology testing.</p>
+<h2>48.2 Main Error Categories</h2>
+<ul><li>1. PDF Syntax Errors</li>
+</ul><p>Problems with the internal PDF structure or file representation.</p>
+<ul><li>2. Font Errors</li>
+</ul><p>Missing font embedding, character mapping problems or incorrect text extraction.</p>
+<ul><li>3. Embedded File Errors</li>
+</ul><p>Problems involving embedded files or attachments and their identification or access.</p>
+<ul><li>4. Natural Language Errors</li>
+</ul><p>Missing or incorrect language information.</p>
+<ul><li>5. Structure Element Errors</li>
+</ul><p>Incorrect or missing tags.</p>
+<ul><li>6. Structure Tree Errors</li>
+</ul><p>Incorrect tag hierarchy or relationships.</p>
+<ul><li>7. Role Mapping Errors</li>
+</ul><p>Incorrect mapping of custom structure elements.</p>
+<ul><li>8. Alternative Description Errors</li>
+</ul><p>Missing or unsuitable descriptions for meaningful images.</p>
+<ul><li>9. Metadata Errors</li>
+</ul><p>Missing or incorrect document properties.</p>
+<ul><li>10. Document Setting Errors</li>
+</ul><p>Incorrect document settings that affect accessibility or usability.</p>
+<h2>48.3 Error Detection Tools</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Tool</th><th>Error detection purpose</th></tr>
+<tr><td>Acrobat Pro</td><td>Accessibility Check and document inspection</td></tr>
+<tr><td>PAC</td><td>PDF/UA technical validation</td></tr>
+<tr><td>CommonLook</td><td>Structure inspection and remediation</td></tr>
+<tr><td>axesPDF</td><td>Accessibility inspection and supported remediation</td></tr>
+<tr><td>Preflight</td><td>PDF technical analysis</td></tr>
+<tr><td>NVDA</td><td>Screen reader testing</td></tr>
+<tr><td>JAWS</td><td>Screen reader testing</td></tr>
+</tbody></table></div>
+<h2>48.4 Error Detection Workflow</h2>
+<p>Receive the PDF.</p>
+<p>Check file integrity.</p>
+<p>Identify the document type.</p>
+<p>Inspect document properties.</p>
+<p>Run Acrobat Accessibility Check.</p>
+<p>Run PAC validation where appropriate.</p>
+<p>Inspect the tag tree.</p>
+<p>Check reading order.</p>
+<p>Review figures, tables and lists.</p>
+<p>Test forms and links.</p>
+<p>Test with screen readers.</p>
+<p>Create an error report.</p>
+<h2>48.5 Error Classification Example</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Error ID</th><th>Category</th><th>Description</th><th>Priority</th></tr>
+<tr><td>PDF-001</td><td>Structure</td><td>Missing tags</td><td>High</td></tr>
+<tr><td>PDF-002</td><td>Reading Order</td><td>Incorrect content sequence</td><td>High</td></tr>
+<tr><td>PDF-003</td><td>Images</td><td>Missing alt text</td><td>High</td></tr>
+<tr><td>PDF-004</td><td>Tables</td><td>Incorrect header structure</td><td>High</td></tr>
+<tr><td>PDF-005</td><td>Metadata</td><td>Missing title</td><td>Medium</td></tr>
+<tr><td>PDF-006</td><td>Language</td><td>Missing document language</td><td>High</td></tr>
+<tr><td>PDF-007</td><td>Links</td><td>Unclear link text</td><td>Medium</td></tr>
+</tbody></table></div>
+<p>Priority should reflect the actual impact, project requirements and risk, rather than being assigned automatically by the error category.</p>
+<h2>48.6 Final Checklist</h2>
+<p>PDF syntax reviewed.</p>
+<p>Fonts inspected.</p>
+<p>Embedded files reviewed where relevant.</p>
+<p>Language checked.</p>
+<p>Structure tree inspected.</p>
+<p>Role mapping checked.</p>
+<p>Alternative descriptions reviewed.</p>
+<p>Metadata inspected.</p>
+<pre>Document settings reviewed.</pre>
+<p>Error report prepared.</p><div class="pagination no-print"><a class="btn secondary" href="topic-047.html">← Previous Topic</a><a class="btn" href="topic-049.html">Next Topic →</a></div></article></div></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

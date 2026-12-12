@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Digital Signatures | PDF Accessibility Knowledge Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="active" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><div class="layout"><aside class="side card"><b>PART 12 · Advanced Topics and Documentation</b><a href="topic-081.html">81 · Complex Tables</a><a href="topic-082.html">82 · Accessible Charts and Graphs</a><a href="topic-083.html">83 · Digital Signatures</a><a href="topic-084.html">84 · PDF Metadata</a><a href="topic-085.html">85 · Accessibility Compliance</a><a href="topic-086.html">86 · PDF/UA Conformance Testing</a><a href="topic-087.html">87 · PDF Accessibility Checklist</a><a href="topic-088.html">88 · PDF Accessibility Best Practices</a><a href="topic-089.html">89 · Common Accessibility Mistakes</a><a href="topic-090.html">90 · Accessibility Audit Report</a><a href="topic-091.html">91 · Developer Documentation</a><a href="topic-092.html">92 · User Guide</a><a href="topic-093.html">93 · Testing Documentation</a><a href="topic-094.html">94 · Future of PDF Accessibility</a></aside><article class="content" id="topicContent"><div class="crumb"><a href="index.html">Knowledge Center</a> / Part 12 / Topic 83</div><div class="eyebrow">PART 12 · TOPIC 83</div><h1>Digital Signatures</h1><p class="muted">PDF Accessibility Knowledge Hub · Learning Guide</p><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>83.1 Introduction</h2>
+<p>A Digital Signature is an electronic mechanism used to authenticate a document or verify that it has not been changed after signing.</p>
+<p>PDF digital signatures are commonly used in business, banking, legal documents and official applications.</p>
+<p>Digital signature fields must be considered during PDF accessibility remediation.</p>
+<h2>83.2 Purpose</h2>
+<p>Authenticate document signing.</p>
+<p>Verify document integrity.</p>
+<p>Support electronic approval.</p>
+<p>Identify the signer.</p>
+<p>Record signature information.</p>
+<p>Support secure document workflows.</p>
+<h2>83.3 Types of Signature Methods</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Type</th><th>Description</th></tr>
+<tr><td>Digital signature</td><td>Uses digital certificate-based technology</td></tr>
+<tr><td>Electronic signature</td><td>Broad term for electronic signing methods</td></tr>
+<tr><td>Certificate-based signature</td><td>Uses a digital certificate</td></tr>
+<tr><td>Visible signature appearance</td><td>Visual representation of a signature</td></tr>
+<tr><td>Approval signature</td><td>Indicates approval</td></tr>
+<tr><td>Certification signature</td><td>Applies document certification restrictions</td></tr>
+</tbody></table></div>
+<p>These methods are not interchangeable. Their legal and technical requirements depend on the signing workflow.</p>
+<h2>83.4 How to Add a Signature Field in Acrobat</h2>
+<p>Open the PDF.</p>
+<p>Select Prepare a Form.</p>
+<p>Select the Digital Signature field.</p>
+<p>Place the field in the appropriate location.</p>
+<p>Open its properties.</p>
+<p>Provide a meaningful field name and tooltip.</p>
+<p>Save the PDF.</p>
+<p>Test the field in the intended signing application.</p>
+<h2>83.5 Accessibility Requirements</h2>
+<p>The signature field must be identifiable.</p>
+<p>The field should have a meaningful accessible name.</p>
+<p>Keyboard users should be able to reach the field where supported.</p>
+<p>Instructions must be clear.</p>
+<p>Screen readers should identify the relevant field information.</p>
+<p>Signing workflows should provide accessible feedback.</p>
+<h2>83.6 Common Errors</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Error</th><th>Correction</th></tr>
+<tr><td>Signature field has no name</td><td>Add a meaningful field name</td></tr>
+<tr><td>Missing tooltip</td><td>Add a clear description</td></tr>
+<tr><td>Field is skipped by keyboard</td><td>Correct field tab order</td></tr>
+<tr><td>Signing instructions unclear</td><td>Provide clear instructions</td></tr>
+<tr><td>Signature field is incorrectly tagged</td><td>Repair the structure</td></tr>
+<tr><td>PDF changed after signing</td><td>Follow the approved signature and certification workflow</td></tr>
+</tbody></table></div>
+<h2>83.7 Important Remediation Warning</h2>
+<p>Changing a signed PDF can invalidate a signature or affect certification permissions.</p>
+<p>Always preserve the original signed file and obtain authorisation before modifying it. Where remediation is required, use an approved workflow that preserves signature integrity or produces an appropriately documented accessible version.</p>
+<h2>83.8 Final Checklist</h2>
+<p>Signature field is identifiable.</p>
+<p>Tooltip is meaningful.</p>
+<p>Keyboard navigation is tested.</p>
+<p>Instructions are clear.</p>
+<p>Screen reader output is checked.</p>
+<p>Signature integrity is preserved.</p>
+<p>Any changes are authorised.</p><div class="pagination no-print"><a class="btn secondary" href="topic-082.html">← Previous Topic</a><a class="btn" href="topic-084.html">Next Topic →</a></div></article></div></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

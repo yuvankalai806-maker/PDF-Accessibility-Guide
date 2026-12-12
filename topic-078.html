@@ -1,0 +1,156 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Accessible PDF Forms | PDF Accessibility Knowledge Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="active" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><div class="layout"><aside class="side card"><b>PART 11 · Automation, Forms and Multilingual PDFs</b><a href="topic-071.html">71 · Automatic PDF Remediation</a><a href="topic-072.html">72 · PDF Download System</a><a href="topic-073.html">73 · PDF Report Generator</a><a href="topic-077.html">77 · Security and Privacy</a><a href="topic-078.html">78 · Accessible PDF Forms</a><a href="topic-079.html">79 · Mathematical Equations in PDFs</a><a href="topic-080.html">80 · Multilingual PDF Accessibility</a></aside><article class="content" id="topicContent"><div class="crumb"><a href="index.html">Knowledge Center</a> / Part 11 / Topic 78</div><div class="eyebrow">PART 11 · TOPIC 78</div><h1>Accessible PDF Forms</h1><p class="muted">PDF Accessibility Knowledge Hub · Learning Guide</p><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>78.1 Introduction</h2>
+<p>Accessible PDF Forms allow users to enter information, select options, submit data and complete digital documents using assistive technology.</p>
+<p>Forms must provide meaningful field names, instructions, keyboard navigation and appropriate control behaviour.</p>
+<p>A form is not accessible merely because its fields are visually aligned.</p>
+<h2>78.2 Purpose</h2>
+<p>Support independent form completion.</p>
+<p>Help screen reader users identify fields.</p>
+<p>Provide keyboard access.</p>
+<p>Explain required information.</p>
+<p>Communicate validation errors.</p>
+<p>Support accessible digital transactions.</p>
+<h2>78.3 Main PDF Form Field Types</h2>
+<p>The following are 17 useful field categories to understand when working with interactive forms.</p>
+<div class="table-wrap"><table><tbody>
+<tr><th>No.</th><th>Field type</th><th>Purpose</th></tr>
+<tr><td>1</td><td>Single-line text field</td><td>Enter short text</td></tr>
+<tr><td>2</td><td>Multiline text field</td><td>Enter longer text</td></tr>
+<tr><td>3</td><td>Comb field</td><td>Enter characters into separate boxes</td></tr>
+<tr><td>4</td><td>Password field</td><td>Enter protected information</td></tr>
+<tr><td>5</td><td>Rich text field</td><td>Enter formatted text where supported</td></tr>
+<tr><td>6</td><td>Checkbox</td><td>Select one or more options</td></tr>
+<tr><td>7</td><td>Radio button</td><td>Select one option from a group</td></tr>
+<tr><td>8</td><td>Dropdown/combobox</td><td>Select an option from a list</td></tr>
+<tr><td>9</td><td>Editable dropdown</td><td>Select or enter a value</td></tr>
+<tr><td>10</td><td>List box</td><td>Select an item from a visible list</td></tr>
+<tr><td>11</td><td>Digital signature field</td><td>Apply a digital signature</td></tr>
+<tr><td>12</td><td>Initials field</td><td>Enter initials</td></tr>
+<tr><td>13</td><td>Date field</td><td>Enter a date</td></tr>
+<tr><td>14</td><td>Time field</td><td>Enter a time</td></tr>
+<tr><td>15</td><td>Barcode field</td><td>Encode form information</td></tr>
+<tr><td>16</td><td>Image upload field</td><td>Supply an image where supported</td></tr>
+<tr><td>17</td><td>Push button</td><td>Perform an assigned action</td></tr>
+</tbody></table></div>
+<p>Actual support varies by PDF viewer and form implementation. Some field types require specialised workflows or scripts.</p>
+<h2>78.4 Form Button Actions</h2>
+<p>Acrobat supports different button actions, depending on the field configuration and application.</p>
+<h3>Examples include:</h3>
+<p>Reset a form.</p>
+<p>Submit a form.</p>
+<p>Print a document.</p>
+<p>Execute a supported menu action.</p>
+<p>Navigate to a page view.</p>
+<p>Open a web link.</p>
+<p>Open a file.</p>
+<p>Show or hide fields.</p>
+<p>Import form data.</p>
+<p>Run JavaScript.</p>
+<p>Play supported sound or media.</p>
+<p>Actions involving JavaScript, external files or media may not work consistently across PDF viewers. Test them in the intended environment.</p>
+<h2>78.5 Form Field Formatting and Calculations</h2>
+<p>Formatting options:</p>
+<p>Number.</p>
+<p>Currency.</p>
+<p>Percentage.</p>
+<p>Phone number.</p>
+<p>ZIP or PIN code.</p>
+<p>Custom input mask.</p>
+<p>Calculation options:</p>
+<p>Sum.</p>
+<p>Product.</p>
+<p>Average.</p>
+<p>Minimum.</p>
+<p>Maximum.</p>
+<p>Custom calculation scripts.</p>
+<p>Validation options:</p>
+<p>Required field checks.</p>
+<p>Numeric range checks.</p>
+<p>Custom validation.</p>
+<p>Input format checks.</p>
+<h2>78.6 Important Field Properties</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Property</th><th>Purpose</th></tr>
+<tr><td>Name</td><td>Identifies the field</td></tr>
+<tr><td>Tooltip</td><td>Provides an accessible description</td></tr>
+<tr><td>Required</td><td>Identifies mandatory input</td></tr>
+<tr><td>Read-only</td><td>Prevents editing</td></tr>
+<tr><td>Hidden</td><td>Controls field visibility</td></tr>
+<tr><td>Locked</td><td>Restricts editing of properties</td></tr>
+<tr><td>Default value</td><td>Sets initial content</td></tr>
+<tr><td>Export value</td><td>Defines submitted data</td></tr>
+<tr><td>Tab order</td><td>Controls keyboard sequence</td></tr>
+<tr><td>Appearance</td><td>Defines visual presentation</td></tr>
+</tbody></table></div>
+<h2>78.7 Acrobat Prepare Form Toolbar</h2>
+<p>Common tools include:</p>
+<div class="table-wrap"><table><tbody>
+<tr><th>Tool</th><th>Purpose</th></tr>
+<tr><td>Select Object</td><td>Select and edit objects</td></tr>
+<tr><td>Text Field</td><td>Add a text field</td></tr>
+<tr><td>Checkbox</td><td>Add a checkbox</td></tr>
+<tr><td>Radio Button</td><td>Add a radio button</td></tr>
+<tr><td>List Box</td><td>Add a list box</td></tr>
+<tr><td>Dropdown</td><td>Add a dropdown</td></tr>
+<tr><td>Button</td><td>Add an action button</td></tr>
+<tr><td>Image Field</td><td>Add a supported image field</td></tr>
+<tr><td>Date Field</td><td>Add a date field where supported</td></tr>
+<tr><td>Digital Signature</td><td>Add a signature field</td></tr>
+<tr><td>Barcode</td><td>Add a barcode field</td></tr>
+<tr><td>Keep Tool Selected</td><td>Add multiple fields without repeatedly selecting the tool</td></tr>
+<tr><td>Preview</td><td>Test form behaviour</td></tr>
+</tbody></table></div>
+<p>Tool availability depends on Acrobat version and the selected form workflow.</p>
+<h2>78.8 How to Create an Accessible Form</h2>
+<p>Open the PDF in Acrobat Pro.</p>
+<p>Select Prepare a Form.</p>
+<p>Add the required fields.</p>
+<p>Give each field a meaningful name.</p>
+<p>Add a clear tooltip.</p>
+<p>Set required fields where appropriate.</p>
+<p>Configure field formats.</p>
+<p>Configure calculations and validation where required.</p>
+<p>Set the correct tab order.</p>
+<p>Add instructions for completing the form.</p>
+<p>Test all buttons.</p>
+<p>Save the PDF.</p>
+<p>Test with keyboard navigation.</p>
+<p>Test using NVDA or JAWS.</p>
+<h2>78.9 Common Form Accessibility Errors</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Error</th><th>Reason</th><th>Remediation</th></tr>
+<tr><td>Missing field tooltip</td><td>Description not provided</td><td>Add meaningful tooltip</td></tr>
+<tr><td>Duplicate field names</td><td>Incorrect field naming</td><td>Give fields unique and meaningful names</td></tr>
+<tr><td>Incorrect tab order</td><td>Field sequence is wrong</td><td>Correct the tab order</td></tr>
+<tr><td>Required field not identified</td><td>Required property is missing</td><td>Set the required property and communicate the requirement</td></tr>
+<tr><td>Radio buttons not grouped properly</td><td>Group structure is incorrect</td><td>Correct group configuration</td></tr>
+<tr><td>Dropdown has unclear options</td><td>Option names are vague</td><td>Use descriptive option text</td></tr>
+<tr><td>Button has no meaningful label</td><td>Button caption is missing</td><td>Add a clear label</td></tr>
+<tr><td>Validation error not communicated</td><td>Form feedback is inadequate</td><td>Provide clear error instructions</td></tr>
+<tr><td>Field is read-only unexpectedly</td><td>Incorrect property setting</td><td>Review field properties</td></tr>
+<tr><td>Screen reader cannot identify field</td><td>Accessible information is missing</td><td>Correct field name, tooltip and structure</td></tr>
+</tbody></table></div>
+<h2>78.10 Testing Accessible PDF Forms</h2>
+<p>Keyboard testing</p>
+<p>Use Tab and Shift+Tab.</p>
+<p>Check every field.</p>
+<p>Activate buttons.</p>
+<p>Navigate dropdowns.</p>
+<p>Confirm logical sequence.</p>
+<p>NVDA/JAWS testing</p>
+<p>Check field names.</p>
+<p>Check field roles.</p>
+<p>Check required states.</p>
+<p>Listen to instructions.</p>
+<p>Test error announcements.</p>
+<p>Complete the form.</p>
+<h2>78.11 Final Checklist</h2>
+<p>All fields have meaningful names.</p>
+<p>Tooltips are appropriate.</p>
+<p>Required fields are identified.</p>
+<p>Radio buttons are grouped correctly.</p>
+<p>Dropdowns have meaningful options.</p>
+<p>Buttons have clear labels.</p>
+<p>Tab order is logical.</p>
+<p>Validation messages are understandable.</p>
+<p>Keyboard testing is complete.</p>
+<p>Screen reader testing is complete.</p><div class="pagination no-print"><a class="btn secondary" href="topic-077.html">← Previous Topic</a><a class="btn" href="topic-079.html">Next Topic →</a></div></article></div></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

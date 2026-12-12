@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PyMuPDF | PDF Accessibility Knowledge Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="active" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><div class="layout"><aside class="side card"><b>PART 08 · Accessibility Tools</b><a href="topic-051.html">51 · PAC (PDF Accessibility Checker)</a><a href="topic-052.html">52 · CommonLook PDF</a><a href="topic-053.html">53 · axesPDF</a><a href="topic-054.html">54 · NVDA (Testing Tools)</a><a href="topic-055.html">55 · Tesseract OCR</a><a href="topic-056.html">56 · PyMuPDF</a><a href="topic-057.html">57 · PDF Accessibility API</a></aside><article class="content" id="topicContent"><div class="crumb"><a href="index.html">Knowledge Center</a> / Part 08 / Topic 56</div><div class="eyebrow">PART 08 · TOPIC 56</div><h1>PyMuPDF</h1><p class="muted">PDF Accessibility Knowledge Hub · Learning Guide</p><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>56.1 Introduction</h2>
+<p>PyMuPDF is a Python library used to read, inspect, extract and manipulate PDF documents.</p>
+<p>It is useful for technical PDF processing, automated document analysis and accessibility-related workflows.</p>
+<p>It can extract text, inspect page information, access metadata and work with PDF objects.</p>
+<h2>56.2 Purpose</h2>
+<p>Extract PDF text.</p>
+<p>Read page dimensions.</p>
+<p>Inspect metadata.</p>
+<p>Process PDF pages.</p>
+<p>Identify document content.</p>
+<p>Support automated workflows.</p>
+<p>Assist with PDF analysis.</p>
+<h2>56.3 Installation</h2>
+<p>pip install pymupdf</p>
+<h2>56.4 Extracting PDF Text</h2>
+<p>import pymupdfdoc = pymupdf.open(&quot;sample.pdf&quot;)for page_number, page in enumerate(doc, start=1):    print(&quot;Page:&quot;, page_number)    print(page.get_text())</p>
+<h2>56.5 Extracting Metadata</h2>
+<p>import pymupdfdoc = pymupdf.open(&quot;sample.pdf&quot;)metadata = doc.metadataprint(&quot;Title:&quot;, metadata.get(&quot;title&quot;))print(&quot;Author:&quot;, metadata.get(&quot;author&quot;))print(&quot;Subject:&quot;, metadata.get(&quot;subject&quot;))print(&quot;Creator:&quot;, metadata.get(&quot;creator&quot;))</p>
+<h2>56.6 Inspecting Page Information</h2>
+<p>import pymupdfdoc = pymupdf.open(&quot;sample.pdf&quot;)for page_number, page in enumerate(doc, start=1):    print(&quot;Page:&quot;, page_number)    print(&quot;Width:&quot;, page.rect.width)    print(&quot;Height:&quot;, page.rect.height)</p>
+<h2>56.7 Common Technical Problems</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Problem</th><th>Correction</th></tr>
+<tr><td>Extracted text is out of order</td><td>Review blocks, coordinates and actual PDF structure</td></tr>
+<tr><td>Metadata missing</td><td>Inspect and update metadata</td></tr>
+<tr><td>Scanned PDF has no text</td><td>Use OCR</td></tr>
+<tr><td>Characters are incorrect</td><td>Check font mapping and text encoding</td></tr>
+<tr><td>Complex tables extracted incorrectly</td><td>Reconstruct and validate the table</td></tr>
+<tr><td>Images are missing from extraction</td><td>Inspect embedded image resources</td></tr>
+</tbody></table></div>
+<h2>56.8 Accessibility Limitations</h2>
+<p>PyMuPDF is not a complete PDF accessibility remediation or PDF/UA validation solution.</p>
+<p>Text extraction does not prove that the document has:</p>
+<p>Correct tags.</p>
+<p>Correct reading order.</p>
+<p>Meaningful alt text.</p>
+<p>Accessible tables.</p>
+<p>Accessible forms.</p>
+<p>PDF/UA conformance.</p>
+<h2>56.9 Final Checklist</h2>
+<p>PDF opened successfully.</p>
+<p>Text extraction checked.</p>
+<p>Metadata inspected.</p>
+<p>Page dimensions reviewed.</p>
+<p>OCR used where necessary.</p>
+<p>Complex content reviewed manually.</p>
+<p>Accessibility validation completed using appropriate tools.</p><div class="pagination no-print"><a class="btn secondary" href="topic-055.html">← Previous Topic</a><a class="btn" href="topic-057.html">Next Topic →</a></div></article></div></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

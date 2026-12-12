@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Automated Testing | PDF Accessibility Knowledge Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="active" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><div class="layout"><aside class="side card"><b>PART 07 · Testing and Validation</b><a href="topic-041.html">41 · Automated Testing</a><a href="topic-042.html">42 · Manual Testing</a><a href="topic-043.html">43 · PDF/UA Validation</a><a href="topic-044.html">44 · Reading Order Testing</a><a href="topic-045.html">45 · Screen Reader Testing</a><a href="topic-046.html">46 · Color Contrast Testing</a><a href="topic-047.html">47 · OCR Testing</a><a href="topic-048.html">48 · Accessibility Error Detection</a><a href="topic-049.html">49 · Accessibility Reports</a><a href="topic-050.html">50 · Adobe Acrobat Pro</a></aside><article class="content" id="topicContent"><div class="crumb"><a href="index.html">Knowledge Center</a> / Part 07 / Topic 41</div><div class="eyebrow">PART 07 · TOPIC 41</div><h1>Automated Testing</h1><p class="muted">PDF Accessibility Knowledge Hub · Learning Guide</p><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>41.1 Introduction</h2>
+<p>Automated testing uses software tools to inspect PDF documents and identify technical accessibility issues.</p>
+<p>Automated tools can examine document properties, structure, tags, fonts, metadata and other supported requirements.</p>
+<p>Automated testing is an important part of PDF accessibility quality assurance, but it cannot replace manual testing.</p>
+<h2>41.2 Purpose</h2>
+<p>Detect common technical errors.</p>
+<p>Identify missing document properties.</p>
+<p>Check supported PDF/UA requirements.</p>
+<p>Reduce repetitive manual checking.</p>
+<p>Support consistent quality assurance.</p>
+<p>Produce validation results.</p>
+<h2>41.3 Automated Testing Tools</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Tool</th><th>Main purpose</th></tr>
+<tr><td>Adobe Acrobat Pro</td><td>Accessibility checking and PDF inspection</td></tr>
+<tr><td>PAC</td><td>PDF/UA technical validation</td></tr>
+<tr><td>CommonLook PDF</td><td>Remediation and supported validation</td></tr>
+<tr><td>axesPDF</td><td>PDF accessibility remediation and validation</td></tr>
+<tr><td>Adobe Preflight</td><td>PDF technical inspection</td></tr>
+<tr><td>veraPDF</td><td>Automated validation for supported PDF/A and selected PDF/UA checks</td></tr>
+</tbody></table></div>
+<p>Always verify the standard and feature support of the installed tool version.</p>
+<h2>41.4 Automated Testing Workflow</h2>
+<p>Receive the PDF.</p>
+<p>Confirm the file opens correctly.</p>
+<p>Identify the PDF type.</p>
+<p>Run Acrobat Accessibility Check.</p>
+<p>Run PAC or another suitable validator.</p>
+<p>Review failures and warnings.</p>
+<p>Group errors by category.</p>
+<p>Identify the appropriate remediation tool.</p>
+<p>Correct the issues.</p>
+<p>Run automated testing again.</p>
+<p>Perform manual testing.</p>
+<p>Prepare the final report.</p>
+<h2>41.5 Common Automated Testing Errors</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Error</th><th>Possible cause</th><th>Remediation</th></tr>
+<tr><td>Untagged PDF</td><td>Missing structure tree</td><td>Add tags</td></tr>
+<tr><td>Missing title</td><td>Incomplete metadata</td><td>Add document title</td></tr>
+<tr><td>Missing language</td><td>Language not configured</td><td>Set language</td></tr>
+<tr><td>Missing alt text</td><td>Figure description absent</td><td>Add alt text</td></tr>
+<tr><td>Font problem</td><td>Missing embedding or character mapping</td><td>Correct source font and text representation</td></tr>
+<tr><td>Incorrect tag hierarchy</td><td>Structure was generated incorrectly</td><td>Repair the tag tree</td></tr>
+<tr><td>Table validation failure</td><td>Incorrect table structure</td><td>Correct table elements</td></tr>
+<tr><td>Role mapping failure</td><td>Custom tag mapping is missing or incorrect</td><td>Correct role mapping</td></tr>
+</tbody></table></div>
+<h2>41.6 Limitations</h2>
+<p>Automated tools cannot reliably determine whether:</p>
+<p>An image description is meaningful.</p>
+<p>The reading order preserves the intended meaning.</p>
+<p>A table is understandable.</p>
+<p>A heading accurately describes its section.</p>
+<p>A form is easy to complete.</p>
+<p>A document communicates its information clearly.</p>
+<h2>41.7 Final Checklist</h2>
+<p>Acrobat automated check completed.</p>
+<p>Appropriate PDF validator run.</p>
+<p>Errors grouped by category.</p>
+<p>Remediation completed.</p>
+<p>Automated checks repeated.</p>
+<p>Manual testing completed.</p>
+<p>Results recorded.</p><div class="pagination no-print"><a class="btn secondary" href="topic-040.html">← Previous Topic</a><a class="btn" href="topic-042.html">Next Topic →</a></div></article></div></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

@@ -1,0 +1,73 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Complex Tables | PDF Accessibility Knowledge Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="active" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><div class="layout"><aside class="side card"><b>PART 12 · Advanced Topics and Documentation</b><a href="topic-081.html">81 · Complex Tables</a><a href="topic-082.html">82 · Accessible Charts and Graphs</a><a href="topic-083.html">83 · Digital Signatures</a><a href="topic-084.html">84 · PDF Metadata</a><a href="topic-085.html">85 · Accessibility Compliance</a><a href="topic-086.html">86 · PDF/UA Conformance Testing</a><a href="topic-087.html">87 · PDF Accessibility Checklist</a><a href="topic-088.html">88 · PDF Accessibility Best Practices</a><a href="topic-089.html">89 · Common Accessibility Mistakes</a><a href="topic-090.html">90 · Accessibility Audit Report</a><a href="topic-091.html">91 · Developer Documentation</a><a href="topic-092.html">92 · User Guide</a><a href="topic-093.html">93 · Testing Documentation</a><a href="topic-094.html">94 · Future of PDF Accessibility</a></aside><article class="content" id="topicContent"><div class="crumb"><a href="index.html">Knowledge Center</a> / Part 12 / Topic 81</div><div class="eyebrow">PART 12 · TOPIC 81</div><h1>Complex Tables</h1><p class="muted">PDF Accessibility Knowledge Hub · Learning Guide</p><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>81.1 Introduction</h2>
+<p>Complex tables contain advanced structures such as multiple header rows, merged cells, grouped columns, nested headers and irregular layouts.</p>
+<p>Unlike simple tables, complex tables may require additional relationships between header cells and data cells.</p>
+<p>Incorrectly structured complex tables can make information difficult to understand for screen reader users.</p>
+<h2>81.2 Purpose</h2>
+<p>Present complex data accurately.</p>
+<p>Preserve relationships between multiple headers.</p>
+<p>Support screen reader table navigation.</p>
+<p>Maintain row and column relationships.</p>
+<p>Improve access to financial and statistical information.</p>
+<h2>81.3 Types of Complex Tables</h2>
+<p>Multiple-row header tables.</p>
+<p>Multiple-column header tables.</p>
+<p>Tables with merged cells.</p>
+<p>Tables with grouped columns.</p>
+<p>Tables with nested headings.</p>
+<p>Tables containing subtotals and totals.</p>
+<p>Tables with irregular structures.</p>
+<h2>81.4 Example of a Complex Table</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Employee</th><th>2025</th><th>2026</th></tr>
+<tr><td></td><td>Salary</td><td>Salary</td></tr>
+<tr><td>Ravi</td><td>30,000</td><td>35,000</td></tr>
+<tr><td>Priya</td><td>28,000</td><td>32,000</td></tr>
+</tbody></table></div>
+<p>A real PDF table must preserve the relationships between the employee column and the appropriate year and salary headers.</p>
+<h2>81.5 Important Table Properties</h2>
+<p>Row spans.</p>
+<p>Column spans.</p>
+<p>Header identification.</p>
+<p>Header associations.</p>
+<p>Cell order.</p>
+<p>Table structure.</p>
+<p>Table captions where appropriate.</p>
+<h2>81.6 How to Fix Complex Tables in Acrobat</h2>
+<p>Open the PDF.</p>
+<p>Open the Tags panel.</p>
+<p>Locate the Table element.</p>
+<p>Expand all TR elements.</p>
+<p>Inspect every TH and TD.</p>
+<p>Review merged cells.</p>
+<p>Correct row and column spans where applicable.</p>
+<p>Review header relationships.</p>
+<p>Use the Table Editor where supported.</p>
+<p>Save the PDF.</p>
+<p>Test with NVDA or JAWS.</p>
+<h2>81.7 Common Errors</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Error</th><th>Correction</th></tr>
+<tr><td>Multiple headers not associated correctly</td><td>Establish appropriate header relationships</td></tr>
+<tr><td>Merged cells incorrectly represented</td><td>Correct cell spans</td></tr>
+<tr><td>Incorrect row grouping</td><td>Repair TR structure</td></tr>
+<tr><td>TH cells tagged as TD</td><td>Correct header tags</td></tr>
+<tr><td>TD cells tagged as TH</td><td>Correct data tags</td></tr>
+<tr><td>Table split incorrectly</td><td>Review the table structure and pagination</td></tr>
+<tr><td>Complex data announced without context</td><td>Improve header associations and provide additional explanation</td></tr>
+</tbody></table></div>
+<h2>81.8 When to Recreate a Table</h2>
+<p>Sometimes a visually complex table is difficult to make accessible without redesign.</p>
+<p>Consider restructuring it when:</p>
+<p>Header relationships are extremely complicated.</p>
+<p>The table contains multiple unrelated data groups.</p>
+<p>Cells are merged inconsistently.</p>
+<p>Information is difficult to follow.</p>
+<p>The same information could be communicated more clearly using simpler tables.</p>
+<h2>81.9 Final Checklist</h2>
+<p>Table structure is valid.</p>
+<p>Multiple headers are identified.</p>
+<p>Header relationships are correct.</p>
+<p>Row and column spans are correct.</p>
+<p>Cell order is logical.</p>
+<p>Complex data has sufficient context.</p>
+<p>Screen reader table navigation is tested.</p><div class="pagination no-print"><a class="btn secondary" href="topic-080.html">← Previous Topic</a><a class="btn" href="topic-082.html">Next Topic →</a></div></article></div></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

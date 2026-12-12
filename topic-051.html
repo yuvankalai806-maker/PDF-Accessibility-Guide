@@ -1,0 +1,76 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PAC (PDF Accessibility Checker) | PDF Accessibility Knowledge Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="active" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><div class="layout"><aside class="side card"><b>PART 08 · Accessibility Tools</b><a href="topic-051.html">51 · PAC (PDF Accessibility Checker)</a><a href="topic-052.html">52 · CommonLook PDF</a><a href="topic-053.html">53 · axesPDF</a><a href="topic-054.html">54 · NVDA (Testing Tools)</a><a href="topic-055.html">55 · Tesseract OCR</a><a href="topic-056.html">56 · PyMuPDF</a><a href="topic-057.html">57 · PDF Accessibility API</a></aside><article class="content" id="topicContent"><div class="crumb"><a href="index.html">Knowledge Center</a> / Part 08 / Topic 51</div><div class="eyebrow">PART 08 · TOPIC 51</div><h1>PAC (PDF Accessibility Checker)</h1><p class="muted">PDF Accessibility Knowledge Hub · Learning Guide</p><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>51.1 Introduction</h2>
+<p>PAC stands for PDF Accessibility Checker.</p>
+<p>It is a specialist tool used to evaluate PDF documents against supported accessibility requirements, particularly PDF/UA-related technical requirements.</p>
+<p>PAC helps accessibility specialists identify technical problems that may not be obvious from visual inspection.</p>
+<h2>51.2 Purpose</h2>
+<p>Validate supported PDF/UA requirements.</p>
+<p>Identify technical structure errors.</p>
+<p>Inspect document properties.</p>
+<p>Review tag-related problems.</p>
+<p>Detect supported metadata and language issues.</p>
+<p>Support accessibility quality assurance.</p>
+<p>Generate validation evidence.</p>
+<h2>51.3 Main PAC Features</h2>
+<p>PAC versions may include:</p>
+<p>PDF/UA validation.</p>
+<p>Accessibility checking.</p>
+<p>Structure inspection.</p>
+<p>Screen reader-oriented preview.</p>
+<p>Technical result reports.</p>
+<p>Detailed error information.</p>
+<p>Feature names and availability depend on the PAC release.</p>
+<p>Der PDF Accessibility Checker: Stärken und Schwächen</p>
+<p>NewFormat AB - OpenFormat - PDF/UA Foundation - PDF Accessibility Checker - PAC - PAC 2021 - Accessible PDF - PDF/UA // OpenFormat // NewFormat</p>
+<p>Accessible PDFs from Word – Staffnet | ETH Zurich</p>
+<p>4</p>
+<h2>51.4 How to Validate a PDF Using PAC</h2>
+<p>Install a compatible PAC version.</p>
+<p>Open PAC.</p>
+<p>Select the PDF document.</p>
+<p>Start the supported validation.</p>
+<p>Wait for processing to complete.</p>
+<p>Review the result categories.</p>
+<p>Expand failed checks.</p>
+<p>Identify the affected PDF element.</p>
+<p>Open the PDF in Acrobat or another remediation tool.</p>
+<p>Correct the issue.</p>
+<p>Save the updated document.</p>
+<p>Run PAC again.</p>
+<h2>51.5 Common PAC Errors</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Error category</th><th>Possible issue</th><th>Remediation</th></tr>
+<tr><td>Document structure</td><td>Invalid or missing structure</td><td>Repair tag tree</td></tr>
+<tr><td>Metadata</td><td>Required information missing</td><td>Correct metadata</td></tr>
+<tr><td>Language</td><td>Language not identified</td><td>Set language</td></tr>
+<tr><td>Fonts</td><td>Text representation problem</td><td>Correct font or character mapping</td></tr>
+<tr><td>Figures</td><td>Missing alternative descriptions</td><td>Add alt text</td></tr>
+<tr><td>Tables</td><td>Incorrect table structure</td><td>Repair table elements</td></tr>
+<tr><td>Role mapping</td><td>Incorrect custom tags</td><td>Correct mappings</td></tr>
+<tr><td>Annotations</td><td>Incorrect link or annotation structure</td><td>Repair annotation relationships</td></tr>
+</tbody></table></div>
+<h2>51.6 Understanding PAC Results</h2>
+<p>Passed: The tested requirement passed.</p>
+<p>Failed: A technical problem was detected.</p>
+<p>Warning or review item: Further inspection may be necessary.</p>
+<p>Manual verification: Human judgement is required.</p>
+<p>A PAC pass does not prove that every description is meaningful or that the entire document is usable.</p>
+<h2>51.7 PAC vs Acrobat</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Feature</th><th>PAC</th><th>Acrobat Pro</th></tr>
+<tr><td>Main purpose</td><td>Specialist validation</td><td>PDF editing and remediation</td></tr>
+<tr><td>Tag inspection</td><td>Supported inspection</td><td>Detailed editing</td></tr>
+<tr><td>Reading order correction</td><td>Not its primary role</td><td>Supported remediation</td></tr>
+<tr><td>Alt text editing</td><td>Not its primary role</td><td>Supported editing</td></tr>
+<tr><td>PDF/UA validation</td><td>Supported profiles</td><td>General accessibility checking</td></tr>
+<tr><td>OCR</td><td>Not its primary role</td><td>Supported OCR</td></tr>
+<tr><td>Form editing</td><td>Not its primary role</td><td>Prepare a Form</td></tr>
+</tbody></table></div>
+<h2>51.8 Final Checklist</h2>
+<p>Correct PAC version installed.</p>
+<p>PDF selected correctly.</p>
+<p>Validation completed.</p>
+<p>Failed checks reviewed.</p>
+<p>Corrections performed in a remediation tool.</p>
+<p>PAC validation repeated.</p>
+<p>Manual testing completed.</p>
+<p>Results documented.</p><div class="pagination no-print"><a class="btn secondary" href="topic-050.html">← Previous Topic</a><a class="btn" href="topic-052.html">Next Topic →</a></div></article></div></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

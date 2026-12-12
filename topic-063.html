@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fixing Heading Structure | PDF Accessibility Knowledge Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="active" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><div class="layout"><aside class="side card"><b>PART 09 · Creation and Remediation</b><a href="topic-058.html">58 · Creating Accessible PDFs</a><a href="topic-059.html">59 · Adding PDF Tags</a><a href="topic-060.html">60 · Fixing Reading Order</a><a href="topic-061.html">61 · Adding Alt Text</a><a href="topic-062.html">62 · Fixing Table Structure</a><a href="topic-063.html">63 · Fixing Heading Structure</a><a href="topic-064.html">64 · Scanned PDF Accessibility</a><a href="topic-065.html">65 · Fixing PDF Errors</a></aside><article class="content" id="topicContent"><div class="crumb"><a href="index.html">Knowledge Center</a> / Part 09 / Topic 63</div><div class="eyebrow">PART 09 · TOPIC 63</div><h1>Fixing Heading Structure</h1><p class="muted">PDF Accessibility Knowledge Hub · Learning Guide</p><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>63.1 Introduction</h2>
+<p>Fixing Heading Structure means correcting heading tags and their hierarchy within a PDF.</p>
+<p>Headings help users understand the document&#x27;s sections and navigate to specific content.</p>
+<h2>63.2 Purpose</h2>
+<p>Create meaningful sections.</p>
+<p>Support screen reader heading navigation.</p>
+<p>Improve document organisation.</p>
+<p>Preserve content hierarchy.</p>
+<p>Support accessible navigation.</p>
+<h2>63.3 How to Fix Heading Structure</h2>
+<p>Open the PDF in Acrobat.</p>
+<p>Open the Tags panel.</p>
+<p>Find the existing heading elements.</p>
+<p>Compare the headings with the visual document.</p>
+<p>Identify incorrect heading tags.</p>
+<p>Change paragraph tags to appropriate heading tags.</p>
+<p>Correct heading levels.</p>
+<p>Review parent and child relationships.</p>
+<p>Save the PDF.</p>
+<p>Test heading navigation using NVDA or JAWS.</p>
+<h2>63.4 Common Errors</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Error</th><th>Correction</th></tr>
+<tr><td>Heading tagged as P</td><td>Change to appropriate H tag</td></tr>
+<tr><td>Heading tagged as Span</td><td>Correct its structural role</td></tr>
+<tr><td>Heading level incorrect</td><td>Assign the appropriate level</td></tr>
+<tr><td>Missing section heading</td><td>Add a heading where the document structure requires one</td></tr>
+<tr><td>Entire paragraph tagged as heading</td><td>Separate heading and paragraph</td></tr>
+<tr><td>Multiple unrelated headings grouped together</td><td>Correct tag boundaries</td></tr>
+<tr><td>Heading text missing</td><td>Review the source and tag content</td></tr>
+</tbody></table></div>
+<h2>63.5 Example</h2>
+<p>Incorrect:</p>
+<p>H1 – PDF Accessibility</p>
+<p>H3 – Introduction</p>
+<p>H2 – Testing Tools</p>
+<p>H4 – PAC</p>
+<p>Corrected hierarchy:</p>
+<p>H1 – PDF Accessibility</p>
+<pre>├── H2 – Introduction</pre>
+<pre>└── H2 – Testing Tools</pre>
+<pre>└── H3 – PAC</pre>
+<h2>63.6 Final Checklist</h2>
+<p>Main heading identified.</p>
+<p>Major sections use correct heading levels.</p>
+<p>Subsections are logically nested.</p>
+<p>Headings contain the correct text.</p>
+<p>Paragraphs are not incorrectly tagged as headings.</p>
+<p>Screen reader heading navigation is tested.</p><div class="pagination no-print"><a class="btn secondary" href="topic-062.html">← Previous Topic</a><a class="btn" href="topic-064.html">Next Topic →</a></div></article></div></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>
