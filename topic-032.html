@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NVDA | PDF Accessibility Knowledge Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="active" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><div class="layout"><aside class="side card"><b>PART 06 · Assistive Technologies</b><a href="topic-031.html">31 · Screen Readers</a><a href="topic-032.html">32 · NVDA</a><a href="topic-033.html">33 · JAWS</a><a href="topic-034.html">34 · VoiceOver</a><a href="topic-035.html">35 · TalkBack</a><a href="topic-036.html">36 · Text-to-Speech</a><a href="topic-037.html">37 · Speech Recognition</a><a href="topic-038.html">38 · Braille Displays</a><a href="topic-039.html">39 · Magnification Tools</a><a href="topic-040.html">40 · Accessibility Checker</a></aside><article class="content" id="topicContent"><div class="crumb"><a href="index.html">Knowledge Center</a> / Part 06 / Topic 32</div><div class="eyebrow">PART 06 · TOPIC 32</div><h1>NVDA</h1><p class="muted">PDF Accessibility Knowledge Hub · Learning Guide</p><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>32.1 Introduction</h2>
+<p>NVDA stands for NonVisual Desktop Access.</p>
+<p>It is a free, open-source screen reader for Microsoft Windows. It helps users access applications and documents using speech and Braille output.</p>
+<p>NVDA is widely used during PDF accessibility testing.</p>
+<h2>32.2 Purpose of NVDA in PDF Testing</h2>
+<p>Check whether PDF text is announced.</p>
+<p>Verify heading navigation.</p>
+<p>Test reading order.</p>
+<p>Check alternative text.</p>
+<p>Inspect tables.</p>
+<p>Test links and form fields.</p>
+<p>Identify problems in document structure.</p>
+<h2>32.3 Important NVDA Commands</h2>
+<p>Common commands include:</p>
+<div class="table-wrap"><table><tbody>
+<tr><th>Command</th><th>Purpose</th></tr>
+<tr><td>NVDA + N</td><td>Open NVDA menu</td></tr>
+<tr><td>NVDA + Q</td><td>Exit NVDA</td></tr>
+<tr><td>NVDA + Down Arrow</td><td>Start reading from the current position in supported contexts</td></tr>
+<tr><td>NVDA + Up Arrow</td><td>Read current line</td></tr>
+<tr><td>H</td><td>Move to next heading in supported browse mode</td></tr>
+<tr><td>Shift + H</td><td>Move to previous heading</td></tr>
+<tr><td>K</td><td>Move to next link in supported browse mode</td></tr>
+<tr><td>Shift + K</td><td>Move to previous link</td></tr>
+<tr><td>D</td><td>Move to next landmark in supported browse mode</td></tr>
+<tr><td>NVDA + F7</td><td>Open Elements List in supported contexts</td></tr>
+<tr><td>Insert</td><td>Common NVDA modifier key</td></tr>
+<tr><td>Caps Lock</td><td>Alternative NVDA modifier key when configured</td></tr>
+</tbody></table></div>
+<p>Commands may differ depending on NVDA version, keyboard layout, browse mode and the application being tested. NVDA&#x27;s own keyboard reference should be used for confirmation.</p>
+<h2>32.4 How to Test a PDF Using NVDA</h2>
+<p>Install and start NVDA.</p>
+<p>Open a PDF in a supported PDF viewer.</p>
+<p>Enable the appropriate reading mode if required.</p>
+<p>Move through the document.</p>
+<p>Listen to the heading announcements.</p>
+<p>Check paragraph reading order.</p>
+<p>Navigate links.</p>
+<p>Inspect table announcements.</p>
+<p>Check figure descriptions.</p>
+<p>Test form fields.</p>
+<p>Record the problems.</p>
+<h2>32.5 Common NVDA Testing Errors</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Problem</th><th>Possible PDF issue</th></tr>
+<tr><td>Heading not announced</td><td>Incorrect heading tag</td></tr>
+<tr><td>Image announced as graphic without useful description</td><td>Missing alt text</td></tr>
+<tr><td>Table read as unrelated text</td><td>Incorrect table structure</td></tr>
+<tr><td>Paragraph sequence confusing</td><td>Reading order problem</td></tr>
+<tr><td>Form field announced without a name</td><td>Missing accessible field description</td></tr>
+<tr><td>Language pronounced incorrectly</td><td>Incorrect language metadata</td></tr>
+<tr><td>Link destination unclear</td><td>Poor link text</td></tr>
+</tbody></table></div>
+<h2>32.6 Fixing Errors</h2>
+<p>NVDA is primarily a testing tool, not a PDF remediation editor.</p>
+<p>Use the appropriate tool to correct the PDF:</p>
+<p>Acrobat Pro for tags and document properties.</p>
+<p>CommonLook for supported advanced remediation.</p>
+<p>axesPDF for supported remediation and validation.</p>
+<p>The original authoring application for source-level problems.</p>
+<p>After correction, test the PDF again with NVDA.</p>
+<h2>32.7 Final Checklist</h2>
+<p>NVDA starts successfully.</p>
+<p>PDF content is announced.</p>
+<p>Heading navigation works.</p>
+<p>Reading sequence is meaningful.</p>
+<p>Images have appropriate descriptions.</p>
+<p>Tables are understandable.</p>
+<p>Links and forms are accessible.</p>
+<p>Test results are recorded.</p><div class="pagination no-print"><a class="btn secondary" href="topic-031.html">← Previous Topic</a><a class="btn" href="topic-033.html">Next Topic →</a></div></article></div></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

@@ -1,0 +1,93 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Artifact BMC / BDC / EMC | Advanced Learning</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="active" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><article class="content" id="topicContent"><div class="crumb"><a href="../learning-center.html">Learning Center</a> / Advanced Topic 07</div><div class="eyebrow">ADVANCED LEARNING · TOPIC 07</div><h1>Artifact BMC / BDC / EMC</h1><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>101.1 Introduction</h2>
+<p>PDF artifacts are content items that are not intended to form part of the document&#x27;s logical reading structure.</p>
+<h3>Examples may include:</h3>
+<p>Decorative borders.</p>
+<p>Background graphics.</p>
+<p>Page numbers in certain contexts.</p>
+<p>Repeating decorative elements.</p>
+<p>Running headers and footers in appropriate circumstances.</p>
+<p>Layout-only visual elements.</p>
+<p>Correct artifact marking helps prevent unnecessary content from being announced as meaningful document content by assistive technologies.</p>
+<h2>101.2 What Is an Artifact?</h2>
+<p>An artifact is a PDF content item that is not intended to be treated as ordinary semantic content in the logical structure tree.</p>
+<p>Artifact marking is used to distinguish layout or presentation content from meaningful document content.</p>
+<p>Not every header, footer, or page number should automatically be marked as an artifact. Its purpose and context must be evaluated.</p>
+<h2>101.3 What Is BMC?</h2>
+<p>BMC means Begin Marked Content.</p>
+<p>It starts a marked-content sequence with a tag name but without a property list.</p>
+<p>Simplified syntax:</p>
+<p>/Artifact BMC</p>
+<h2>101.4 What Is BDC?</h2>
+<p>BDC means Begin Marked Content with Properties.</p>
+<p>It starts a marked-content sequence and provides a property list.</p>
+<h3>Example:</h3>
+<p>/Artifact &lt;&lt; /Type /Pagination &gt;&gt; BDC</p>
+<p>This example indicates an artifact with a pagination-related subtype.</p>
+<h2>101.5 What Is EMC?</h2>
+<p>EMC means End Marked Content.</p>
+<p>It ends the marked-content sequence.</p>
+<h3>Example:</h3>
+<p>/Artifact BMC</p>
+<p>...</p>
+<p>EMC</p>
+<h2>101.6 BMC, BDC, and EMC Difference</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Operator</th><th>Full form</th><th>Purpose</th></tr>
+<tr><td>BMC</td><td>Begin Marked Content</td><td>Starts a marked-content sequence</td></tr>
+<tr><td>BDC</td><td>Begin Marked Content with Properties</td><td>Starts a sequence with properties</td></tr>
+<tr><td>EMC</td><td>End Marked Content</td><td>Ends the sequence</td></tr>
+</tbody></table></div>
+<h2>101.7 Artifact Types</h2>
+<p>Common artifact subtypes include:</p>
+<p>Pagination.</p>
+<p>Layout.</p>
+<p>Page.</p>
+<p>Background.</p>
+<p>The correct subtype depends on the nature of the content and applicable PDF requirements.</p>
+<h2>101.8 Correct Artifact Examples</h2>
+<p>A purely decorative line separating two page sections may be marked as an artifact.</p>
+<p>A background decoration that does not convey information may also be treated as an artifact.</p>
+<p>A meaningful chart, logo, or instructional icon must not be hidden as a decorative artifact if it conveys information.</p>
+<h2>101.9 Incorrect Artifact Examples</h2>
+<p>Incorrectly marking the following as artifacts may remove important information from the logical reading experience:</p>
+<p>Meaningful headings.</p>
+<p>Main body paragraphs.</p>
+<h3>Important instructions.</h3>
+<p>Informative charts.</p>
+<p>Meaningful logos.</p>
+<p>Essential page content.</p>
+<h2>101.10 Common Artifact Errors</h2>
+<p>Meaningful content marked as an artifact.</p>
+<p>Decorative content incorrectly included in the reading structure.</p>
+<p>Missing artifact marking.</p>
+<p>Incorrect artifact subtype.</p>
+<p>Incorrectly nested marked-content sequences.</p>
+<p>Unintended content excluded from assistive technology.</p>
+<h2>101.11 How to Identify Artifact Problems</h2>
+<p>Inspect the visual page.</p>
+<p>Compare it with the tag tree.</p>
+<p>Identify content not represented in the logical structure.</p>
+<p>Determine whether it is meaningful or decorative.</p>
+<p>Inspect marked-content sequences when necessary.</p>
+<p>Review artifact properties.</p>
+<p>Check reading and screen reader output.</p>
+<h2>101.12 Step-by-Step Fixing</h2>
+<p>Open the PDF in an appropriate remediation tool.</p>
+<p>Identify the affected page element.</p>
+<p>Decide whether it conveys meaningful information.</p>
+<p>If meaningful, ensure it has an appropriate semantic representation.</p>
+<p>If decorative, mark it as an artifact using a suitable workflow.</p>
+<p>Verify the artifact subtype where appropriate.</p>
+<p>Check that essential content has not been hidden.</p>
+<p>Run validation.</p>
+<p>Test with a screen reader.</p>
+<pre>Document the correction.</pre>
+<h2>101.13 Quality Assurance Checklist</h2>
+<p>Decorative content is correctly identified.</p>
+<p>Meaningful content is not hidden as an artifact.</p>
+<p>Artifact marking is correctly applied.</p>
+<p>BMC or BDC sequences are properly closed with EMC.</p>
+<h3>Important information remains available.</h3>
+<p>Screen reader output is appropriate.</p>
+<p>Validation is complete.</p>
+<div class="pagination no-print"><a class="btn secondary" href="advanced-006.html">← Previous</a><a class="btn" href="advanced-008.html">Next →</a></div></article></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

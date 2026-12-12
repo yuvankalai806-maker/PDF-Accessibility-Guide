@@ -1,0 +1,118 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Unicode Mapping and ToUnicode | Advanced Learning</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="active" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><article class="content" id="topicContent"><div class="crumb"><a href="../learning-center.html">Learning Center</a> / Advanced Topic 11</div><div class="eyebrow">ADVANCED LEARNING · TOPIC 11</div><h1>Unicode Mapping and ToUnicode</h1><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>105.1 Introduction</h2>
+<p>Unicode mapping is an important part of PDF text accessibility.</p>
+<p>A PDF may visually display characters correctly while internally storing character codes that do not map properly to their intended Unicode characters.</p>
+<p>When this happens, copying text, searching, text extraction, and screen reader output may become incorrect.</p>
+<p>The ToUnicode CMap is a mechanism used in PDF font resources to map character codes to Unicode values.</p>
+<h2>105.2 What Is Unicode?</h2>
+<p>Unicode is a universal character encoding standard designed to represent characters from many writing systems.</p>
+<p>It supports:</p>
+<p>English.</p>
+<p>Tamil.</p>
+<p>Hindi.</p>
+<p>Arabic.</p>
+<p>Chinese.</p>
+<p>Japanese.</p>
+<p>Korean.</p>
+<p>Mathematical symbols.</p>
+<p>Currency symbols.</p>
+<p>Special characters.</p>
+<p>Many other scripts.</p>
+<p>Unicode allows text to be represented consistently across compatible systems.</p>
+<h2>105.3 What Is a Character Code in PDF?</h2>
+<p>PDF content streams may use character codes to select glyphs from a font.</p>
+<p>A character code is not necessarily the same as a Unicode value.</p>
+<p>The PDF processor may need font encoding information and a ToUnicode mapping to determine the intended Unicode text.</p>
+<h2>105.4 What Is ToUnicode?</h2>
+<p>ToUnicode is a CMap associated with a PDF font that maps character codes to Unicode sequences.</p>
+<p>It helps PDF processors determine which Unicode characters correspond to the character codes used in the PDF.</p>
+<p>Simplified relationship:</p>
+<p>PDF Character Code</p>
+<p>|</p>
+<p>v</p>
+<p>Font Encoding</p>
+<p>|</p>
+<p>v</p>
+<p>ToUnicode CMap</p>
+<p>|</p>
+<p>v</p>
+<p>Unicode Character</p>
+<p>|</p>
+<p>v</p>
+<p>Text Extraction</p>
+<h2>105.5 Why ToUnicode Is Important</h2>
+<p>Correct Unicode mapping supports:</p>
+<p>Text extraction.</p>
+<p>Copy and paste.</p>
+<p>Search.</p>
+<p>Screen reader text interpretation.</p>
+<p>Multilingual document processing.</p>
+<p>Accurate document indexing.</p>
+<p>Accessible digital text.</p>
+<h2>105.6 Example of a Mapping Problem</h2>
+<p>Imagine a PDF visually displays:</p>
+<p>Accessibility</p>
+<p>But copying the text produces:</p>
+<p>A c c e s s i b i l i t y</p>
+<p>or unrelated symbols.</p>
+<p>Possible causes include incorrect character mapping, incorrect font encoding, or problems in the PDF creation process.</p>
+<p>A visually correct page does not guarantee correct text extraction.</p>
+<h2>105.7 ToUnicode CMap Concepts</h2>
+<p>A ToUnicode CMap may contain:</p>
+<p>Character code space definitions.</p>
+<p>Individual character mappings.</p>
+<p>Range mappings.</p>
+<p>Destination Unicode character sequences.</p>
+<p>The mapping must correctly represent the intended text.</p>
+<h2>105.8 Multilingual PDF Considerations</h2>
+<p>For multilingual PDFs, check:</p>
+<p>Correct character encoding.</p>
+<p>Embedded fonts where needed.</p>
+<p>Correct ToUnicode mapping.</p>
+<p>Correct document language.</p>
+<p>Appropriate language changes within content.</p>
+<p>Text extraction.</p>
+<p>Screen reader pronunciation.</p>
+<p>For Tamil and other complex scripts, correct Unicode representation and shaping behavior are particularly important.</p>
+<h2>105.9 Common Unicode Mapping Errors</h2>
+<p>Missing ToUnicode CMap.</p>
+<p>Incorrect character-to-Unicode mapping.</p>
+<p>Missing characters.</p>
+<p>Incorrect symbols after copying.</p>
+<p>Broken multilingual text.</p>
+<p>Incorrect punctuation.</p>
+<p>Mathematical symbols extracted incorrectly.</p>
+<p>Font encoding mismatch.</p>
+<p>Incorrect text extraction from subset fonts.</p>
+<h2>105.10 Step-by-Step Unicode Error Investigation</h2>
+<p>Open the PDF.</p>
+<p>Identify the text that appears incorrect.</p>
+<p>Select and copy the affected text.</p>
+<p>Paste it into a plain-text editor.</p>
+<p>Compare the extracted text with the visible text.</p>
+<p>Check the font used by the affected text.</p>
+<p>Inspect font encoding information.</p>
+<p>Inspect ToUnicode mapping where necessary.</p>
+<p>Identify whether the issue originated in the source document or PDF generation process.</p>
+<p>Correct the source text, font configuration, or PDF generation process.</p>
+<p>Regenerate or repair the PDF.</p>
+<p>Retest text extraction.</p>
+<p>Perform screen reader testing.</p>
+<p>Run accessibility validation.</p>
+<h2>105.11 How to Prevent Unicode Errors</h2>
+<p>Use fonts that support the required scripts.</p>
+<p>Use reliable PDF export settings.</p>
+<p>Verify text extraction after PDF generation.</p>
+<p>Avoid unsupported font encoding workflows.</p>
+<p>Validate multilingual documents.</p>
+<p>Test special characters and mathematical symbols.</p>
+<p>Preserve correct Unicode text in the source file.</p>
+<h2>105.12 Quality Assurance Checklist</h2>
+<p>Text displays correctly.</p>
+<p>Copy and paste produces correct characters.</p>
+<p>Search finds expected text.</p>
+<p>ToUnicode mappings are available where required.</p>
+<p>Multilingual characters are correct.</p>
+<p>Special symbols are extracted accurately.</p>
+<p>Screen reader output is understandable.</p>
+<p>No unexpected replacement characters appear.</p>
+<div class="pagination no-print"><a class="btn secondary" href="advanced-010.html">← Previous</a><a class="btn" href="advanced-012.html">Next →</a></div></article></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

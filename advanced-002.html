@@ -1,0 +1,111 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PDF Objects and Dictionaries | Advanced Learning</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="active" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><article class="content" id="topicContent"><div class="crumb"><a href="../learning-center.html">Learning Center</a> / Advanced Topic 02</div><div class="eyebrow">ADVANCED LEARNING · TOPIC 02</div><h1>PDF Objects and Dictionaries</h1><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>96.1 Introduction</h2>
+<p>PDF objects are the basic building blocks used to store document information.</p>
+<p>A PDF processor interprets these objects to understand the document&#x27;s pages, text, graphics, fonts, annotations, metadata, and logical structure.</p>
+<p>Understanding PDF objects and dictionaries is important when investigating complex accessibility problems that cannot be understood through the normal visual page view.</p>
+<h2>96.2 Meaning of PDF Objects</h2>
+<p>A PDF object is a data item stored within a PDF file.</p>
+<p>PDF supports several fundamental object types:</p>
+<p>Boolean objects.</p>
+<p>Numeric objects.</p>
+<p>String objects.</p>
+<p>Name objects.</p>
+<p>Array objects.</p>
+<p>Dictionary objects.</p>
+<p>Stream objects.</p>
+<p>Null objects.</p>
+<p>Indirect objects.</p>
+<h2>96.3 Boolean Objects</h2>
+<p>Boolean objects represent true or false values.</p>
+<h3>Example:</h3>
+<p>/Marked true</p>
+<p>This indicates that a dictionary entry named Marked has a Boolean value of true.</p>
+<h2>96.4 Numeric Objects</h2>
+<p>Numeric objects represent numbers.</p>
+<h3>Examples:</h3>
+<p>12</p>
+<p>3.14</p>
+<p>-5</p>
+<p>They may be used for page dimensions, coordinates, object values, and other numeric properties.</p>
+<h2>96.5 String Objects</h2>
+<p>Strings contain text or byte sequences.</p>
+<h3>Example:</h3>
+<p>(Accessible PDF Document)</p>
+<p>PDF strings can use different encodings. Correct Unicode handling is important for multilingual text and assistive technology.</p>
+<h2>96.6 Name Objects</h2>
+<p>Names identify dictionary keys or values.</p>
+<h3>Example:</h3>
+<p>/Type</p>
+<p>/Page</p>
+<p>/Catalog</p>
+<p>/StructTreeRoot</p>
+<p>Names begin with a forward slash.</p>
+<h2>96.7 Array Objects</h2>
+<p>Arrays contain an ordered collection of PDF objects.</p>
+<h3>Example:</h3>
+<p>[10 20 30]</p>
+<p>Arrays may contain numbers, strings, names, dictionaries, or references.</p>
+<h2>96.8 Dictionary Objects</h2>
+<p>A dictionary stores key-value pairs.</p>
+<h3>Example:</h3>
+<p>&lt;&lt;</p>
+<p>/Type /Page</p>
+<p>/Parent 2 0 R</p>
+<p>/Contents 8 0 R</p>
+<p>&gt;&gt;</p>
+<p>This simplified example represents a page dictionary.</p>
+<h2>96.9 Stream Objects</h2>
+<p>Streams store sequences of bytes, often used for:</p>
+<p>Page content.</p>
+<p>Images.</p>
+<p>Font programs.</p>
+<p>Embedded files.</p>
+<p>Compressed information.</p>
+<p>A stream generally has a dictionary describing its properties and a stream body containing the data.</p>
+<h2>96.10 Indirect Objects</h2>
+<p>An indirect object is stored with an object number and generation number.</p>
+<h3>Example:</h3>
+<h2>10 0 obj</h2>
+<p>&lt;&lt; /Type /Page &gt;&gt;</p>
+<p>endobj</p>
+<p>Other objects can refer to it using:</p>
+<h2>10 0 R</h2>
+<h2>96.11 Relationship Between PDF Objects and Accessibility</h2>
+<p>PDF accessibility depends on correct relationships among objects.</p>
+<p>For example:</p>
+<p>A page object connects a page to its content.</p>
+<p>A structure element represents semantic content.</p>
+<p>A ParentTree helps connect marked content to structure elements.</p>
+<p>An annotation object represents an interactive feature.</p>
+<p>A font object provides character information.</p>
+<p>A content stream describes text and graphical operations.</p>
+<p>An incorrect relationship can cause missing content, incorrect reading order, or inaccessible interactive elements.</p>
+<h2>96.12 Common Object and Dictionary Errors</h2>
+<p>Incorrect dictionary type.</p>
+<p>Missing required dictionary entries.</p>
+<p>Broken indirect references.</p>
+<p>Invalid object references.</p>
+<p>Incorrect stream length.</p>
+<p>Missing resource references.</p>
+<p>Incorrect page-parent relationships.</p>
+<p>Malformed annotation dictionaries.</p>
+<h2>96.13 How to Inspect and Fix</h2>
+<p>Inspect the affected PDF object.</p>
+<p>Identify its object number and generation.</p>
+<p>Review the object&#x27;s dictionary.</p>
+<p>Follow its indirect references.</p>
+<p>Identify missing or incorrect entries.</p>
+<p>Determine whether the issue originates in the source document or PDF generation process.</p>
+<p>Correct the source or use a suitable PDF processing tool.</p>
+<p>Save a corrected copy.</p>
+<p>Reopen and validate the PDF.</p>
+<p>Retest its accessibility.</p>
+<p>Do not directly edit low-level PDF objects without preserving a backup and understanding the effect on cross-references, signatures, and related objects.</p>
+<h2>96.14 Practical Example</h2>
+<p>A page dictionary may reference its content stream and parent page tree node.</p>
+<p>&lt;&lt;</p>
+<p>/Type /Page</p>
+<p>/Parent 2 0 R</p>
+<p>/Contents 8 0 R</p>
+<p>&gt;&gt;</p>
+<p>The accessibility specialist should verify that the page is connected correctly and that its content has appropriate semantic structure.</p>
+<div class="pagination no-print"><a class="btn secondary" href="advanced-001.html">← Previous</a><a class="btn" href="advanced-003.html">Next →</a></div></article></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

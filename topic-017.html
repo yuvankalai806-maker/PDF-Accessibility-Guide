@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Document Structure | PDF Accessibility Knowledge Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="active" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><div class="layout"><aside class="side card"><b>PART 04 · PDF Structure</b><a href="topic-016.html">16 · Tagged PDF</a><a href="topic-017.html">17 · Document Structure</a><a href="topic-018.html">18 · Heading Hierarchy</a><a href="topic-019.html">19 · Reading Order</a><a href="topic-020.html">20 · Alternative Text (Alt Text)</a></aside><article class="content" id="topicContent"><div class="crumb"><a href="index.html">Knowledge Center</a> / Part 04 / Topic 17</div><div class="eyebrow">PART 04 · TOPIC 17</div><h1>Document Structure</h1><p class="muted">PDF Accessibility Knowledge Hub · Learning Guide</p><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>17.1 Introduction</h2>
+<pre>Document Structure refers to the logical organisation of information within a PDF.</pre>
+<p>It defines how content elements relate to each other.</p>
+<p>A structured document allows assistive technologies to identify headings, paragraphs, lists, tables, figures and other content.</p>
+<h2>17.2 Purpose</h2>
+<p>Organise document content.</p>
+<p>Support screen reader navigation.</p>
+<p>Preserve meaningful relationships.</p>
+<p>Improve document comprehension.</p>
+<p>Support accessible navigation.</p>
+<p>Provide a foundation for PDF/UA validation.</p>
+<h2>17.3 Main Structure Components</h2>
+<pre>Document: The root structure element.</pre>
+<p>Part: Represents a major document division.</p>
+<p>Sect: Represents a general section.</p>
+<p>Div: Groups related content.</p>
+<p>Heading: Identifies section titles.</p>
+<p>Paragraph: Represents normal text.</p>
+<p>List: Groups list items.</p>
+<p>Table: Represents tabular data.</p>
+<p>Figure: Represents a meaningful image.</p>
+<h2>17.4 Example of Document Structure</h2>
+<pre>Document</pre>
+<pre>├── H1 – Company Profile</pre>
+<pre>├── P – Company introduction</pre>
+<pre>├── Sect</pre>
+<pre>│    ├── H2 – Our Services</pre>
+<pre>│    ├── P – Service description</pre>
+<pre>│    └── L</pre>
+<pre>│         ├── LI</pre>
+<pre>│         └── LI</pre>
+<pre>└── Sect</pre>
+<pre>├── H2 – Contact Information</pre>
+<pre>└── P – Contact details</pre>
+<h2>17.5 How to Inspect Document Structure</h2>
+<p>Open Acrobat Pro.</p>
+<p>Open the Tags panel.</p>
+<p>Expand the root Document tag.</p>
+<p>Review nested elements.</p>
+<p>Compare the structure with the visual content.</p>
+<p>Select tags to locate corresponding page content.</p>
+<p>Identify missing or misplaced elements.</p>
+<p>Repair the hierarchy.</p>
+<h2>17.6 Common Errors</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Error</th><th>Cause</th><th>Fix</th></tr>
+<tr><td>Missing root structure</td><td>PDF has not been properly tagged</td><td>Create a valid structure tree</td></tr>
+<tr><td>Incorrect nesting</td><td>Tags are in the wrong parent elements</td><td>Reorganise the tree</td></tr>
+<tr><td>Missing section tags</td><td>Document divisions are not represented</td><td>Add appropriate grouping where useful</td></tr>
+<tr><td>Incorrect reading sequence</td><td>Tag order does not follow the content</td><td>Reorder elements</td></tr>
+<tr><td>Empty tags</td><td>Tagging process generated unused elements</td><td>Inspect and remove inappropriate empty structure</td></tr>
+<tr><td>Content not represented</td><td>Some content was not tagged</td><td>Add the missing content</td></tr>
+</tbody></table></div>
+<h2>17.7 Testing</h2>
+<p>Inspect the entire tag tree.</p>
+<p>Check heading navigation.</p>
+<p>Verify lists and tables.</p>
+<p>Read the document using NVDA or JAWS.</p>
+<p>Check whether the content follows a logical sequence.</p>
+<h2>17.8 Final Checklist</h2>
+<p>Root structure exists.</p>
+<pre>Document elements are correctly nested.</pre>
+<p>Content relationships are meaningful.</p>
+<p>Heading hierarchy is correct.</p>
+<p>Tables and lists are structured.</p>
+<p>Reading order is logical.</p>
+<p>Screen reader output is meaningful.</p><div class="pagination no-print"><a class="btn secondary" href="topic-016.html">← Previous Topic</a><a class="btn" href="topic-018.html">Next Topic →</a></div></article></div></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

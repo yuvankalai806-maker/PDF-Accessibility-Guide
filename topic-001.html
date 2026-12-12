@@ -1,0 +1,83 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Introduction to PDF Accessibility | PDF Accessibility Knowledge Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="active" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><div class="layout"><aside class="side card"><b>PART 01 · Fundamentals</b><a href="topic-001.html">01 · Introduction to PDF Accessibility</a><a href="topic-002.html">02 · What Is PDF Accessibility?</a><a href="topic-003.html">03 · Importance of PDF Accessibility</a><a href="topic-004.html">04 · Benefits of PDF Accessibility</a><a href="topic-005.html">05 · Types of PDF Documents</a></aside><article class="content" id="topicContent"><div class="crumb"><a href="index.html">Knowledge Center</a> / Part 01 / Topic 01</div><div class="eyebrow">PART 01 · TOPIC 01</div><h1>Introduction to PDF Accessibility</h1><p class="muted">PDF Accessibility Knowledge Hub · Learning Guide</p><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>1.1 Introduction</h2>
+<p>PDF Accessibility is the process of creating, checking, and remediating PDF documents so that people with disabilities can access, understand, navigate, and interact with their information.</p>
+<p>A standard PDF may look visually correct but still contain accessibility problems. For example, a document may have headings that look bold and large but are not identified as heading tags. A screen reader may therefore read the document as ordinary paragraphs instead of presenting its heading structure.</p>
+<p>An accessible PDF provides a meaningful document structure that supports assistive technologies, keyboard navigation, and alternative ways of accessing information.</p>
+<h2>1.2 Main Purpose of PDF Accessibility</h2>
+<p>PDF accessibility helps ensure that document content is available to people who use:</p>
+<p>Screen readers such as NVDA and JAWS.</p>
+<p>Braille displays.</p>
+<p>Keyboard-only navigation.</p>
+<p>Screen magnification software.</p>
+<p>Text-to-speech applications.</p>
+<p>Speech recognition software.</p>
+<p>Other assistive technologies.</p>
+<h2>1.3 Main Components of an Accessible PDF</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Component</th><th>Purpose</th></tr>
+<tr><td>Tags</td><td>Identify document elements such as headings, paragraphs, lists and tables</td></tr>
+<tr><td>Reading Order</td><td>Defines the logical order in which content is presented</td></tr>
+<tr><td>Headings</td><td>Organise information into meaningful sections</td></tr>
+<tr><td>Alternative Text</td><td>Describes meaningful images for people who cannot see them</td></tr>
+<tr><td>Tables</td><td>Identify table headers, rows and data relationships</td></tr>
+<tr><td>Lists</td><td>Identify list items and their structure</td></tr>
+<tr><td>Bookmarks</td><td>Provide navigation shortcuts to important document sections</td></tr>
+<tr><td>Document Language</td><td>Identifies the language used by the document</td></tr>
+<tr><td>Document Title</td><td>Provides a meaningful title for the document</td></tr>
+<tr><td>Links</td><td>Provide meaningful and accessible navigation</td></tr>
+<tr><td>Form Fields</td><td>Allow users to identify, navigate and complete interactive fields</td></tr>
+<tr><td>Metadata</td><td>Provides document information such as title, author and subject</td></tr>
+</tbody></table></div>
+<h2>1.4 Tools Used in PDF Accessibility</h2>
+<p>Adobe Acrobat Pro</p>
+<p>Used for tagging, reading order correction, alternate text, document properties, form accessibility and accessibility checking.</p>
+<p>CommonLook PDF</p>
+<p>Used for detailed PDF remediation, tag structure correction, accessibility validation and reporting.</p>
+<p>PAC (PDF Accessibility Checker)</p>
+<p>Used to validate PDF accessibility requirements and identify technical issues. It is primarily a checking tool, not a complete remediation solution.</p>
+<p>NVDA Screen Reader</p>
+<p>Used to test how document content is announced and navigated by screen reader users.</p>
+<p>Other tools include axesPDF, JAWS, VoiceOver and Acrobat Preflight.</p>
+<h2>1.5 Common Accessibility Problems</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Problem</th><th>Why it happens</th><th>Remediation</th></tr>
+<tr><td>Untagged PDF</td><td>PDF was created without a proper structure tree</td><td>Add or repair PDF tags</td></tr>
+<tr><td>Incorrect reading order</td><td>Content was tagged in the wrong sequence</td><td>Correct the logical reading order</td></tr>
+<tr><td>Missing headings</td><td>Visual formatting was used instead of heading tags</td><td>Apply appropriate H1–H6 structure</td></tr>
+<tr><td>Missing alt text</td><td>Meaningful images have no alternative description</td><td>Add suitable alternative text</td></tr>
+<tr><td>Incorrect table structure</td><td>Table cells are not correctly identified</td><td>Repair TH, TR and TD relationships</td></tr>
+<tr><td>Missing document language</td><td>Language metadata was not configured</td><td>Set the document&#x27;s primary language</td></tr>
+<tr><td>Missing title</td><td>Document properties do not contain a meaningful title</td><td>Add the document title</td></tr>
+<tr><td>Unclear hyperlinks</td><td>Link text does not explain its destination</td><td>Use meaningful link text</td></tr>
+</tbody></table></div>
+<h2>1.6 Basic PDF Accessibility Workflow</h2>
+<p>Receive the PDF</p>
+<p>Check whether the document contains selectable text or scanned images.</p>
+<p>Perform an initial assessment</p>
+<p>Review document properties, page content, tags and existing accessibility issues.</p>
+<p>Perform OCR if required</p>
+<p>Convert scanned page images into searchable text and verify recognition accuracy.</p>
+<p>Create or repair tags</p>
+<p>Establish a meaningful structure for headings, paragraphs, lists, tables and figures.</p>
+<p>Correct reading order</p>
+<p>Ensure the content follows a logical reading sequence.</p>
+<p>Remediate accessibility issues</p>
+<p>Fix alternate text, tables, links, language, metadata and forms as applicable.</p>
+<p>Validate the PDF</p>
+<p>Run Acrobat checks and PAC or other suitable PDF/UA validation.</p>
+<p>Perform manual testing</p>
+<p>Test keyboard navigation and screen reader output.</p>
+<p>Prepare the final report</p>
+<pre>Document completed corrections, remaining limitations and validation results.</pre>
+<h2>1.7 Final Quality Checklist</h2>
+<p>PDF contains a meaningful tag structure.</p>
+<p>Reading order is logical.</p>
+<p>Heading hierarchy is correct.</p>
+<p>Meaningful images have appropriate alternative text.</p>
+<p>Tables have correctly identified headers and data cells.</p>
+<p>Lists are correctly structured.</p>
+<p>Links have meaningful descriptions.</p>
+<pre>Document language is configured.</pre>
+<pre>Document title is meaningful.</pre>
+<p>Bookmarks are provided where useful.</p>
+<p>Interactive forms are accessible.</p>
+<p>Automated and manual testing is completed.</p><div class="pagination no-print"><span></span><a class="btn" href="topic-002.html">Next Topic →</a></div></article></div></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

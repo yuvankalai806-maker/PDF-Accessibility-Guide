@@ -1,0 +1,97 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Marked Content and MCID | Advanced Learning</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="active" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><article class="content" id="topicContent"><div class="crumb"><a href="../learning-center.html">Learning Center</a> / Advanced Topic 06</div><div class="eyebrow">ADVANCED LEARNING · TOPIC 06</div><h1>Marked Content and MCID</h1><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>100.1 Introduction to Marked Content</h2>
+<p>Marked content is a mechanism used in PDF content streams to identify and group specific content.</p>
+<p>It can associate page content with information such as marked-content properties, identifiers, and logical structure relationships.</p>
+<p>In tagged PDFs, marked content is especially important because it connects visible page content with the logical structure tree.</p>
+<h2>100.2 Meaning of Marked Content</h2>
+<p>Marked content is a sequence of PDF content-stream operations enclosed by marked-content operators.</p>
+<p>It can identify a particular portion of a page&#x27;s content.</p>
+<p>Marked-content operators include:</p>
+<p>BMC.</p>
+<p>BDC.</p>
+<p>EMC.</p>
+<h2>100.3 What Is MCID?</h2>
+<p>MCID stands for Marked Content Identifier.</p>
+<p>It is an identifier used to distinguish marked-content sequences in a relevant content context.</p>
+<p>A structure element can refer to marked content using an MCID relationship.</p>
+<h2>100.4 Example of Marked Content</h2>
+<p>Simplified example:</p>
+<p>/P &lt;&lt; /MCID 0 &gt;&gt; BDC</p>
+<p>(Accessible document paragraph) Tj</p>
+<p>EMC</p>
+<p>Explanation:</p>
+<p>/P identifies a marked-content tag name.</p>
+<p>/MCID 0 provides a marked-content identifier.</p>
+<p>BDC begins a marked-content sequence with properties.</p>
+<p>Tj displays text.</p>
+<p>EMC ends the sequence.</p>
+<p>This example is illustrative and does not show the complete structure-tree association.</p>
+<h2>100.5 MCID and Structure Tree Relationship</h2>
+<p>A structure element may reference marked content through an MCID.</p>
+<p>The ParentTree helps connect the relevant marked content to its structure element.</p>
+<p>Concept:</p>
+<p>PDF Page</p>
+<p>|</p>
+<p>v</p>
+<p>Content Stream</p>
+<p>|</p>
+<p>v</p>
+<p>Marked Content</p>
+<p>|</p>
+<p>v</p>
+<p>MCID</p>
+<p>|</p>
+<p>v</p>
+<p>ParentTree</p>
+<p>|</p>
+<p>v</p>
+<p>Structure Element</p>
+<p>|</p>
+<p>v</p>
+<p>Paragraph / Heading / Figure</p>
+<h2>100.6 Why MCID Is Important</h2>
+<p>MCID associations help:</p>
+<p>Connect page content with logical tags.</p>
+<p>Identify specific marked-content sequences.</p>
+<p>Support tagged PDF processing.</p>
+<p>Maintain relationships between content and structure.</p>
+<p>Support accessibility interpretation.</p>
+<h2>100.7 MCID and Page Context</h2>
+<p>An MCID should not be treated as a globally unique identifier across an entire PDF.</p>
+<p>Its interpretation depends on the relevant content context and the PDF structure relationships.</p>
+<p>This is important when inspecting multi-page documents and Form XObjects.</p>
+<h2>100.8 Common MCID Errors</h2>
+<p>Duplicate or conflicting associations in the relevant context.</p>
+<p>Incorrect ParentTree mapping.</p>
+<p>Marked content not referenced by the expected structure element.</p>
+<p>Missing MCID where a structure association is expected.</p>
+<p>Content associated with an incorrect tag.</p>
+<p>Incorrect page or content-stream context.</p>
+<p>Broken references after PDF editing.</p>
+<h2>100.9 Step-by-Step MCID Troubleshooting</h2>
+<p>Identify the page with the suspected issue.</p>
+<p>Inspect its content stream.</p>
+<p>Locate marked-content sequences.</p>
+<p>Identify BDC and BMC operators.</p>
+<p>Review MCID values.</p>
+<p>Locate the associated ParentTree entry.</p>
+<p>Identify the corresponding structure element.</p>
+<p>Verify the semantic role.</p>
+<p>Check whether the content is associated with the correct page and stream context.</p>
+<p>Correct the structure or regenerate the PDF.</p>
+<p>Run validation.</p>
+<p>Test the content using assistive technology.</p>
+<h2>100.10 Practical Example</h2>
+<p>Suppose a page contains a paragraph and a heading.</p>
+<p>The heading may be associated with an H1 structure element, while the paragraph is associated with a P structure element.</p>
+<p>The specialist must verify that each marked-content sequence is associated with the intended structure element.</p>
+<p>A visually correct heading that is connected to a paragraph tag remains semantically incorrect.</p>
+<h2>100.11 Quality Assurance Checklist</h2>
+<p>Marked-content sequences are correctly formed.</p>
+<p>MCID values are correctly interpreted in context.</p>
+<p>ParentTree associations are consistent.</p>
+<p>Content is associated with the intended structure element.</p>
+<p>Heading and paragraph roles are appropriate.</p>
+<p>No unexpected missing content exists.</p>
+<p>Validation has been completed.</p>
+<p>Screen reader output has been checked.</p>
+<div class="pagination no-print"><a class="btn secondary" href="advanced-005.html">← Previous</a><a class="btn" href="advanced-007.html">Next →</a></div></article></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

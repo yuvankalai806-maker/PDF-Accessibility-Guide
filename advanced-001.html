@@ -1,0 +1,122 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PDF Internal Structure | Advanced Learning</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="active" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><article class="content" id="topicContent"><div class="crumb"><a href="../learning-center.html">Learning Center</a> / Advanced Topic 01</div><div class="eyebrow">ADVANCED LEARNING · TOPIC 01</div><h1>PDF Internal Structure</h1><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>95.1 Introduction to PDF Internal Structure</h2>
+<p>PDF (Portable Document Format) is a file format designed to preserve document appearance, layout, fonts, graphics, and content across different devices and operating systems.</p>
+<p>A PDF is not simply an image of a printed page. Internally, it contains objects, dictionaries, streams, references, page descriptions, resources, and optional structural information.</p>
+<p>Understanding PDF internal structure is essential for PDF accessibility specialists because accessibility depends on more than visual appearance. A document may look correct but still contain missing tags, incorrect reading order, missing text mappings, or incorrectly structured annotations.</p>
+<h2>95.2 Meaning of PDF Internal Structure</h2>
+<p>PDF internal structure refers to the organization of information stored inside a PDF file.</p>
+<p>It describes how the PDF stores:</p>
+<pre>Document-level information.</pre>
+<p>Page objects.</p>
+<p>Text and font resources.</p>
+<p>Images and graphics.</p>
+<p>Content streams.</p>
+<p>Annotations and interactive elements.</p>
+<p>Metadata.</p>
+<p>Tagged PDF structure.</p>
+<p>Cross-reference information.</p>
+<p>These elements work together to allow PDF viewers to display, navigate, print, and interpret a document.</p>
+<h2>95.3 Main Components of a PDF File</h2>
+<ul><li>1. PDF Header</li>
+</ul><p>The header identifies the file as a PDF and indicates its PDF version.</p>
+<h3>Example:</h3>
+<p>%PDF-1.7</p>
+<p>The version may vary depending on the PDF being created.</p>
+<ul><li>2. Body</li>
+</ul><p>The body contains PDF objects, such as:</p>
+<p>Catalog dictionary.</p>
+<p>Page tree.</p>
+<p>Page dictionaries.</p>
+<p>Font objects.</p>
+<p>Image objects.</p>
+<p>Content streams.</p>
+<p>Annotation objects.</p>
+<p>Structure-related objects.</p>
+<ul><li>3. Cross-Reference Table or Stream</li>
+</ul><p>Cross-reference information helps a PDF processor locate indirect objects within the file. Traditional PDFs use cross-reference tables; newer PDF files may use cross-reference streams.</p>
+<ul><li>4. Trailer</li>
+</ul><p>The trailer provides important references, including the document catalog and cross-reference information.</p>
+<ul><li>5. End-of-File Marker</li>
+</ul><p>The file normally ends with:</p>
+<p>%%EOF</p>
+<p>This indicates the end of the PDF file&#x27;s current structure.</p>
+<h2>95.4 PDF Object Relationships</h2>
+<p>PDF objects may reference other objects using indirect references.</p>
+<h3>Example:</h3>
+<h2>5 0 R</h2>
+<p>This means object number 5, generation number 0.</p>
+<p>A page object may reference resources, a content stream, annotations, and its parent page tree node.</p>
+<h2>95.5 Relationship Between Visual Content and Accessibility Structure</h2>
+<p>The visual layer describes what users see on the page.</p>
+<p>The logical structure describes how assistive technologies can interpret the content.</p>
+<p>For example:</p>
+<p>A large bold line may visually look like a heading.</p>
+<p>The corresponding structure element should identify it as an appropriate heading.</p>
+<p>A visually arranged list should have meaningful list structure.</p>
+<p>A table should have appropriate row and header relationships.</p>
+<p>A meaningful image should have suitable alternative text.</p>
+<p>Visual formatting alone does not create semantic PDF structure.</p>
+<h2>95.6 Tagged PDF Internal Structure</h2>
+<p>A tagged PDF may contain:</p>
+<p>StructTreeRoot.</p>
+<pre>Document structure elements.</pre>
+<p>ParentTree.</p>
+<p>RoleMap.</p>
+<p>ClassMap.</p>
+<p>Marked content references.</p>
+<p>MCID values.</p>
+<p>Alternative text entries.</p>
+<p>ActualText entries.</p>
+<p>These components connect the page&#x27;s content with its logical reading structure.</p>
+<h2>95.7 How to Inspect PDF Internal Structure</h2>
+<p>A specialist may use:</p>
+<p>Adobe Acrobat Pro.</p>
+<p>PAC 2026.</p>
+<p>CommonLook PDF.</p>
+<p>axesPDF.</p>
+<p>PDF object inspection tools.</p>
+<p>Programmatic PDF libraries.</p>
+<p>Inspection should include:</p>
+<pre>Document catalog.</pre>
+<p>Page tree.</p>
+<p>Page resources.</p>
+<p>Content streams.</p>
+<p>Structure tree.</p>
+<p>Annotations.</p>
+<p>Font mappings.</p>
+<p>Metadata.</p>
+<p>Cross-reference information.</p>
+<h2>95.8 Common PDF Internal Structure Errors</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Error</th><th>Meaning</th><th>Possible correction</th></tr>
+<tr><td>Missing structure tree</td><td>Logical tags are absent</td><td>Create or repair the tag structure</td></tr>
+<tr><td>Incorrect object reference</td><td>An object points to an invalid or unintended object</td><td>Repair the PDF using a suitable PDF processor</td></tr>
+<tr><td>Missing font resource</td><td>A page references an unavailable font resource</td><td>Correct font resources or regenerate the PDF</td></tr>
+<tr><td>Incorrect content association</td><td>Content is associated with the wrong structure element</td><td>Repair the structure tree and marked-content references</td></tr>
+<tr><td>Missing annotation structure</td><td>Interactive content is not correctly represented</td><td>Correct annotation and structure associations</td></tr>
+</tbody></table></div>
+<h2>95.9 Step-by-Step Troubleshooting</h2>
+<p>Open the PDF in a trusted PDF viewer.</p>
+<p>Confirm that the file opens without structural errors.</p>
+<p>Inspect document properties and metadata.</p>
+<p>Check whether the PDF is tagged.</p>
+<p>Inspect the tag tree.</p>
+<p>Review reading order.</p>
+<p>Inspect interactive annotations and form fields.</p>
+<p>Run an accessibility validation tool.</p>
+<p>Investigate structural warnings and errors.</p>
+<p>Correct the source or PDF structure.</p>
+<p>Revalidate the updated PDF.</p>
+<p>Perform manual and screen reader testing.</p>
+<h2>95.10 Validation and Quality Assurance</h2>
+<p>Check:</p>
+<p>Does the PDF open correctly?</p>
+<p>Is the document catalog available?</p>
+<p>Are pages connected to the page tree?</p>
+<p>Does the PDF contain a logical structure tree when required?</p>
+<p>Are tags correctly associated with page content?</p>
+<p>Are fonts and character mappings usable?</p>
+<p>Are annotations represented correctly?</p>
+<p>Is metadata accurate?</p>
+<p>Does assistive technology receive meaningful content?</p>
+<h3>Important: A structurally valid PDF is not automatically an accessible PDF. Semantic structure, reading order, text alternatives, keyboard interaction, and assistive-technology behavior must also be evaluated.</h3>
+<div class="pagination no-print"><a class="btn secondary" href="../index.html">Home</a><a class="btn" href="advanced-002.html">Next →</a></div></article></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

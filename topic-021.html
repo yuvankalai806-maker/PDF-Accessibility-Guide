@@ -1,0 +1,66 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Accessible Images | PDF Accessibility Knowledge Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="active" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><div class="layout"><aside class="side card"><b>PART 05 · Accessible Content Elements</b><a href="topic-021.html">21 · Accessible Images</a><a href="topic-022.html">22 · Accessible Tables</a><a href="topic-023.html">23 · Accessible Lists</a><a href="topic-024.html">24 · Hyperlink Accessibility</a><a href="topic-025.html">25 · Document Language</a><a href="topic-026.html">26 · Document Title</a><a href="topic-027.html">27 · PDF Bookmarks</a><a href="topic-028.html">28 · Color Contrast</a><a href="topic-029.html">29 · Font Accessibility</a><a href="topic-030.html">30 · Keyboard Navigation</a></aside><article class="content" id="topicContent"><div class="crumb"><a href="index.html">Knowledge Center</a> / Part 05 / Topic 21</div><div class="eyebrow">PART 05 · TOPIC 21</div><h1>Accessible Images</h1><p class="muted">PDF Accessibility Knowledge Hub · Learning Guide</p><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>21.1 Introduction</h2>
+<p>Images are frequently used in PDF documents to communicate information, explain concepts, display diagrams, present charts and provide visual instructions.</p>
+<p>An accessible image must be represented in a way that allows users who cannot see it to understand the information it communicates.</p>
+<p>Not every image needs alternative text. Decorative images should generally be excluded from the logical reading structure, while meaningful images need appropriate descriptions.</p>
+<h2>21.2 Types of Images in PDFs</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Image type</th><th>Example</th><th>Accessibility treatment</th></tr>
+<tr><td>Informative</td><td>Photograph explaining a process</td><td>Add alt text</td></tr>
+<tr><td>Decorative</td><td>Background decoration</td><td>Mark as artifact</td></tr>
+<tr><td>Functional</td><td>Image used as a link or button</td><td>Describe its function</td></tr>
+<tr><td>Logo</td><td>Company or organisation logo</td><td>Identify it where relevant</td></tr>
+<tr><td>Chart</td><td>Bar chart or pie chart</td><td>Describe the main information</td></tr>
+<tr><td>Diagram</td><td>Workflow or process diagram</td><td>Explain the important relationships</td></tr>
+<tr><td>Screenshot</td><td>Software interface image</td><td>Describe the relevant screen information</td></tr>
+<tr><td>Complex image</td><td>Scientific or engineering illustration</td><td>Provide a concise alternative and detailed explanation</td></tr>
+</tbody></table></div>
+<h2>21.3 Purpose of Accessible Images</h2>
+<p>Make visual information available to screen reader users.</p>
+<p>Explain charts and diagrams.</p>
+<p>Support independent understanding.</p>
+<p>Provide alternatives to visual-only instructions.</p>
+<p>Improve document usability.</p>
+<p>Support applicable WCAG and PDF/UA requirements.</p>
+<h2>21.4 How to Inspect Images in Acrobat</h2>
+<p>Open the PDF in Adobe Acrobat Pro.</p>
+<p>Open the Tags panel.</p>
+<p>Locate Figure elements.</p>
+<p>Select each Figure tag.</p>
+<p>Identify the corresponding image on the page.</p>
+<p>Check its alternate text.</p>
+<p>Decide whether it is informative, functional or decorative.</p>
+<p>Correct the tag and description.</p>
+<p>Save the PDF.</p>
+<p>Test the result using NVDA or JAWS.</p>
+<h2>21.5 How to Fix Image Errors</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Error</th><th>Cause</th><th>Remediation</th></tr>
+<tr><td>Image has no Figure tag</td><td>Image was not correctly tagged</td><td>Add an appropriate Figure structure</td></tr>
+<tr><td>Missing alt text</td><td>Description was not supplied</td><td>Add meaningful alt text</td></tr>
+<tr><td>Decorative image announced</td><td>Decorative image is included in content structure</td><td>Mark it as an artifact where appropriate</td></tr>
+<tr><td>Informative image ignored</td><td>Image was incorrectly marked as artifact</td><td>Restore its Figure structure</td></tr>
+<tr><td>Incorrect description</td><td>Description does not represent the image</td><td>Rewrite it accurately</td></tr>
+<tr><td>Chart description incomplete</td><td>Important data is omitted</td><td>Include the key trend and provide detailed data nearby</td></tr>
+<tr><td>Image split into unrelated objects</td><td>Tagging process separated the visual elements</td><td>Group the related content appropriately</td></tr>
+</tbody></table></div>
+<h2>21.6 Practical Example</h2>
+<p>Suppose a PDF contains a workflow diagram:</p>
+<pre>Document Received</pre>
+<p class="flow-arrow">↓</p>
+<p>Accessibility Testing</p>
+<p class="flow-arrow">↓</p>
+<p>PDF Remediation</p>
+<p class="flow-arrow">↓</p>
+<p>Validation</p>
+<p class="flow-arrow">↓</p>
+<p>Final Delivery</p>
+<p>A useful alternative description could be:</p>
+<p>&quot;Workflow diagram showing five stages: document receipt, accessibility testing, PDF remediation, validation and final delivery.&quot;</p>
+<p>If the sequence itself is important, provide the steps as actual text in the document as well. Alt text should not be the only place where essential detailed information appears.</p>
+<h2>21.7 Final Checklist</h2>
+<p>All meaningful images are identified.</p>
+<p>Each informative image has an appropriate Figure structure.</p>
+<p>Alt text accurately represents the image&#x27;s purpose.</p>
+<p>Decorative images are handled appropriately.</p>
+<p>Charts and diagrams have sufficient explanations.</p>
+<p>Images are announced correctly by screen readers.</p><div class="pagination no-print"><a class="btn secondary" href="topic-020.html">← Previous Topic</a><a class="btn" href="topic-022.html">Next Topic →</a></div></article></div></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

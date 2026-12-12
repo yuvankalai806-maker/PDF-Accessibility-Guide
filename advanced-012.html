@@ -1,0 +1,97 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Embedded Fonts | Advanced Learning</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="active" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><article class="content" id="topicContent"><div class="crumb"><a href="../learning-center.html">Learning Center</a> / Advanced Topic 12</div><div class="eyebrow">ADVANCED LEARNING · TOPIC 12</div><h1>Embedded Fonts</h1><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>106.1 Introduction</h2>
+<p>Fonts control how text appears in a PDF.</p>
+<p>When a PDF uses embedded fonts, the font program or relevant font information is included within the PDF file.</p>
+<p>This helps preserve the intended appearance when the document is opened on a different computer that may not have the original font installed.</p>
+<p>Embedded fonts are important for consistent document rendering, text extraction, and multilingual PDF processing.</p>
+<p>However, embedding a font alone does not make a PDF accessible.</p>
+<h2>106.2 What Is an Embedded Font?</h2>
+<p>An embedded font is a font program included in the PDF document.</p>
+<p>It allows compatible PDF viewers to display text using the embedded font information rather than depending entirely on fonts installed on the user&#x27;s device.</p>
+<h2>106.3 Types of Font Embedding</h2>
+<p>Common font embedding forms include:</p>
+<ul><li>1. Fully Embedded Font</li>
+</ul><p>The font program is included in the PDF.</p>
+<ul><li>2. Subset Embedded Font</li>
+</ul><p>Only the glyphs needed by the document are embedded.</p>
+<p>A subset font can reduce PDF file size.</p>
+<ul><li>3. Non-Embedded Font</li>
+</ul><p>The PDF refers to a font that may need to be substituted if unavailable on the user&#x27;s system.</p>
+<h2>106.4 Common PDF Font Types</h2>
+<p>PDF files may contain:</p>
+<p>Type 1 fonts.</p>
+<p>TrueType fonts.</p>
+<p>OpenType fonts.</p>
+<p>Type 3 fonts.</p>
+<p>CID fonts.</p>
+<p>Type 0 composite fonts.</p>
+<p>The exact behavior depends on the font type, encoding, and PDF viewer.</p>
+<h2>106.5 Relationship Between Fonts and PDF Accessibility</h2>
+<p>Font information can affect:</p>
+<p>Text rendering.</p>
+<p>Character extraction.</p>
+<p>Unicode mapping.</p>
+<p>Search.</p>
+<p>Copy and paste.</p>
+<p>Screen reader interpretation.</p>
+<p>Multilingual document support.</p>
+<p>A font may render correctly while the underlying character mapping remains incorrect.</p>
+<h2>106.6 Font Embedding and Unicode Mapping</h2>
+<p>Font embedding and Unicode mapping solve different problems.</p>
+<p>Font embedding helps preserve the appearance of characters.</p>
+<p>ToUnicode mapping helps identify the intended Unicode characters.</p>
+<p>A PDF may have embedded fonts but still have incorrect text extraction.</p>
+<p>Both aspects should be evaluated.</p>
+<h2>106.7 Font Inspection in Adobe Acrobat Pro</h2>
+<p>Open the PDF.</p>
+<p>Select File.</p>
+<p>Open Properties.</p>
+<p>Select the Fonts tab.</p>
+<p>Review the listed fonts.</p>
+<p>Check whether each font is Embedded or Embedded Subset.</p>
+<h3>Note the font type.</h3>
+<p>Investigate any substituted or unusual fonts.</p>
+<p>Test text selection and extraction.</p>
+<p>Check multilingual and special-character rendering.</p>
+<h2>106.8 Common Font Errors</h2>
+<p>Missing font.</p>
+<p>Incorrect font substitution.</p>
+<p>Incomplete font embedding.</p>
+<p>Unsupported font encoding.</p>
+<p>Incorrect character mapping.</p>
+<p>Missing glyphs.</p>
+<p>Broken special characters.</p>
+<p>Incorrect multilingual rendering.</p>
+<p>Unintended font changes during remediation.</p>
+<h2>106.9 Step-by-Step Font Troubleshooting</h2>
+<p>Identify the affected text.</p>
+<p>Inspect the font properties.</p>
+<p>Confirm whether the font is embedded.</p>
+<p>Check whether the font is subset embedded.</p>
+<p>Compare the displayed text with extracted text.</p>
+<p>Review ToUnicode mapping.</p>
+<p>Check whether the source file uses the correct font.</p>
+<p>Confirm that the font license permits embedding where applicable.</p>
+<p>Regenerate the PDF using suitable export settings.</p>
+<p>Recheck visual rendering.</p>
+<p>Recheck text extraction.</p>
+<p>Validate the accessibility of the document.</p>
+<h2>106.10 Font Accessibility Best Practices</h2>
+<p>Use readable fonts.</p>
+<p>Avoid unnecessarily decorative typefaces for body text.</p>
+<p>Use sufficient font size.</p>
+<p>Maintain consistent text styling.</p>
+<p>Ensure required glyphs are available.</p>
+<p>Check Unicode mapping.</p>
+<p>Test multilingual text.</p>
+<p>Avoid using images of text when actual text can be provided.</p>
+<p>Confirm that text remains selectable where expected.</p>
+<h2>106.11 Quality Assurance Checklist</h2>
+<p>Fonts display correctly.</p>
+<p>Required fonts are embedded where needed.</p>
+<p>Font substitution does not change meaning.</p>
+<p>Text extraction is correct.</p>
+<p>Unicode mapping is correct.</p>
+<p>Multilingual text displays correctly.</p>
+<p>Special characters are available.</p>
+<p>Screen reader output is correct.</p>
+<div class="pagination no-print"><a class="btn secondary" href="advanced-011.html">← Previous</a><a class="btn" href="advanced-013.html">Next →</a></div></article></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

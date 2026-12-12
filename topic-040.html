@@ -1,0 +1,127 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Accessibility Checker | PDF Accessibility Knowledge Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="active" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><div class="layout"><aside class="side card"><b>PART 06 · Assistive Technologies</b><a href="topic-031.html">31 · Screen Readers</a><a href="topic-032.html">32 · NVDA</a><a href="topic-033.html">33 · JAWS</a><a href="topic-034.html">34 · VoiceOver</a><a href="topic-035.html">35 · TalkBack</a><a href="topic-036.html">36 · Text-to-Speech</a><a href="topic-037.html">37 · Speech Recognition</a><a href="topic-038.html">38 · Braille Displays</a><a href="topic-039.html">39 · Magnification Tools</a><a href="topic-040.html">40 · Accessibility Checker</a></aside><article class="content" id="topicContent"><div class="crumb"><a href="index.html">Knowledge Center</a> / Part 06 / Topic 40</div><div class="eyebrow">PART 06 · TOPIC 40</div><h1>Accessibility Checker</h1><p class="muted">PDF Accessibility Knowledge Hub · Learning Guide</p><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>40.1 Introduction</h2>
+<p>An Accessibility Checker is a tool that examines a PDF for supported accessibility problems.</p>
+<p>It helps identify missing tags, incorrect document properties and other technical issues.</p>
+<p>An accessibility checker can reduce manual checking time, but it cannot independently prove that a document is fully accessible.</p>
+<h2>40.2 Purpose</h2>
+<p>Identify common accessibility errors.</p>
+<p>Review document structure.</p>
+<p>Check selected document properties.</p>
+<p>Detect certain tagging problems.</p>
+<p>Support remediation workflows.</p>
+<p>Generate or display validation results.</p>
+<h2>40.3 Accessibility Checker in Adobe Acrobat Pro</h2>
+<p>The Accessibility Check in Acrobat Pro is used to inspect supported accessibility properties.</p>
+<p>Depending on the version, it may examine:</p>
+<pre>Document tagging.</pre>
+<pre>Document title.</pre>
+<pre>Document language.</pre>
+<p>Alternate text.</p>
+<p>Table-related properties.</p>
+<p>List-related structure.</p>
+<p>Form-related properties.</p>
+<p>Heading-related structure.</p>
+<p>Colour contrast checks where supported.</p>
+<p>Other accessibility properties.</p>
+<p>The exact checks and result categories vary by Acrobat version and checker settings.</p>
+<h2>40.4 How to Run Accessibility Check</h2>
+<p>Open Adobe Acrobat Pro.</p>
+<p>Open the PDF.</p>
+<p>Locate the Accessibility tools.</p>
+<p>Select the Accessibility Check or Full Check command.</p>
+<p>Review the available checking options.</p>
+<p>Start the check.</p>
+<p>Wait for the results.</p>
+<p>Expand each result category.</p>
+<p>Identify failures and warnings.</p>
+<p>Open the relevant PDF element.</p>
+<p>Correct the issue.</p>
+<p>Run the check again.</p>
+<p>Using Adobe Acrobat Pro to make PDF output from design software accessible | Canvas &amp; Learning Tech Resources</p>
+<p>Como tornar PDFs acessíveis? Cuidados e compartilhamento para todos</p>
+<p>Understanding the Tags Tree and Tags Panel in Adobe Acrobat Pro | Help - Illinois State</p>
+<p>6</p>
+<h2>40.5 Understanding Accessibility Check Results</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Result</th><th>Meaning</th><th>Action</th></tr>
+<tr><td>Passed</td><td>The selected check passed</td><td>Retain the result and continue testing</td></tr>
+<tr><td>Failed</td><td>The selected check identified a problem</td><td>Investigate and remediate</td></tr>
+<tr><td>Needs Manual Check</td><td>Automated checking cannot determine the result reliably</td><td>Perform manual inspection</td></tr>
+<tr><td>Skipped</td><td>The check was not performed</td><td>Review whether it is required</td></tr>
+<tr><td>Warning</td><td>A condition needs investigation</td><td>Inspect the affected content</td></tr>
+</tbody></table></div>
+<p>The labels may differ between Acrobat versions.</p>
+<h2>40.6 Important Accessibility Checks</h2>
+<pre>Document is Tagged</pre>
+<p>Checks whether a logical structure is present.</p>
+<p>Correction: Create or repair the tag tree.</p>
+<pre>Document Language</pre>
+<p>Checks whether the document language is identified.</p>
+<p>Correction: Set the appropriate language in document properties.</p>
+<pre>Document Title</pre>
+<p>Checks whether a meaningful title is available.</p>
+<p>Correction: Add a descriptive document title.</p>
+<p>Figures Alternate Text</p>
+<p>Checks supported alternate-description properties.</p>
+<p>Correction: Add appropriate descriptions to meaningful figures.</p>
+<p>Tables</p>
+<p>Checks selected structural requirements.</p>
+<p>Correction: Inspect Table, TR, TH and TD relationships.</p>
+<p>Lists</p>
+<p>Checks selected list structure properties.</p>
+<p>Correction: Correct L, LI, Lbl and LBody relationships.</p>
+<p>Reading Order</p>
+<p>A complete reading-order assessment requires manual inspection.</p>
+<p>Correction: Review the tag order and test with a screen reader.</p>
+<p>Colour Contrast</p>
+<p>Automated checking may not cover every visual condition.</p>
+<p>Correction: Use a suitable contrast analyser and manual inspection.</p>
+<p>Forms</p>
+<p>Inspect field labels, tooltips, tab order and keyboard operation.</p>
+<p>Correction: Repair form properties and test interaction.</p>
+<h2>40.7 Common Accessibility Checker Errors and Fixes</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Error</th><th>Fix</th></tr>
+<tr><td>Document is not tagged</td><td>Add an appropriate tag structure</td></tr>
+<tr><td>Document title failed</td><td>Add a meaningful title</td></tr>
+<tr><td>Document language failed</td><td>Set the correct language</td></tr>
+<tr><td>Figure alternate text failed</td><td>Add meaningful alt text</td></tr>
+<tr><td>Table check failed</td><td>Correct table structure</td></tr>
+<tr><td>List check failed</td><td>Repair list hierarchy</td></tr>
+<tr><td>Form field description missing</td><td>Add a meaningful tooltip or accessible name</td></tr>
+<tr><td>Manual check required</td><td>Inspect the relevant content manually</td></tr>
+</tbody></table></div>
+<h2>40.8 PAC Validation After Acrobat Remediation</h2>
+<p>Save the corrected PDF.</p>
+<p>Open PAC.</p>
+<p>Select the saved PDF.</p>
+<p>Run the appropriate validation.</p>
+<p>Review technical errors.</p>
+<p>Correct any remaining issues.</p>
+<p>Run PAC again.</p>
+<p>Perform NVDA or JAWS testing.</p>
+<h2>40.9 Important Limitations</h2>
+<p>An Accessibility Checker cannot reliably determine every aspect of accessibility.</p>
+<p>For example, it may not determine:</p>
+<p>Whether alt text accurately communicates an image.</p>
+<p>Whether a reading sequence makes sense.</p>
+<p>Whether a table is understandable.</p>
+<p>Whether instructions are clear.</p>
+<p>Whether a screen reader user can complete the intended task.</p>
+<p>Whether the document&#x27;s meaning is preserved.</p>
+<p>Therefore, use automated testing, manual inspection and assistive-technology testing together.</p>
+<h2>40.10 Final Checklist</h2>
+<p>Acrobat Accessibility Check completed.</p>
+<p>All failed checks investigated.</p>
+<p>Manual checks performed.</p>
+<p>Tags inspected.</p>
+<p>Reading order tested.</p>
+<p>Images reviewed.</p>
+<p>Tables and lists checked.</p>
+<p>Forms tested.</p>
+<p>PAC validation completed where required.</p>
+<p>Screen reader testing completed.</p>
+<p>Final results documented.</p>
+<p>Progress: Topics 1–40</p>
+<h2>40 of 94 topics covered</h2>
+<p>42.6%</p>
+<p>Next section: Topics 41–50</p><div class="pagination no-print"><a class="btn secondary" href="topic-039.html">← Previous Topic</a><a class="btn" href="topic-041.html">Next Topic →</a></div></article></div></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

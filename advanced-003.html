@@ -1,0 +1,105 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Catalog and Page Tree | Advanced Learning</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="active" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><article class="content" id="topicContent"><div class="crumb"><a href="../learning-center.html">Learning Center</a> / Advanced Topic 03</div><div class="eyebrow">ADVANCED LEARNING · TOPIC 03</div><h1>Catalog and Page Tree</h1><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>97.1 Introduction to Catalog and Page Tree</h2>
+<p>The PDF Catalog and Page Tree are two important components of the internal PDF document structure.</p>
+<p>The Catalog acts as the main entry point to the PDF document. The Page Tree organizes the pages and provides a hierarchical way to access individual page objects.</p>
+<p>They are important for PDF processing, document navigation, page rendering, and structural inspection.</p>
+<h2>97.2 What Is the PDF Catalog?</h2>
+<p>The Catalog is the root-level document dictionary referenced by the PDF trailer.</p>
+<p>It commonly contains references to:</p>
+<p>Page Tree.</p>
+<pre>Document outlines (bookmarks).</pre>
+<pre>Document metadata.</pre>
+<p>Names and destinations.</p>
+<p>AcroForm information.</p>
+<p>Optional content properties.</p>
+<p>Structure Tree Root.</p>
+<p>Viewer preferences.</p>
+<p>Other document-level features.</p>
+<p>The Catalog is generally identified by:</p>
+<p>/Type /Catalog</p>
+<h2>97.3 What Is the Page Tree?</h2>
+<p>The Page Tree is a hierarchical structure that organizes the pages in a PDF.</p>
+<p>It normally contains:</p>
+<p>A root Pages node.</p>
+<p>Intermediate Pages nodes, when used.</p>
+<p>Individual Page nodes.</p>
+<p>Parent-child relationships.</p>
+<p>Page count information.</p>
+<p>A page tree allows PDF processors to locate and process document pages.</p>
+<h2>97.4 Pages Dictionary and Page Dictionary</h2>
+<p>A Pages dictionary represents a group or node in the page hierarchy.</p>
+<p>A Page dictionary represents an individual page.</p>
+<p>Simplified Pages example:</p>
+<p>&lt;&lt;</p>
+<p>/Type /Pages</p>
+<p>/Kids [5 0 R 6 0 R]</p>
+<p>/Count 2</p>
+<p>&gt;&gt;</p>
+<p>Simplified Page example:</p>
+<p>&lt;&lt;</p>
+<p>/Type /Page</p>
+<p>/Parent 2 0 R</p>
+<p>/MediaBox [0 0 612 792]</p>
+<p>/Contents 8 0 R</p>
+<p>&gt;&gt;</p>
+<p>These examples are simplified illustrations, not complete production PDF objects.</p>
+<h2>97.5 Parent and Child Relationships</h2>
+<p>The Pages node identifies its child page or Pages objects through the Kids array.</p>
+<p>Each child normally references its parent through the Parent entry.</p>
+<p>This relationship allows the PDF processor to navigate the page hierarchy.</p>
+<h2>97.6 Relationship Between Catalog and PDF Accessibility</h2>
+<p>The Catalog may reference the structure tree through StructTreeRoot.</p>
+<p>For tagged PDFs, this is an important connection between the document-level PDF structure and the logical reading structure.</p>
+<p>The Catalog may also contain references to:</p>
+<p>Outlines.</p>
+<p>AcroForm.</p>
+<p>Metadata.</p>
+<p>Names and destinations.</p>
+<p>Viewer preferences.</p>
+<p>These features can influence document navigation and interactive behavior.</p>
+<h2>97.7 Catalog and Page Tree Inspection</h2>
+<p>Use a PDF inspection tool or suitable PDF library to inspect:</p>
+<p>The trailer&#x27;s Root reference.</p>
+<p>The Catalog dictionary.</p>
+<p>The Pages reference.</p>
+<p>The root Pages node.</p>
+<p>The Kids array.</p>
+<p>Individual Page dictionaries.</p>
+<p>Parent relationships.</p>
+<p>Page count information.</p>
+<p>Structure tree reference.</p>
+<pre>Document outline reference.</pre>
+<h2>97.8 Common Errors</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Error</th><th>Explanation</th><th>Investigation</th></tr>
+<tr><td>Missing Catalog reference</td><td>Trailer cannot correctly identify the document root</td><td>Inspect trailer and root object</td></tr>
+<tr><td>Missing Pages reference</td><td>Catalog does not correctly reference the page hierarchy</td><td>Inspect Catalog dictionary</td></tr>
+<tr><td>Incorrect page count</td><td>Count does not match the page hierarchy</td><td>Inspect Pages nodes and Kids arrays</td></tr>
+<tr><td>Broken Parent reference</td><td>Page does not correctly identify its parent</td><td>Inspect the Page dictionary</td></tr>
+<tr><td>Incorrect Kids array</td><td>Page hierarchy contains missing or unintended references</td><td>Inspect child references</td></tr>
+<tr><td>Missing StructTreeRoot reference</td><td>Tagged document structure may not be connected correctly</td><td>Inspect Catalog and tagged PDF structure</td></tr>
+</tbody></table></div>
+<h2>97.9 Step-by-Step Troubleshooting</h2>
+<p>Open the PDF in a PDF viewer.</p>
+<p>Confirm that all expected pages are displayed.</p>
+<p>Inspect the PDF trailer.</p>
+<p>Identify the Catalog object.</p>
+<p>Review the Catalog dictionary.</p>
+<p>Locate the Pages reference.</p>
+<p>Inspect the root Pages object.</p>
+<p>Review Kids and Count entries.</p>
+<p>Verify individual Page objects.</p>
+<p>Check parent-child relationships.</p>
+<p>Inspect the structure tree reference.</p>
+<p>Repair the PDF using an appropriate PDF processor.</p>
+<p>Reopen and validate the corrected document.</p>
+<h2>97.10 Quality Assurance Checklist</h2>
+<p>Catalog is accessible through the document trailer.</p>
+<p>Catalog contains the expected document references.</p>
+<p>Page Tree is correctly referenced.</p>
+<p>Page count is consistent.</p>
+<p>Individual pages are connected to the hierarchy.</p>
+<p>Parent-child relationships are correct.</p>
+<p>Structure tree is referenced when applicable.</p>
+<p>Bookmarks and destinations work.</p>
+<p>All pages render correctly.</p>
+<div class="pagination no-print"><a class="btn secondary" href="advanced-002.html">← Previous</a><a class="btn" href="advanced-004.html">Next →</a></div></article></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

@@ -1,0 +1,215 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PDF/UA-1 Standard | PDF Accessibility Knowledge Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="active" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><div class="layout"><aside class="side card"><b>PART 02 · Standards and Guidelines</b><a href="topic-006.html">06 · Accessible PDF vs Normal PDF</a><a href="topic-007.html">07 · PDF Accessibility Principles</a><a href="topic-008.html">08 · Who Needs PDF Accessibility?</a><a href="topic-009.html">09 · WCAG 2.2 Guidelines</a><a href="topic-010.html">10 · PDF/UA-1 Standard</a></aside><article class="content" id="topicContent"><div class="crumb"><a href="index.html">Knowledge Center</a> / Part 02 / Topic 10</div><div class="eyebrow">PART 02 · TOPIC 10</div><h1>PDF/UA-1 Standard</h1><p class="muted">PDF Accessibility Knowledge Hub · Learning Guide</p><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>10.1 Introduction</h2>
+<p>PDF/UA stands for Portable Document Format / Universal Accessibility.</p>
+<p>PDF/UA-1 is an international standard for accessible PDF documents.</p>
+<p>It is defined by ISO 14289-1 and is based on PDF 1.7.</p>
+<p>PDF/UA provides technical requirements for creating and validating PDF documents so that their structure and content can be interpreted by assistive technology.</p>
+<p>It focuses on how information is represented within the PDF rather than simply how the document looks visually.</p>
+<h2>10.2 Main Purpose of PDF/UA-1</h2>
+<p>PDF/UA-1 aims to ensure that PDF documents contain appropriate accessibility information.</p>
+<p>Its main objectives include:</p>
+<p>Supporting assistive technology.</p>
+<p>Providing meaningful document structure.</p>
+<p>Ensuring appropriate text representation.</p>
+<p>Supporting accessible tables and lists.</p>
+<p>Providing alternative descriptions for non-text content.</p>
+<p>Supporting correct document language information.</p>
+<p>Defining technical requirements for accessible PDF files.</p>
+<h2>10.3 PDF/UA-1 Technical Foundation</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Item</th><th>Description</th></tr>
+<tr><td>Standard</td><td>ISO 14289-1</td></tr>
+<tr><td>PDF foundation</td><td>PDF 1.7</td></tr>
+<tr><td>Main purpose</td><td>Accessible PDF document requirements</td></tr>
+<tr><td>Structure</td><td>Requires appropriate logical structure</td></tr>
+<tr><td>Text</td><td>Requires suitable text representation</td></tr>
+<tr><td>Images</td><td>Requires appropriate treatment of non-text content</td></tr>
+<tr><td>Language</td><td>Requires relevant language information</td></tr>
+<tr><td>Validation</td><td>Requires checking against applicable PDF/UA requirements</td></tr>
+</tbody></table></div>
+<h2>10.4 Important PDF/UA-1 Requirements</h2>
+<ul><li>1. Tagged PDF Structure</li>
+</ul><p>A PDF/UA-1 document needs an appropriate logical structure.</p>
+<h3>Examples of common structural elements:</h3>
+<div class="table-wrap"><table><tbody>
+<tr><th>Tag</th><th>Purpose</th></tr>
+<tr><td>Document</td><td>Root document element</td></tr>
+<tr><td>Part</td><td>Major document section</td></tr>
+<tr><td>Sect</td><td>General section</td></tr>
+<tr><td>H</td><td>Heading</td></tr>
+<tr><td>H1–H6</td><td>Heading levels</td></tr>
+<tr><td>P</td><td>Paragraph</td></tr>
+<tr><td>L</td><td>List</td></tr>
+<tr><td>LI</td><td>List item</td></tr>
+<tr><td>Lbl</td><td>List label</td></tr>
+<tr><td>LBody</td><td>List body</td></tr>
+<tr><td>Table</td><td>Table</td></tr>
+<tr><td>TR</td><td>Table row</td></tr>
+<tr><td>TH</td><td>Table header</td></tr>
+<tr><td>TD</td><td>Table data cell</td></tr>
+<tr><td>Figure</td><td>Figure or image</td></tr>
+<tr><td>Formula</td><td>Mathematical formula</td></tr>
+<tr><td>Link</td><td>Hyperlink structure</td></tr>
+<tr><td>Form</td><td>Form structure</td></tr>
+<tr><td>Artifact</td><td>Content excluded from the logical structure</td></tr>
+</tbody></table></div>
+<p>The appropriate structure depends on the document content. Not every PDF requires every tag.</p>
+<ul><li>2. Correct Reading Order</li>
+</ul><p>The logical sequence of content must be appropriate.</p>
+<h3>Example:</h3>
+<p>H1 – Introduction</p>
+<p>P – Introduction paragraph</p>
+<p>H2 – Background</p>
+<p>P – Background paragraph</p>
+<p>H2 – Results</p>
+<p>Table – Results data</p>
+<p>A document with visually correct pages but incorrect tag order may still be inaccessible.</p>
+<ul><li>3. Alternative Text</li>
+</ul><p>Meaningful images must have appropriate text alternatives.</p>
+<h3>Example:</h3>
+<p>Image: A bar chart comparing sales over three years.</p>
+<p>Alternative text: &quot;Bar chart showing annual sales increasing from 2023 to 2025.&quot;</p>
+<p>The description should communicate the image&#x27;s purpose and important information. Complex charts may need additional explanation in the document.</p>
+<ul><li>4. Table Structure</li>
+</ul><p>Tables should be represented using appropriate structural tags.</p>
+<h3>Example:</h3>
+<p>Table</p>
+<pre>├── TR</pre>
+<pre>│    ├── TH – Employee</pre>
+<pre>│    └── TH – Department</pre>
+<pre>└── TR</pre>
+<pre>├── TD – Ravi</pre>
+<pre>└── TD – Finance</pre>
+<p>For complex tables, additional header relationships may be necessary.</p>
+<ul><li>5. Document Language</li>
+</ul><p>The document&#x27;s primary natural language should be identified.</p>
+<p>Where content changes language, appropriate language identification should be used where required.</p>
+<ul><li>6. Document Title</li>
+</ul><p>The PDF should have a meaningful document title.</p>
+<p>The title should identify the document rather than simply displaying a filename.</p>
+<ul><li>7. Unicode and Text Representation</li>
+</ul><p>Text must be represented so that it can be correctly extracted and interpreted.</p>
+<p>Incorrect character mapping can cause screen readers to announce the wrong characters.</p>
+<ul><li>8. Links and Annotations</li>
+</ul><p>Links and interactive annotations must be appropriately represented and accessible.</p>
+<p>Users should be able to identify their purpose and operate them using supported interaction methods.</p>
+<h2>10.5 How to Check PDF/UA-1 Using Adobe Acrobat Pro</h2>
+<h3>Step 1 – Open the PDF</h3>
+<p>Open the PDF in Adobe Acrobat Pro.</p>
+<h3>Step 2 – Inspect the Tags Panel</h3>
+<p>Open the Tags panel.</p>
+<p>Expand the document structure.</p>
+<p>Review the tag hierarchy.</p>
+<p>Identify missing or incorrectly assigned tags.</p>
+<p>Inspect tables, lists, figures and links.</p>
+<h3>Step 3 – Inspect Document Properties</h3>
+<p>Open Document Properties.</p>
+<p>Review the document title.</p>
+<p>Check the primary language.</p>
+<p>Review other relevant metadata.</p>
+<h3>Step 4 – Review Reading Order</h3>
+<p>Open the Reading Order tools.</p>
+<p>Inspect the page sequence.</p>
+<p>Check headings and paragraphs.</p>
+<p>Inspect tables and figures.</p>
+<p>Correct any logical sequence errors.</p>
+<h3>Step 5 – Review Figures and Tables</h3>
+<p>Confirm meaningful figures have alternative text.</p>
+<p>Confirm decorative content is appropriately treated as artifacts.</p>
+<p>Check table rows and cells.</p>
+<p>Check header identification.</p>
+<p>Verify complex table relationships.</p>
+<h3>Step 6 – Validate</h3>
+<p>Run the relevant accessibility checks and a PDF/UA validation tool.</p>
+<p>Do not treat Acrobat&#x27;s general Accessibility Check as a complete PDF/UA conformance determination.</p>
+<h2>10.6 PDF/UA-1 Validation Using PAC</h2>
+<p>PAC is commonly used to inspect technical PDF/UA requirements.</p>
+<p>Step-by-Step Process</p>
+<p>Open PAC.</p>
+<p>Select the PDF document.</p>
+<p>Start the PDF/UA validation.</p>
+<p>Wait for the results.</p>
+<p>Review the validation categories.</p>
+<p>Expand failed checks.</p>
+<p>Identify the affected PDF structure or property.</p>
+<p>Correct the issue in Acrobat, CommonLook or another appropriate tool.</p>
+<p>Save the corrected PDF.</p>
+<p>Run PAC again.</p>
+<p>Review the new results.</p>
+<p>Perform manual testing.</p>
+<h3>Important Validation Categories</h3>
+<div class="table-wrap"><table><tbody>
+<tr><th>Category</th><th>What to inspect</th></tr>
+<tr><td>PDF structure</td><td>Document structure and required entries</td></tr>
+<tr><td>Tags</td><td>Logical structure and tag hierarchy</td></tr>
+<tr><td>Fonts</td><td>Font embedding and text representation</td></tr>
+<tr><td>Unicode</td><td>Character mapping and text extraction</td></tr>
+<tr><td>Metadata</td><td>Document properties and required information</td></tr>
+<tr><td>Language</td><td>Natural language identification</td></tr>
+<tr><td>Figures</td><td>Alternative descriptions</td></tr>
+<tr><td>Tables</td><td>Correct table structure</td></tr>
+<tr><td>Annotations</td><td>Appropriate annotation and link representation</td></tr>
+<tr><td>Role mapping</td><td>Correct mapping of custom structure types</td></tr>
+</tbody></table></div>
+<p>The exact checks and wording depend on the PAC version.</p>
+<h2>10.7 Common PDF/UA-1 Errors and How to Fix Them</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Error</th><th>Possible cause</th><th>Remediation</th></tr>
+<tr><td>Document is not tagged</td><td>No logical structure tree</td><td>Create appropriate tags</td></tr>
+<tr><td>Missing document language</td><td>Language not configured</td><td>Set primary language</td></tr>
+<tr><td>Missing title</td><td>Title metadata is incomplete</td><td>Add a meaningful title</td></tr>
+<tr><td>Figure without alternate text</td><td>Description is missing</td><td>Add appropriate alt text</td></tr>
+<tr><td>Incorrect tag nesting</td><td>Structure was created incorrectly</td><td>Repair the tag hierarchy</td></tr>
+<tr><td>Incorrect role mapping</td><td>Custom tags are not properly mapped</td><td>Correct role mapping</td></tr>
+<tr><td>Unicode mapping issue</td><td>Character mapping is incorrect or missing</td><td>Correct the source text, encoding or font mapping</td></tr>
+<tr><td>Incorrect table structure</td><td>Rows and cells are incorrectly represented</td><td>Repair the table hierarchy</td></tr>
+<tr><td>Invalid annotation structure</td><td>Link or annotation is incorrectly represented</td><td>Correct the annotation and its associated structure</td></tr>
+<tr><td>Incorrect reading order</td><td>Structure sequence is wrong</td><td>Repair logical reading order</td></tr>
+</tbody></table></div>
+<h2>10.8 PDF/UA-1 Remediation Using CommonLook PDF</h2>
+<p>CommonLook PDF can support advanced PDF remediation workflows, depending on the product version and available modules.</p>
+<p>Typical activities include:</p>
+<p>Open the PDF.</p>
+<p>Inspect document structure.</p>
+<p>Review the tag tree.</p>
+<p>Correct heading tags.</p>
+<p>Repair paragraph and list structure.</p>
+<p>Correct table structure.</p>
+<p>Review figures and alternate descriptions.</p>
+<p>Check document language and metadata.</p>
+<p>Inspect links and annotations.</p>
+<p>Run supported validation.</p>
+<p>Export or save the remediated PDF.</p>
+<p>Revalidate using PAC or another suitable validator.</p>
+<p>Always confirm the exact feature availability and menu names in the installed CommonLook version.</p>
+<h2>10.9 PDF/UA-1 vs WCAG 2.2</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Feature</th><th>PDF/UA-1</th><th>WCAG 2.2</th></tr>
+<tr><td>Main focus</td><td>Technical accessibility of PDF files</td><td>Accessibility of digital content</td></tr>
+<tr><td>Standard type</td><td>ISO standard</td><td>W3C Recommendation</td></tr>
+<tr><td>Structure</td><td>PDF structure requirements</td><td>Content accessibility requirements</td></tr>
+<tr><td>Images</td><td>Non-text content requirements</td><td>Text alternatives</td></tr>
+<tr><td>Keyboard</td><td>Relevant PDF interaction requirements</td><td>Keyboard accessibility criteria</td></tr>
+<tr><td>Tables</td><td>PDF structure and relationships</td><td>Information and relationship requirements</td></tr>
+<tr><td>Conformance</td><td>PDF/UA-1 conformance</td><td>WCAG conformance levels</td></tr>
+<tr><td>Application</td><td>PDF documents</td><td>Web and other digital content, where applicable</td></tr>
+</tbody></table></div>
+<p>PDF/UA and WCAG are complementary. A project may require both, but conformance to one does not automatically prove conformance to the other.</p>
+<h2>10.10 Final PDF/UA-1 Checklist</h2>
+<p>PDF has an appropriate logical structure.</p>
+<p>Tags are correctly assigned.</p>
+<p>Tag hierarchy is meaningful.</p>
+<p>Reading order is logical.</p>
+<p>Figures have appropriate alternative descriptions.</p>
+<p>Tables are properly structured.</p>
+<p>Lists are correctly tagged.</p>
+<p>Links and annotations are accessible.</p>
+<pre>Document language is identified.</pre>
+<pre>Document title is meaningful.</pre>
+<p>Text extraction and Unicode representation are checked.</p>
+<p>Role mapping is reviewed.</p>
+<p>PDF/UA validation is performed.</p>
+<p>Manual assistive-technology testing is completed.</p>
+<p>Progress: Topics 1–10</p>
+<h2>10 of 94 topics covered</h2>
+<p>10.6%</p>
+<p>Next section: Topics 11–15</p><div class="pagination no-print"><a class="btn secondary" href="topic-009.html">← Previous Topic</a><a class="btn" href="topic-011.html">Next Topic →</a></div></article></div></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

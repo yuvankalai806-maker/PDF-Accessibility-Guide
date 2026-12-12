@@ -1,0 +1,108 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>XMP Metadata | Advanced Learning</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="active" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><article class="content" id="topicContent"><div class="crumb"><a href="../learning-center.html">Learning Center</a> / Advanced Topic 09</div><div class="eyebrow">ADVANCED LEARNING · TOPIC 09</div><h1>XMP Metadata</h1><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>103.1 Introduction</h2>
+<p>XMP stands for Extensible Metadata Platform.</p>
+<p>It is a metadata framework used to store descriptive and administrative information inside digital documents, including PDF files.</p>
+<p>XMP metadata helps identify, describe, organize, manage, and exchange information about a PDF.</p>
+<p>It is important for document management and can support accessibility workflows by helping maintain accurate document information.</p>
+<h2>103.2 Meaning of XMP Metadata</h2>
+<p>XMP metadata is structured information embedded in a document.</p>
+<p>It can contain:</p>
+<pre>Document title.</pre>
+<p>Author.</p>
+<p>Description.</p>
+<p>Subject.</p>
+<p>Keywords.</p>
+<p>Creation date.</p>
+<p>Modification date.</p>
+<p>Creator application.</p>
+<p>Producer application.</p>
+<p>Copyright information.</p>
+<p>Language-related information where represented by appropriate metadata properties.</p>
+<h2>103.3 XMP and PDF Metadata</h2>
+<p>PDF documents can contain metadata in an XMP metadata stream.</p>
+<p>The Catalog may reference this stream through a Metadata entry.</p>
+<p>Simplified example:</p>
+<p>/Metadata 12 0 R</p>
+<p>This is an illustrative reference to a metadata stream object.</p>
+<h2>103.4 Common XMP Properties</h2>
+<h3>Examples of commonly used XMP properties include:</h3>
+<div class="table-wrap"><table><tbody>
+<tr><th>Property</th><th>Purpose</th></tr>
+<tr><td>dc:title</td><td>Document title</td></tr>
+<tr><td>dc:creator</td><td>Creator information</td></tr>
+<tr><td>dc:description</td><td>Document description</td></tr>
+<tr><td>dc:subject</td><td>Subject information</td></tr>
+<tr><td>dc:language</td><td>Language information</td></tr>
+<tr><td>xmp:CreateDate</td><td>Creation date</td></tr>
+<tr><td>xmp:ModifyDate</td><td>Modification date</td></tr>
+<tr><td>xmp:CreatorTool</td><td>Application used to create content</td></tr>
+<tr><td>pdf:Producer</td><td>PDF production application</td></tr>
+</tbody></table></div>
+<p>The exact metadata schema and values depend on the document and workflow.</p>
+<h2>103.5 Difference Between XMP Metadata and Document Properties</h2>
+<pre>Document properties are the information presented through a PDF viewer&#x27;s interface.</pre>
+<p>XMP is an underlying metadata representation.</p>
+<p>Some properties shown in an application may be synchronized with XMP metadata, but the exact behavior depends on the software.</p>
+<h2>103.6 Importance of Metadata for PDF Accessibility</h2>
+<p>Correct metadata supports:</p>
+<p>Identifying the document.</p>
+<p>Displaying a meaningful title.</p>
+<p>Understanding the document&#x27;s subject.</p>
+<p>Organizing document collections.</p>
+<p>Supporting document management.</p>
+<p>Maintaining accurate document information.</p>
+<p>The document title and primary language should also be configured appropriately in the PDF&#x27;s relevant document settings. Do not assume that entering a title in one metadata field automatically configures every viewer&#x27;s display preference.</p>
+<h2>103.7 How to Check Metadata in Adobe Acrobat Pro</h2>
+<p>Open the PDF.</p>
+<p>Open File.</p>
+<p>Select Properties.</p>
+<p>Review the Description tab.</p>
+<p>Check the title.</p>
+<p>Check the author.</p>
+<p>Review subject and keywords.</p>
+<p>Inspect additional metadata where available.</p>
+<p>Check document language through the relevant accessibility or document properties settings.</p>
+<p>Save the corrected document.</p>
+<p>Menu names may differ between Acrobat versions.</p>
+<h2>103.8 Common XMP Metadata Errors</h2>
+<p>Missing document title.</p>
+<p>Incorrect author.</p>
+<p>Outdated document description.</p>
+<p>Incorrect creation or modification information.</p>
+<p>Missing keywords.</p>
+<p>Inconsistent metadata values.</p>
+<p>Incorrectly embedded metadata.</p>
+<p>Metadata not synchronized as expected.</p>
+<p>Sensitive information unintentionally included in metadata.</p>
+<h2>103.9 Step-by-Step Metadata Correction</h2>
+<p>Open the original PDF.</p>
+<p>Inspect the document properties.</p>
+<p>Identify missing or incorrect values.</p>
+<p>Confirm the correct title and author.</p>
+<p>Update the description and subject if required.</p>
+<p>Review document language separately.</p>
+<p>Check whether the metadata is embedded correctly.</p>
+<p>Save an updated copy.</p>
+<p>Reopen the file.</p>
+<p>Confirm that the information is retained.</p>
+<p>Run accessibility validation.</p>
+<pre>Document the changes.</pre>
+<h2>103.10 Metadata and Privacy</h2>
+<p>Metadata may contain information that should not be publicly distributed.</p>
+<p>Before delivering a PDF, review whether it includes:</p>
+<p>Personal information.</p>
+<p>Internal author names.</p>
+<p>Confidential project descriptions.</p>
+<p>Internal file paths.</p>
+<p>Unintended comments.</p>
+<p>Sensitive document history.</p>
+<p>Only remove metadata when authorized and when doing so does not remove information required for the document&#x27;s intended use.</p>
+<h2>103.11 Quality Assurance Checklist</h2>
+<pre>Document title is meaningful.</pre>
+<p>Author information is correct.</p>
+<p>Subject and description are appropriate.</p>
+<p>Language information is configured correctly.</p>
+<p>Metadata is saved and retained.</p>
+<p>No unintended sensitive metadata remains.</p>
+<pre>Document properties are reviewed.</pre>
+<p>Accessibility validation is completed.</p>
+<div class="pagination no-print"><a class="btn secondary" href="advanced-008.html">← Previous</a><a class="btn" href="advanced-010.html">Next →</a></div></article></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

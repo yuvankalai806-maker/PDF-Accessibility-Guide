@@ -1,0 +1,82 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Types of PDF Documents | PDF Accessibility Knowledge Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="active" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><div class="layout"><aside class="side card"><b>PART 01 · Fundamentals</b><a href="topic-001.html">01 · Introduction to PDF Accessibility</a><a href="topic-002.html">02 · What Is PDF Accessibility?</a><a href="topic-003.html">03 · Importance of PDF Accessibility</a><a href="topic-004.html">04 · Benefits of PDF Accessibility</a><a href="topic-005.html">05 · Types of PDF Documents</a></aside><article class="content" id="topicContent"><div class="crumb"><a href="index.html">Knowledge Center</a> / Part 01 / Topic 05</div><div class="eyebrow">PART 01 · TOPIC 05</div><h1>Types of PDF Documents</h1><p class="muted">PDF Accessibility Knowledge Hub · Learning Guide</p><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>5.1 Introduction</h2>
+<p>PDF documents can be created in different ways. The document type affects the accessibility testing and remediation workflow.</p>
+<p>Before beginning remediation, identify the type of PDF. A scanned PDF, for example, may require OCR before meaningful text tagging can be performed.</p>
+<h2>5.2 Main Types of PDF Documents</h2>
+<p>How to edit PDFs on a Mac using Preview &amp; third-party apps - Mac Software Discussions on AppleInsider Forums</p>
+<ul><li>1. Digitally Created PDF</li>
+</ul><p>Created directly from applications such as Microsoft Word, Excel, PowerPoint or publishing software.</p>
+<p>Accessibility approach: Inspect existing tags, headings, lists, tables, links and document properties. Correct the structure where necessary.</p>
+<p>How to Deskew Scanned Text Automatically | High Motion Software</p>
+<ul><li>2. Scanned PDF</li>
+</ul><p>Contains page images created by scanning physical documents.</p>
+<p>Accessibility approach: Perform OCR, verify recognised text, create tags and establish reading order.</p>
+<p>.NET PDF Library | PDF Generator C# and VB.NET API | Syncfusion</p>
+<ul><li>3. OCR-Processed PDF</li>
+</ul><p>Contains recognised text generated from scanned images.</p>
+<p>Accessibility approach: Check OCR accuracy, text positioning, reading sequence and tag structure. OCR alone does not make a PDF accessible.</p>
+<p>Form Spotlight: The Employee Application Form - GoFormz</p>
+<ul><li>4. Interactive PDF</li>
+</ul><p>Contains form fields, checkboxes, radio buttons, dropdowns, buttons or digital signature fields.</p>
+<p>Accessibility approach: Check field labels, tooltips, field names, tab order, keyboard operation and screen reader announcements.</p>
+<p>Franchise POS System - Multi-Location Management | Zentiya</p>
+<ul><li>5. Complex Layout PDF</li>
+</ul><p>Contains multiple columns, complex tables, charts, images, sidebars or mixed content.</p>
+<p>Accessibility approach: Carefully inspect the reading order, structure tree, table relationships, figure descriptions and content grouping.</p>
+<h2>5.3 Additional PDF Categories</h2>
+<p>Other useful categories include:</p>
+<p>Tagged PDF: Contains a logical structure tree.</p>
+<p>Untagged PDF: Does not contain a proper logical tag structure.</p>
+<p>Password-Protected PDF: Has security restrictions that may affect access or remediation.</p>
+<p>Digitally Signed PDF: Contains one or more digital signatures.</p>
+<p>Multilingual PDF: Contains content in multiple languages.</p>
+<p>PDF Portfolio: Combines multiple files into a single PDF Portfolio container.</p>
+<p>PDF with Mathematical Content: Contains equations, formulas and mathematical notation.</p>
+<p>These categories can overlap. For example, a scanned document can also be OCR-processed, tagged, multilingual and password-protected.</p>
+<h2>5.4 How to Identify a PDF Type</h2>
+<h3>Step 1 – Check whether text is selectable</h3>
+<p>Open the PDF in Acrobat and try selecting text.</p>
+<p>If text can be selected, the document may contain digital text or OCR text.</p>
+<p>If the page behaves like a single image, it may be scanned.</p>
+<h3>Step 2 – Inspect the Tags panel</h3>
+<p>Open the Tags panel and check whether a meaningful structure tree exists.</p>
+<h3>Step 3 – Check document properties</h3>
+<p>Review the title, language, security settings and other relevant metadata.</p>
+<h3>Step 4 – Inspect form fields</h3>
+<p>Use Acrobat&#x27;s Prepare a Form tools to identify interactive fields.</p>
+<h3>Step 5 – Inspect complex content</h3>
+<p>Check columns, tables, charts, images and reading order.</p>
+<h2>5.5 Common Errors by PDF Type</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>PDF type</th><th>Common issue</th><th>Remediation</th></tr>
+<tr><td>Digitally created</td><td>Incorrect or missing tags</td><td>Repair tag structure</td></tr>
+<tr><td>Scanned</td><td>No selectable text</td><td>Perform OCR and verify accuracy</td></tr>
+<tr><td>OCR-processed</td><td>Incorrectly recognised characters</td><td>Correct OCR text and compare with the original</td></tr>
+<tr><td>Interactive</td><td>Missing field tooltips</td><td>Add meaningful field descriptions</td></tr>
+<tr><td>Complex layout</td><td>Incorrect content sequence</td><td>Correct reading order and structure</td></tr>
+<tr><td>Password-protected</td><td>Security restrictions prevent editing</td><td>Obtain authorised access or an editable source</td></tr>
+<tr><td>Multilingual</td><td>Incorrect language identification</td><td>Set appropriate document or text-level language</td></tr>
+<tr><td>Digitally signed</td><td>Changes may invalidate signatures</td><td>Follow the document owner&#x27;s approved signature workflow</td></tr>
+</tbody></table></div>
+<h2>5.6 Tools Used for Different PDF Types</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Tool</th><th>Main use</th></tr>
+<tr><td>Adobe Acrobat Pro</td><td>Inspect, tag, OCR and remediate PDFs</td></tr>
+<tr><td>CommonLook PDF</td><td>Advanced PDF structure remediation and validation</td></tr>
+<tr><td>PAC</td><td>Automated accessibility validation</td></tr>
+<tr><td>axesPDF</td><td>PDF accessibility remediation and checking capabilities</td></tr>
+<tr><td>Tesseract OCR</td><td>Optical character recognition</td></tr>
+<tr><td>NVDA</td><td>Screen reader testing</td></tr>
+<tr><td>JAWS</td><td>Screen reader testing</td></tr>
+<tr><td>Adobe Preflight</td><td>PDF technical analysis and correction of supported PDF issues</td></tr>
+</tbody></table></div>
+<h2>5.7 Final Checklist</h2>
+<p>Identify the PDF type.</p>
+<p>Check whether the text is selectable.</p>
+<p>Perform OCR if required.</p>
+<p>Verify OCR accuracy.</p>
+<p>Inspect the tag tree.</p>
+<p>Check the reading order.</p>
+<p>Identify interactive form fields.</p>
+<p>Inspect complex tables, charts and images.</p>
+<p>Check document properties and security settings.</p>
+<p>Select the appropriate remediation and validation tools.</p><div class="pagination no-print"><a class="btn secondary" href="topic-004.html">← Previous Topic</a><a class="btn" href="topic-006.html">Next Topic →</a></div></article></div></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

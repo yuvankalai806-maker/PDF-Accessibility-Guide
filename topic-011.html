@@ -1,0 +1,66 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PDF/UA-2 Standard | PDF Accessibility Knowledge Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="active" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><div class="layout"><aside class="side card"><b>PART 03 · International Standards</b><a href="topic-011.html">11 · PDF/UA-2 Standard</a><a href="topic-012.html">12 · Section 508</a><a href="topic-013.html">13 · EN 301 549</a><a href="topic-014.html">14 · W3C Accessibility Guidelines</a><a href="topic-015.html">15 · ISO Standards for PDF Accessibility</a></aside><article class="content" id="topicContent"><div class="crumb"><a href="index.html">Knowledge Center</a> / Part 03 / Topic 11</div><div class="eyebrow">PART 03 · TOPIC 11</div><h1>PDF/UA-2 Standard</h1><p class="muted">PDF Accessibility Knowledge Hub · Learning Guide</p><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>11.1 Introduction</h2>
+<p>PDF/UA-2 stands for Portable Document Format / Universal Accessibility – Part 2. It is an international standard defined by ISO 14289-2.</p>
+<p>PDF/UA-2 is based on PDF 2.0 and provides requirements for accessible PDF documents using the newer PDF specification.</p>
+<p>Its purpose is to help ensure that PDF content is structured and represented so that assistive technologies can interpret it.</p>
+<h2>11.2 Main Objectives</h2>
+<p>Provide meaningful document structure.</p>
+<p>Support accessible headings, paragraphs and lists.</p>
+<p>Support accessible tables and figures.</p>
+<p>Improve text extraction and character representation.</p>
+<p>Provide appropriate language information.</p>
+<p>Support accessible links and annotations.</p>
+<p>Improve compatibility with assistive technologies.</p>
+<p>Establish technical requirements for PDF 2.0 accessibility.</p>
+<h2>11.3 PDF/UA-1 vs PDF/UA-2</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Feature</th><th>PDF/UA-1</th><th>PDF/UA-2</th></tr>
+<tr><td>Standard</td><td>ISO 14289-1</td><td>ISO 14289-2</td></tr>
+<tr><td>PDF foundation</td><td>PDF 1.7</td><td>PDF 2.0</td></tr>
+<tr><td>Main focus</td><td>Accessible PDF 1.7</td><td>Accessible PDF 2.0</td></tr>
+<tr><td>Structure</td><td>PDF 1.7 structure model</td><td>Updated PDF 2.0 structure model</td></tr>
+<tr><td>Validation</td><td>PDF/UA-1 validation</td><td>PDF/UA-2 validation</td></tr>
+<tr><td>Compatibility</td><td>Tools supporting PDF/UA-1</td><td>Tools supporting PDF/UA-2</td></tr>
+</tbody></table></div>
+<p>A PDF/UA-1 document does not automatically become PDF/UA-2 compliant simply because it is opened or saved in a newer application.</p>
+<h2>11.4 Important Technical Areas</h2>
+<pre>Document Structure: The PDF must have a meaningful logical structure.</pre>
+<p>Structure Elements: Headings, paragraphs, lists, tables and figures must be represented appropriately.</p>
+<p>Role Mapping: Custom structure elements must have suitable mappings.</p>
+<p>Alternative Descriptions: Meaningful non-text content must have appropriate alternatives.</p>
+<p>Language: Document language and relevant language changes must be identified.</p>
+<p>Text Representation: Characters must be correctly represented and extractable.</p>
+<p>Annotations: Links and interactive elements must be appropriately represented.</p>
+<h2>11.5 Common PDF/UA-2 Errors</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Error</th><th>Possible reason</th><th>Remediation</th></tr>
+<tr><td>Invalid structure tree</td><td>Incorrect PDF structure</td><td>Repair the structure</td></tr>
+<tr><td>Missing language</td><td>Language properties not configured</td><td>Set the document language</td></tr>
+<tr><td>Incorrect role mapping</td><td>Custom tag is not correctly mapped</td><td>Correct the role mapping</td></tr>
+<tr><td>Missing alternative description</td><td>Figure description is absent</td><td>Add appropriate alt text</td></tr>
+<tr><td>Incorrect Unicode mapping</td><td>Character mapping is incorrect</td><td>Correct text encoding or font mapping</td></tr>
+<tr><td>Incorrect table hierarchy</td><td>Table elements are improperly nested</td><td>Repair table structure</td></tr>
+<tr><td>Unsupported or invalid PDF structure</td><td>File does not meet relevant PDF 2.0 requirements</td><td>Correct the PDF structure using a compatible tool</td></tr>
+</tbody></table></div>
+<h2>11.6 Validation Workflow</h2>
+<p>Identify whether the PDF is based on PDF 2.0.</p>
+<p>Inspect its structure tree.</p>
+<p>Check document language and title.</p>
+<p>Inspect headings, lists and tables.</p>
+<p>Check figures and alternative descriptions.</p>
+<p>Review annotations and links.</p>
+<p>Use a validator that explicitly supports PDF/UA-2.</p>
+<p>Fix reported technical issues.</p>
+<p>Validate again.</p>
+<p>Perform manual screen reader and keyboard testing.</p>
+<h3>Important: Do not assume that every version of PAC, Acrobat or CommonLook supports every PDF/UA-2 requirement. Confirm the installed version&#x27;s capabilities before selecting a validation workflow.</h3>
+<h2>11.7 Final Checklist</h2>
+<p>PDF 2.0 requirements reviewed.</p>
+<p>Structure tree is valid.</p>
+<p>Tags are meaningful.</p>
+<p>Role mapping is correct.</p>
+<p>Language is identified.</p>
+<p>Figures have appropriate descriptions.</p>
+<p>Tables and lists are correctly structured.</p>
+<p>Text extraction is checked.</p>
+<p>PDF/UA-2-compatible validation is performed.</p>
+<p>Manual testing is complete.</p><div class="pagination no-print"><a class="btn secondary" href="topic-010.html">← Previous Topic</a><a class="btn" href="topic-012.html">Next Topic →</a></div></article></div></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

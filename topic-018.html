@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Heading Hierarchy | PDF Accessibility Knowledge Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="active" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><div class="layout"><aside class="side card"><b>PART 04 · PDF Structure</b><a href="topic-016.html">16 · Tagged PDF</a><a href="topic-017.html">17 · Document Structure</a><a href="topic-018.html">18 · Heading Hierarchy</a><a href="topic-019.html">19 · Reading Order</a><a href="topic-020.html">20 · Alternative Text (Alt Text)</a></aside><article class="content" id="topicContent"><div class="crumb"><a href="index.html">Knowledge Center</a> / Part 04 / Topic 18</div><div class="eyebrow">PART 04 · TOPIC 18</div><h1>Heading Hierarchy</h1><p class="muted">PDF Accessibility Knowledge Hub · Learning Guide</p><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>18.1 Introduction</h2>
+<p>Heading hierarchy organises a document into meaningful sections and subsections.</p>
+<p>Headings help users understand the document&#x27;s structure and navigate directly to important content.</p>
+<p>In a PDF, headings should be identified using appropriate structural heading tags rather than visual formatting alone.</p>
+<h2>18.2 Purpose of Headings</h2>
+<p>Identify sections.</p>
+<p>Organise information.</p>
+<p>Support screen reader navigation.</p>
+<p>Improve readability.</p>
+<p>Help users locate content.</p>
+<p>Support document navigation and bookmarks.</p>
+<h2>18.3 Heading Levels</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Tag</th><th>Purpose</th></tr>
+<tr><td>H1</td><td>Main document heading</td></tr>
+<tr><td>H2</td><td>Major section</td></tr>
+<tr><td>H3</td><td>Subsection under H2</td></tr>
+<tr><td>H4</td><td>Subsection under H3</td></tr>
+<tr><td>H5</td><td>Subsection under H4</td></tr>
+<tr><td>H6</td><td>Subsection under H5</td></tr>
+</tbody></table></div>
+<p>A PDF may use standard H tags or numbered heading tags, depending on the structure and applicable specification. Use one consistent, meaningful heading model.</p>
+<h2>18.4 Example of Correct Heading Hierarchy</h2>
+<p>H1 – PDF Accessibility Guide</p>
+<pre>├── H2 – Introduction</pre>
+<pre>├── H2 – Accessibility Standards</pre>
+<pre>│    ├── H3 – WCAG</pre>
+<pre>│    └── H3 – PDF/UA</pre>
+<pre>└── H2 – Accessibility Tools</pre>
+<pre>├── H3 – Adobe Acrobat</pre>
+<pre>└── H3 – CommonLook</pre>
+<h2>18.5 Incorrect Heading Hierarchy</h2>
+<p>H1 – PDF Accessibility Guide</p>
+<p>H3 – Introduction</p>
+<p>H2 – Accessibility Standards</p>
+<p>H4 – WCAG</p>
+<p>H1 – Testing Tools</p>
+<p>The sequence may not accurately represent the document&#x27;s logical sections.</p>
+<h2>18.6 How to Fix Headings in Acrobat</h2>
+<p>Open the Tags panel.</p>
+<p>Locate the heading.</p>
+<p>Select the incorrect tag.</p>
+<p>Open the tag properties or use the supported tag editing command.</p>
+<p>Change the tag to the appropriate heading level.</p>
+<p>Confirm the tag contains the correct text.</p>
+<p>Check the surrounding heading structure.</p>
+<p>Verify heading navigation using a screen reader.</p>
+<h2>18.7 Common Errors</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Error</th><th>Correction</th></tr>
+<tr><td>Heading tagged as P</td><td>Change to the appropriate H tag</td></tr>
+<tr><td>Heading tagged as Figure</td><td>Correct the element type</td></tr>
+<tr><td>Missing main heading</td><td>Identify and tag the main document heading where appropriate</td></tr>
+<tr><td>Skipped heading level</td><td>Review and correct the hierarchy</td></tr>
+<tr><td>Entire page tagged as one heading</td><td>Separate the individual document elements</td></tr>
+<tr><td>Visual heading not tagged</td><td>Add the appropriate structural heading</td></tr>
+<tr><td>Incorrect heading text</td><td>Correct the tagged content or source</td></tr>
+</tbody></table></div>
+<h2>18.8 CommonLook Workflow</h2>
+<p>Inspect heading tags.</p>
+<p>Review heading sequence.</p>
+<p>Correct heading levels.</p>
+<p>Check nested structure.</p>
+<p>Validate the document.</p>
+<p>Confirm heading navigation using NVDA or JAWS.</p>
+<h2>18.9 Final Checklist</h2>
+<p>Main heading is correctly identified.</p>
+<p>Major sections use appropriate heading levels.</p>
+<p>Subsections are nested logically.</p>
+<p>Headings are descriptive.</p>
+<p>Heading text matches the visual content.</p>
+<p>Screen reader heading navigation works.</p><div class="pagination no-print"><a class="btn secondary" href="topic-017.html">← Previous Topic</a><a class="btn" href="topic-019.html">Next Topic →</a></div></article></div></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

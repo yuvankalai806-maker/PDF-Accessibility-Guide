@@ -1,0 +1,150 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Accessible PDF vs Normal PDF | PDF Accessibility Knowledge Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="active" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><div class="layout"><aside class="side card"><b>PART 02 · Standards and Guidelines</b><a href="topic-006.html">06 · Accessible PDF vs Normal PDF</a><a href="topic-007.html">07 · PDF Accessibility Principles</a><a href="topic-008.html">08 · Who Needs PDF Accessibility?</a><a href="topic-009.html">09 · WCAG 2.2 Guidelines</a><a href="topic-010.html">10 · PDF/UA-1 Standard</a></aside><article class="content" id="topicContent"><div class="crumb"><a href="index.html">Knowledge Center</a> / Part 02 / Topic 06</div><div class="eyebrow">PART 02 · TOPIC 06</div><h1>Accessible PDF vs Normal PDF</h1><p class="muted">PDF Accessibility Knowledge Hub · Learning Guide</p><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>6.1 Introduction</h2>
+<p>A normal PDF is a document format that preserves the visual appearance and layout of a document. However, a normal PDF is not necessarily accessible to people with disabilities.</p>
+<p>An Accessible PDF contains additional structural information that helps assistive technologies understand and communicate the document content.</p>
+<p>The main difference is that a normal PDF may focus primarily on visual presentation, whereas an accessible PDF must also provide meaningful document structure and usability.</p>
+<h2>6.2 Difference Between Accessible PDF and Normal PDF</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Feature</th><th>Normal PDF</th><th>Accessible PDF</th></tr>
+<tr><td>Text</td><td>May contain visual text only</td><td>Text is available to assistive technology</td></tr>
+<tr><td>Tags</td><td>May be untagged</td><td>Contains meaningful structure tags</td></tr>
+<tr><td>Headings</td><td>May use only visual formatting</td><td>Uses H1–H6 heading tags</td></tr>
+<tr><td>Reading Order</td><td>May follow an incorrect sequence</td><td>Follows a logical reading sequence</td></tr>
+<tr><td>Images</td><td>May contain no descriptions</td><td>Meaningful images have appropriate alt text</td></tr>
+<tr><td>Tables</td><td>May have visual rows and columns only</td><td>Contains structured table relationships</td></tr>
+<tr><td>Lists</td><td>May use visual bullets or numbers</td><td>Uses proper list tags</td></tr>
+<tr><td>Bookmarks</td><td>May be missing</td><td>Provides useful navigation bookmarks where appropriate</td></tr>
+<tr><td>Links</td><td>May have unclear link descriptions</td><td>Uses meaningful link text</td></tr>
+<tr><td>Document Language</td><td>May be missing</td><td>Primary language is identified</td></tr>
+<tr><td>Document Title</td><td>May use an unclear filename</td><td>Contains a meaningful document title</td></tr>
+<tr><td>Forms</td><td>May have unidentified fields</td><td>Fields have accessible names and instructions</td></tr>
+<tr><td>Keyboard Navigation</td><td>May not work correctly</td><td>Interactive content supports keyboard operation</td></tr>
+<tr><td>Screen Reader</td><td>May produce confusing output</td><td>Structure supports meaningful screen reader navigation</td></tr>
+</tbody></table></div>
+<h2>6.3 Example: Normal PDF</h2>
+<p>Consider a document containing the following visual content:</p>
+<p>ANNUAL REPORT</p>
+<p>Financial Overview</p>
+<p>The company reported improved financial results.</p>
+<p>Revenue:</p>
+<h2>2024 - $500,000</h2>
+<h2>2025 - $650,000</h2>
+<p>The heading &quot;ANNUAL REPORT&quot; may appear large and bold, but if it is not tagged as a heading, a screen reader may not identify it as one.</p>
+<p>The visual appearance alone does not establish the document&#x27;s logical structure.</p>
+<h2>6.4 Example: Accessible PDF Tag Structure</h2>
+<p>The same content should have an appropriate structure:</p>
+<pre>Document</pre>
+<pre>├── H1 – ANNUAL REPORT</pre>
+<pre>├── H2 – Financial Overview</pre>
+<pre>├── P – The company reported...</pre>
+<pre>├── P – Revenue:</pre>
+<pre>└── L – Revenue figures</pre>
+<pre>├── LI</pre>
+<pre>│    └── LBody – 2024 - $500,000</pre>
+<pre>└── LI</pre>
+<pre>└── LBody – 2025 - $650,000</pre>
+<p>The exact structure depends on the document&#x27;s meaning and presentation.</p>
+<h2>6.5 How to Convert a Normal PDF into an Accessible PDF</h2>
+<h3>Step 1 – Open the PDF</h3>
+<p>Open Adobe Acrobat Pro.</p>
+<p>Open the required PDF.</p>
+<p>Check whether the text is selectable.</p>
+<p>Review the document&#x27;s page layout.</p>
+<p>Identify scanned pages, images, tables and form fields.</p>
+<h3>Step 2 – Check Existing Tags</h3>
+<p>Open the Tags panel.</p>
+<p>Expand the tag tree.</p>
+<p>Check whether tags are available.</p>
+<p>Identify incorrect or missing tags.</p>
+<p>Check whether the structure matches the visual content.</p>
+<h3>Step 3 – Add or Correct Tags</h3>
+<p>Use appropriate tags such as:</p>
+<div class="table-wrap"><table><tbody>
+<tr><th>Tag</th><th>Purpose</th></tr>
+<tr><td>Document</td><td>Root document structure</td></tr>
+<tr><td>H1–H6</td><td>Heading levels</td></tr>
+<tr><td>P</td><td>Paragraph</td></tr>
+<tr><td>L</td><td>List</td></tr>
+<tr><td>LI</td><td>List item</td></tr>
+<tr><td>Lbl</td><td>List label or marker</td></tr>
+<tr><td>LBody</td><td>List item body</td></tr>
+<tr><td>Table</td><td>Table container</td></tr>
+<tr><td>TR</td><td>Table row</td></tr>
+<tr><td>TH</td><td>Table header cell</td></tr>
+<tr><td>TD</td><td>Table data cell</td></tr>
+<tr><td>Figure</td><td>Meaningful figure or image</td></tr>
+<tr><td>Link</td><td>Link structure</td></tr>
+<tr><td>Artifact</td><td>Repeated or decorative content excluded from the logical structure</td></tr>
+</tbody></table></div>
+<h3>Step 4 – Correct Reading Order</h3>
+<p>Open Acrobat&#x27;s Reading Order tools.</p>
+<p>Inspect the page content.</p>
+<p>Check multi-column layouts.</p>
+<p>Correct incorrect content sequences.</p>
+<p>Confirm that headings, paragraphs, tables and images appear in the intended order.</p>
+<p>Verify the result using the Tags panel and screen reader.</p>
+<h3>Step 5 – Add Alternative Text</h3>
+<p>Locate meaningful images.</p>
+<p>Identify the information each image communicates.</p>
+<p>Add concise and useful alternative text.</p>
+<p>Mark purely decorative images as artifacts when appropriate.</p>
+<p>Avoid repeating nearby text unnecessarily.</p>
+<h3>Step 6 – Correct Document Properties</h3>
+<p>Set:</p>
+<pre>Document title.</pre>
+<p>Primary document language.</p>
+<p>Author, if appropriate.</p>
+<p>Subject, if appropriate.</p>
+<p>Relevant metadata.</p>
+<h3>Step 7 – Validate</h3>
+<p>Run automated checks and manual tests using suitable tools.</p>
+<h2>6.6 Common Errors and Remediation</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Error</th><th>Reason</th><th>Correction</th></tr>
+<tr><td>PDF not tagged</td><td>Document was created without tags</td><td>Create a logical structure tree</td></tr>
+<tr><td>Heading tagged as P</td><td>Visual formatting was not converted to structure</td><td>Change to the correct heading tag</td></tr>
+<tr><td>Incorrect reading order</td><td>Content sequence was incorrectly identified</td><td>Repair reading order and tag order</td></tr>
+<tr><td>Figure missing alt text</td><td>Image description was not supplied</td><td>Add appropriate alternate text</td></tr>
+<tr><td>Incorrect table tags</td><td>Table was not properly structured</td><td>Correct Table, TR, TH and TD elements</td></tr>
+<tr><td>Missing language</td><td>Language properties were not configured</td><td>Set document language</td></tr>
+<tr><td>Missing title</td><td>Document properties are incomplete</td><td>Add a meaningful title</td></tr>
+<tr><td>Inaccessible form fields</td><td>Fields have missing names or tooltips</td><td>Add accessible field descriptions and test them</td></tr>
+</tbody></table></div>
+<h2>6.7 Testing Using Different Tools</h2>
+<p>Adobe Acrobat Pro</p>
+<p>Inspect the Tags panel.</p>
+<p>Check reading order.</p>
+<p>Review alternate text.</p>
+<p>Run Accessibility Check.</p>
+<p>Inspect form fields.</p>
+<p>Review document properties.</p>
+<p>CommonLook PDF</p>
+<p>Inspect and repair the tag structure.</p>
+<p>Review headings and lists.</p>
+<p>Correct table relationships.</p>
+<p>Inspect figures and alternate descriptions.</p>
+<p>Review reading order.</p>
+<p>Run supported accessibility checks.</p>
+<p>PAC</p>
+<p>Check supported PDF/UA requirements.</p>
+<p>Review technical validation results.</p>
+<p>Investigate reported errors.</p>
+<p>Revalidate after remediation.</p>
+<p>NVDA and JAWS</p>
+<p>Navigate through headings.</p>
+<p>Read paragraphs.</p>
+<p>Check tables.</p>
+<p>Test links.</p>
+<p>Verify document language announcements.</p>
+<p>Check form controls and keyboard operation.</p>
+<h2>6.8 Final Checklist</h2>
+<p>PDF contains meaningful tags.</p>
+<p>Heading hierarchy is correct.</p>
+<p>Reading order is logical.</p>
+<p>Images have appropriate descriptions.</p>
+<p>Tables are properly structured.</p>
+<p>Lists are properly tagged.</p>
+<p>Links have meaningful names.</p>
+<pre>Document language is set.</pre>
+<pre>Document title is meaningful.</pre>
+<p>Interactive content is accessible.</p>
+<p>Automated and manual testing is complete.</p><div class="pagination no-print"><a class="btn secondary" href="topic-005.html">← Previous Topic</a><a class="btn" href="topic-007.html">Next Topic →</a></div></article></div></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

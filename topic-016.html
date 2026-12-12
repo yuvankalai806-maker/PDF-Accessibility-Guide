@@ -1,0 +1,102 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tagged PDF | PDF Accessibility Knowledge Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="active" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><div class="layout"><aside class="side card"><b>PART 04 · PDF Structure</b><a href="topic-016.html">16 · Tagged PDF</a><a href="topic-017.html">17 · Document Structure</a><a href="topic-018.html">18 · Heading Hierarchy</a><a href="topic-019.html">19 · Reading Order</a><a href="topic-020.html">20 · Alternative Text (Alt Text)</a></aside><article class="content" id="topicContent"><div class="crumb"><a href="index.html">Knowledge Center</a> / Part 04 / Topic 16</div><div class="eyebrow">PART 04 · TOPIC 16</div><h1>Tagged PDF</h1><p class="muted">PDF Accessibility Knowledge Hub · Learning Guide</p><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>16.1 Introduction</h2>
+<p>A Tagged PDF contains structural information that identifies the role and relationships of document content.</p>
+<p>Tags help assistive technologies understand whether content represents a heading, paragraph, list, table, figure, link or another document element.</p>
+<p>A visually correct PDF may still be inaccessible if its structure is missing or incorrect.</p>
+<h2>16.2 Purpose of PDF Tags</h2>
+<p>PDF tags are used to:</p>
+<p>Identify headings and paragraphs.</p>
+<p>Define list structure.</p>
+<p>Represent tables.</p>
+<p>Identify figures.</p>
+<p>Support logical reading order.</p>
+<p>Provide structure for assistive technologies.</p>
+<p>Improve navigation.</p>
+<p>Support PDF/UA requirements.</p>
+<h2>16.3 Common PDF Tags</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Tag</th><th>Purpose</th></tr>
+<tr><td>Document</td><td>Root document element</td></tr>
+<tr><td>Part</td><td>Major document division</td></tr>
+<tr><td>Sect</td><td>General section</td></tr>
+<tr><td>Div</td><td>Generic grouping</td></tr>
+<tr><td>H</td><td>Heading</td></tr>
+<tr><td>H1–H6</td><td>Heading levels</td></tr>
+<tr><td>P</td><td>Paragraph</td></tr>
+<tr><td>L</td><td>List</td></tr>
+<tr><td>LI</td><td>List item</td></tr>
+<tr><td>Lbl</td><td>List label</td></tr>
+<tr><td>LBody</td><td>List item body</td></tr>
+<tr><td>Table</td><td>Table container</td></tr>
+<tr><td>TR</td><td>Table row</td></tr>
+<tr><td>TH</td><td>Table header</td></tr>
+<tr><td>TD</td><td>Table data</td></tr>
+<tr><td>Figure</td><td>Image or figure</td></tr>
+<tr><td>Formula</td><td>Mathematical formula</td></tr>
+<tr><td>Link</td><td>Hyperlink</td></tr>
+<tr><td>Form</td><td>Form element</td></tr>
+<tr><td>Span</td><td>Inline content grouping</td></tr>
+<tr><td>Quote</td><td>Quoted text</td></tr>
+<tr><td>Note</td><td>Note</td></tr>
+<tr><td>Reference</td><td>Reference</td></tr>
+<tr><td>BibEntry</td><td>Bibliography entry</td></tr>
+<tr><td>Caption</td><td>Caption</td></tr>
+<tr><td>Artifact</td><td>Content excluded from the logical structure</td></tr>
+</tbody></table></div>
+<h2>16.4 How to Check Tags in Adobe Acrobat Pro</h2>
+<p>Open the PDF.</p>
+<p>Open the Tags panel.</p>
+<p>Expand the structure tree.</p>
+<p>Select individual tags.</p>
+<p>Inspect the highlighted page content.</p>
+<p>Confirm the tag accurately represents the selected content.</p>
+<p>Expand nested elements.</p>
+<p>Check for missing or incorrectly nested elements.</p>
+<h2>16.5 How to Add Tags</h2>
+<p>Open the PDF in Acrobat Pro.</p>
+<p>Locate the tagging tools.</p>
+<p>If the PDF is untagged, use the supported automatic tagging process as a starting point.</p>
+<p>Inspect the generated tags.</p>
+<p>Correct incorrect tag types.</p>
+<p>Add missing structure.</p>
+<p>Review reading order.</p>
+<p>Save the PDF.</p>
+<p>Validate the result.</p>
+<p>Automatic tagging can make mistakes, especially in complex layouts. Every generated structure must be reviewed.</p>
+<h2>16.6 Common Tagging Errors</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Error</th><th>Reason</th><th>Remediation</th></tr>
+<tr><td>Missing tags</td><td>PDF has no structure tree</td><td>Create tags</td></tr>
+<tr><td>Heading tagged as P</td><td>Automatic tagging did not identify heading</td><td>Change tag type</td></tr>
+<tr><td>Paragraph tagged as Figure</td><td>Incorrect content classification</td><td>Correct the tag</td></tr>
+<tr><td>Table tagged as paragraph</td><td>Table structure was not recognised</td><td>Rebuild table hierarchy</td></tr>
+<tr><td>List items incorrectly nested</td><td>List structure was not identified</td><td>Repair L and LI hierarchy</td></tr>
+<tr><td>Decorative content tagged as content</td><td>Artifact handling was incorrect</td><td>Mark decorative content appropriately</td></tr>
+<tr><td>Content missing from tag tree</td><td>Tagging did not include all required content</td><td>Add the missing structure</td></tr>
+</tbody></table></div>
+<h2>16.7 CommonLook PDF Remediation</h2>
+<p>CommonLook can be used to inspect and repair supported PDF structures.</p>
+<p>Typical workflow:</p>
+<p>Open the document.</p>
+<p>Review the tag tree.</p>
+<p>Identify incorrect elements.</p>
+<p>Correct headings and paragraphs.</p>
+<p>Repair lists and tables.</p>
+<p>Inspect figures and links.</p>
+<p>Validate the document.</p>
+<p>Save the remediated PDF.</p>
+<h2>16.8 Validation</h2>
+<p>Inspect the tag tree.</p>
+<p>Check the logical sequence.</p>
+<p>Run PAC.</p>
+<p>Run Acrobat Accessibility Check.</p>
+<p>Perform NVDA or JAWS testing.</p>
+<p>Compare the tag structure with the visual page content.</p>
+<h2>16.9 Final Checklist</h2>
+<p>Every relevant content element is represented.</p>
+<p>Tag types are correct.</p>
+<p>Tags are nested correctly.</p>
+<p>Heading hierarchy is logical.</p>
+<p>Lists and tables are properly structured.</p>
+<p>Decorative elements are handled appropriately.</p>
+<p>Reading order is correct.</p>
+<p>Screen reader testing is complete.</p><div class="pagination no-print"><a class="btn secondary" href="topic-015.html">← Previous Topic</a><a class="btn" href="topic-017.html">Next Topic →</a></div></article></div></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

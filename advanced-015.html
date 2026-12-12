@@ -1,0 +1,220 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PDF Accessibility API Concepts | Advanced Learning</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="active" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><article class="content" id="topicContent"><div class="crumb"><a href="../learning-center.html">Learning Center</a> / Advanced Topic 15</div><div class="eyebrow">ADVANCED LEARNING · TOPIC 15</div><h1>PDF Accessibility API Concepts</h1><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>109.1 Introduction</h2>
+<p>PDF Accessibility API Concepts explain how PDF content and structure can be exposed to assistive technologies through the operating system and application accessibility frameworks.</p>
+<p>A PDF viewer interprets the PDF document and presents its content through an accessibility interface.</p>
+<p>Screen readers and other assistive technologies use that information to communicate document content to users.</p>
+<p>Understanding this process helps accessibility specialists investigate problems that may not be visible through the PDF tag tree alone.</p>
+<h2>109.2 What Is an Accessibility API?</h2>
+<p>An Accessibility API is an interface that allows applications to expose information about user interface elements and document content to assistive technologies.</p>
+<p>It may provide information such as:</p>
+<p>Accessible name.</p>
+<p>Role.</p>
+<p>Description.</p>
+<p>State.</p>
+<p>Value.</p>
+<p>Available actions.</p>
+<p>Relationships.</p>
+<p>Navigation information.</p>
+<p>The exact information depends on the platform, application, and accessibility framework.</p>
+<h2>109.3 How PDF Content Reaches a Screen Reader</h2>
+<p>A simplified process:</p>
+<p>PDF Document</p>
+<p>|</p>
+<p>v</p>
+<p>PDF Viewer</p>
+<p>|</p>
+<p>v</p>
+<p>PDF Structure Interpretation</p>
+<p>|</p>
+<p>v</p>
+<p>Application Accessibility Layer</p>
+<p>|</p>
+<p>v</p>
+<p>Operating System Accessibility API</p>
+<p>|</p>
+<p>v</p>
+<p>Screen Reader</p>
+<p>|</p>
+<p>v</p>
+<p>Spoken or Braille Output</p>
+<p>This process can vary across operating systems and PDF viewers.</p>
+<h2>109.4 PDF Viewer Responsibilities</h2>
+<p>The PDF viewer interprets:</p>
+<p>Page content.</p>
+<p>Logical structure.</p>
+<pre>Document metadata.</pre>
+<p>Text and fonts.</p>
+<p>Annotations.</p>
+<p>Interactive form fields.</p>
+<p>Reading order.</p>
+<p>Alternative text.</p>
+<p>Navigation information.</p>
+<p>It then exposes supported information to assistive technology.</p>
+<p>A screen reader cannot reliably announce information that the viewer does not expose correctly.</p>
+<h2>109.5 Common Accessibility API Frameworks</h2>
+<h3>Examples include:</h3>
+<p>Microsoft UI Automation (UIA)</p>
+<p>An accessibility framework used by Windows applications to expose interface information.</p>
+<p>Microsoft Active Accessibility (MSAA)</p>
+<p>An older Windows accessibility framework that remains relevant in some application compatibility scenarios.</p>
+<p>IAccessible2</p>
+<p>An accessibility API used in several Windows applications to expose richer information, including document-related structure.</p>
+<p>Apple Accessibility API (AX API)</p>
+<p>A framework used by macOS applications to expose interface and accessibility information.</p>
+<p>Android Accessibility Framework</p>
+<p>Provides information and interaction mechanisms for Android accessibility services.</p>
+<p>Assistive Technology Service Provider Interface (AT-SPI)</p>
+<p>An accessibility infrastructure used in Linux desktop environments.</p>
+<p>These frameworks are not interchangeable. Their behavior and support depend on the application and platform.</p>
+<h2>109.6 Accessibility Properties</h2>
+<p>An accessibility interface may expose the following properties:</p>
+<div class="table-wrap"><table><tbody>
+<tr><th>Property</th><th>Meaning</th></tr>
+<tr><td>Name</td><td>Identifies the element</td></tr>
+<tr><td>Role</td><td>Explains what type of element it is</td></tr>
+<tr><td>Description</td><td>Provides additional information</td></tr>
+<tr><td>State</td><td>Describes the current condition</td></tr>
+<tr><td>Value</td><td>Provides a current value</td></tr>
+<tr><td>Action</td><td>Describes an available interaction</td></tr>
+<tr><td>Relationship</td><td>Connects related elements</td></tr>
+</tbody></table></div>
+<p>For example, a PDF form checkbox may be exposed with a name, checkbox role, checked or unchecked state, and an available toggle action.</p>
+<h2>109.7 PDF Tags and Accessibility APIs</h2>
+<p>PDF tags provide semantic structure inside the document.</p>
+<p>The PDF viewer interprets that structure and may expose corresponding information through its accessibility interface.</p>
+<p>For example:</p>
+<p>H1 may be exposed as a heading.</p>
+<p>P may be exposed as paragraph content.</p>
+<p>Link may be exposed as a link.</p>
+<p>Figure may expose alternative text.</p>
+<p>Form may expose a form control.</p>
+<p>The actual mapping depends on the PDF viewer and platform.</p>
+<h2>109.8 Reading Order and Accessibility APIs</h2>
+<p>The PDF structure tree and the viewer&#x27;s interpretation influence how content is exposed.</p>
+<p>If the PDF has an incorrect logical structure, the screen reader may announce content in an unexpected order.</p>
+<p>However, the accessibility API and viewer implementation can also affect the result.</p>
+<p>Therefore, testing must be performed using the actual target viewer and assistive technology.</p>
+<h2>109.9 Screen Reader Interaction</h2>
+<p>A screen reader may use accessibility information to support:</p>
+<p>Heading navigation.</p>
+<p>Link navigation.</p>
+<p>Form field navigation.</p>
+<p>Table navigation.</p>
+<p>Reading commands.</p>
+<pre>Document navigation.</pre>
+<p>Element announcements.</p>
+<p>Keyboard interaction.</p>
+<p>The exact commands and announcements differ across screen readers.</p>
+<h2>109.10 Common Accessibility API Problems</h2>
+<p>Missing accessible names.</p>
+<p>Incorrect roles.</p>
+<p>Incorrect descriptions.</p>
+<p>Missing states.</p>
+<p>Incorrect form values.</p>
+<p>Unavailable interactive actions.</p>
+<p>Incorrect reading order.</p>
+<p>Missing alternative text.</p>
+<p>Viewer compatibility issues.</p>
+<p>Differences between screen readers.</p>
+<p>Accessibility information not exposed correctly.</p>
+<h2>109.11 Step-by-Step Accessibility API Testing</h2>
+<p>Open the PDF in the intended PDF viewer.</p>
+<p>Enable a supported screen reader.</p>
+<p>Navigate through the document.</p>
+<p>Check heading announcements.</p>
+<p>Check paragraph reading order.</p>
+<p>Navigate through links.</p>
+<p>Test tables.</p>
+<p>Test form controls.</p>
+<p>Review accessible names and descriptions.</p>
+<p>Check keyboard interaction.</p>
+<p>Compare behavior with another supported viewer where required.</p>
+<p>Record any inconsistent behavior.</p>
+<p>Determine whether the issue originates in the PDF, viewer, or assistive technology.</p>
+<p>Correct the PDF or report the application compatibility issue.</p>
+<p>Retest the final document.</p>
+<h2>109.12 Practical Example – Accessible Checkbox</h2>
+<p>Suppose a PDF contains a checkbox labelled:</p>
+<p>I agree to the terms and conditions.</p>
+<p>A useful accessibility experience should expose:</p>
+<p>Name: I agree to the terms and conditions.</p>
+<p>Role: Checkbox.</p>
+<p>State: Checked or unchecked.</p>
+<p>Action: Toggle, where supported.</p>
+<p>If the screen reader announces only &quot;Checkbox&quot;, the control may be missing a meaningful accessible name.</p>
+<h2>109.13 Practical Example – Heading Navigation</h2>
+<p>Suppose a PDF contains:</p>
+<p>H1 – Employee Handbook</p>
+<p>H2 – Leave Policy</p>
+<p>H2 – Attendance Policy</p>
+<p>H3 – Late Arrival</p>
+<p>A PDF viewer that correctly interprets the structure can expose heading navigation to the screen reader.</p>
+<p>This helps users move between sections instead of listening to the entire document sequentially.</p>
+<h2>109.14 Common Testing Tools</h2>
+<p>NVDA.</p>
+<p>JAWS.</p>
+<p>VoiceOver.</p>
+<p>TalkBack.</p>
+<p>Windows accessibility inspection tools.</p>
+<p>Platform-specific accessibility inspectors.</p>
+<p>Adobe Acrobat Pro.</p>
+<p>PAC 2026.</p>
+<p>CommonLook PDF.</p>
+<p>A PDF checker and an accessibility inspector serve different purposes. Automated PDF validation does not replace actual assistive-technology testing.</p>
+<h2>109.15 Troubleshooting Guide</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Problem</th><th>Possible reason</th><th>Investigation</th></tr>
+<tr><td>Heading not announced as heading</td><td>Incorrect PDF structure or viewer interpretation</td><td>Inspect tag tree and test another viewer</td></tr>
+<tr><td>Link name missing</td><td>Incorrect link text or annotation association</td><td>Inspect Link structure and annotation</td></tr>
+<tr><td>Checkbox name missing</td><td>Missing field tooltip or accessible name</td><td>Inspect form properties and viewer output</td></tr>
+<tr><td>Wrong reading order</td><td>Incorrect structure or content association</td><td>Inspect tag tree and reading order</td></tr>
+<tr><td>Alt text not announced</td><td>Missing or incorrectly associated alternative text</td><td>Inspect Figure structure and viewer behavior</td></tr>
+<tr><td>Different output across viewers</td><td>Viewer or accessibility API implementation differences</td><td>Compare supported environments</td></tr>
+</tbody></table></div>
+<h2>109.16 Quality Assurance Checklist</h2>
+<p>PDF viewer exposes meaningful document content.</p>
+<p>Headings are identified correctly.</p>
+<p>Links have meaningful names.</p>
+<p>Form controls expose names and states.</p>
+<p>Alternative text is available where required.</p>
+<p>Reading order is logical.</p>
+<p>Keyboard interaction works.</p>
+<p>Screen reader announcements are meaningful.</p>
+<p>Target viewers and assistive technologies are tested.</p>
+<p>Application-specific limitations are documented.</p>
+<p>Advanced Topics – Final Website Page Requirements</p>
+<p>All 15 advanced topics (95–109) must be implemented as separate HTML pages.</p>
+<p>Each page should contain the following features:</p>
+<p>Topic introduction.</p>
+<p>Full technical meaning.</p>
+<h3>Purpose and importance.</h3>
+<p>Detailed technical explanation.</p>
+<p>Internal PDF object examples where relevant.</p>
+<p>Structure diagrams.</p>
+<p>Correct and incorrect examples.</p>
+<p>Common technical errors.</p>
+<p>Error identification methods.</p>
+<p>Step-by-step fixing procedures.</p>
+<p>Tools used for inspection and validation.</p>
+<p>Accessibility impact.</p>
+<p>Practical implementation examples.</p>
+<p>Validation checklist.</p>
+<p>Related advanced topics.</p>
+<p>Advanced Topics – Cross-reference</p>
+<div class="table-wrap"><table><tbody>
+<tr><th>Topic</th><th>Related topics</th></tr>
+<tr><td>95. PDF Internal Structure</td><td>96, 97, 98</td></tr>
+<tr><td>96. PDF Objects and Dictionaries</td><td>95, 97, 103</td></tr>
+<tr><td>97. Catalog and Page Tree</td><td>95, 98, 104</td></tr>
+<tr><td>98. ParentTree and StructTreeRoot</td><td>99, 100, 107</td></tr>
+<tr><td>99. RoleMap and ClassMap</td><td>98, 107</td></tr>
+<tr><td>100. Marked Content and MCID</td><td>98, 101, 102</td></tr>
+<tr><td>101. Artifact BMC / BDC / EMC</td><td>100, 107</td></tr>
+<tr><td>102. ActualText and Alt Entries</td><td>100, 107</td></tr>
+<tr><td>103. XMP Metadata</td><td>95, 97</td></tr>
+<tr><td>104. PDF Annotations and Link Structure</td><td>97, 108, 109</td></tr>
+<tr><td>105. Unicode Mapping and ToUnicode</td><td>106, 107, 109</td></tr>
+<tr><td>106. Embedded Fonts</td><td>105, 107</td></tr>
+<tr><td>107. Tagged PDF Source Structure</td><td>98, 99, 100, 102</td></tr>
+<tr><td>108. PDF Forms and Widget Annotations</td><td>104, 109</td></tr>
+<tr><td>109. PDF Accessibility API Concepts</td><td>104, 108</td></tr>
+</tbody></table></div><div class="pagination no-print"><a class="btn secondary" href="advanced-014.html">← Previous</a><a class="btn" href="../index.html">Home</a></div></article></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

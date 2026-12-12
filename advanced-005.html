@@ -1,0 +1,98 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RoleMap and ClassMap | Advanced Learning</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="active" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><article class="content" id="topicContent"><div class="crumb"><a href="../learning-center.html">Learning Center</a> / Advanced Topic 05</div><div class="eyebrow">ADVANCED LEARNING · TOPIC 05</div><h1>RoleMap and ClassMap</h1><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>99.1 Introduction</h2>
+<p>RoleMap and ClassMap are important components of PDF logical structure.</p>
+<p>They help define how structure roles and shared structure attributes are interpreted.</p>
+<p>A PDF may contain standard structure elements such as P, H1, Table, TR, TH, and TD. It may also contain custom structure roles created by an authoring or PDF generation system.</p>
+<p>RoleMap helps map custom roles to standard structure types.</p>
+<p>ClassMap defines reusable sets of attributes that can be applied to structure elements.</p>
+<h2>99.2 What Is RoleMap?</h2>
+<p>RoleMap is a dictionary used to map non-standard structure role names to standard structure types.</p>
+<p>For example, a PDF generator may use a custom role called:</p>
+<p>/BodyText</p>
+<p>It may map that role to:</p>
+<p>/P</p>
+<p>This indicates that the custom BodyText role should be interpreted as a paragraph role.</p>
+<p>A simplified example:</p>
+<p>/RoleMap &lt;&lt;</p>
+<p>/BodyText /P</p>
+<p>/MainHeading /H1</p>
+<p>&gt;&gt;</p>
+<p>This is an illustrative example. The actual mapping must follow the applicable PDF specification and role-mapping requirements.</p>
+<h2>99.3 Purpose of RoleMap</h2>
+<p>RoleMap helps:</p>
+<p>Provide standard semantic meaning for custom roles.</p>
+<p>Improve interoperability.</p>
+<p>Support structure interpretation.</p>
+<p>Avoid ambiguous custom tag meanings.</p>
+<p>Help PDF processors understand non-standard role names.</p>
+<h2>99.4 What Is ClassMap?</h2>
+<p>ClassMap is a dictionary containing reusable attribute definitions for structure elements.</p>
+<p>It can define shared properties that are applied through class references.</p>
+<p>These attributes may include layout or structure-related properties depending on the applicable PDF structure model.</p>
+<h2>99.5 Difference Between RoleMap and ClassMap</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Feature</th><th>RoleMap</th><th>ClassMap</th></tr>
+<tr><td>Main purpose</td><td>Maps custom roles to standard roles</td><td>Defines reusable attribute sets</td></tr>
+<tr><td>Used for</td><td>Semantic role interpretation</td><td>Shared structure attributes</td></tr>
+<tr><td>Example</td><td>BodyText → P</td><td>A named class containing attributes</td></tr>
+<tr><td>Accessibility impact</td><td>Incorrect mapping may change semantic interpretation</td><td>Incorrect attributes may affect structural interpretation</td></tr>
+</tbody></table></div>
+<h2>99.6 Custom Tags and Standard Tags</h2>
+<p>A PDF authoring system may create custom tags.</p>
+<h3>Examples:</h3>
+<p>MainHeading.</p>
+<p>BodyText.</p>
+<p>TableHeader.</p>
+<p>FigureDescription.</p>
+<p>These custom names should not be assumed to be standard PDF structure types.</p>
+<p>Their meaning must be established through correct role mapping where appropriate.</p>
+<h2>99.7 Common RoleMap Errors</h2>
+<p>Missing custom role mapping.</p>
+<p>Incorrect mapping to a standard role.</p>
+<p>Mapping a heading role to an unrelated structure type.</p>
+<p>Mapping a paragraph-like role incorrectly.</p>
+<p>Unsupported or inconsistent role names.</p>
+<p>Unintended custom role usage.</p>
+<h2>99.8 Common ClassMap Errors</h2>
+<p>Missing class definitions.</p>
+<p>Incorrect class references.</p>
+<p>Inconsistent attribute values.</p>
+<p>Unexpected structure attributes.</p>
+<p>Class definitions not applied as intended.</p>
+<h2>99.9 How to Inspect RoleMap</h2>
+<p>Inspect the PDF Catalog.</p>
+<p>Locate StructTreeRoot.</p>
+<p>Inspect the structure root dictionary.</p>
+<p>Find the RoleMap entry.</p>
+<p>Identify custom role names.</p>
+<p>Check their mapped standard roles.</p>
+<p>Review structure elements using those roles.</p>
+<p>Confirm that each mapping reflects the intended semantic meaning.</p>
+<p>Correct the source or PDF structure.</p>
+<p>Revalidate.</p>
+<h2>99.10 How to Inspect ClassMap</h2>
+<p>Locate the structure root dictionary.</p>
+<p>Find the ClassMap entry.</p>
+<p>Identify defined attribute classes.</p>
+<p>Review class definitions.</p>
+<p>Inspect structure elements that reference those classes.</p>
+<p>Confirm that attributes are consistent with the intended structure.</p>
+<p>Correct invalid or unintended references.</p>
+<p>Revalidate.</p>
+<h2>99.11 Practical Example</h2>
+<p>A document may contain:</p>
+<p>/RoleMap &lt;&lt;</p>
+<p>/BodyText /P</p>
+<p>/SectionTitle /H2</p>
+<p>&gt;&gt;</p>
+<p>The specialist must verify that BodyText really represents a paragraph and SectionTitle represents a second-level heading.</p>
+<p>A name that sounds correct does not prove that the mapping is correct.</p>
+<h2>99.12 Quality Assurance Checklist</h2>
+<p>Custom roles have appropriate mappings.</p>
+<p>Mapped standard roles are semantically correct.</p>
+<p>Standard roles are used where appropriate.</p>
+<p>ClassMap definitions are valid.</p>
+<p>Structure elements reference intended classes.</p>
+<p>No incorrect custom mapping changes content meaning.</p>
+<p>Automated validation has been performed.</p>
+<p>Manual tag-tree inspection has been completed.</p>
+<div class="pagination no-print"><a class="btn secondary" href="advanced-004.html">← Previous</a><a class="btn" href="advanced-006.html">Next →</a></div></article></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

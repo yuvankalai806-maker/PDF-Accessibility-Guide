@@ -1,0 +1,143 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PDF Accessibility Principles | PDF Accessibility Knowledge Hub</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="active" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><div class="layout"><aside class="side card"><b>PART 02 · Standards and Guidelines</b><a href="topic-006.html">06 · Accessible PDF vs Normal PDF</a><a href="topic-007.html">07 · PDF Accessibility Principles</a><a href="topic-008.html">08 · Who Needs PDF Accessibility?</a><a href="topic-009.html">09 · WCAG 2.2 Guidelines</a><a href="topic-010.html">10 · PDF/UA-1 Standard</a></aside><article class="content" id="topicContent"><div class="crumb"><a href="index.html">Knowledge Center</a> / Part 02 / Topic 07</div><div class="eyebrow">PART 02 · TOPIC 07</div><h1>PDF Accessibility Principles</h1><p class="muted">PDF Accessibility Knowledge Hub · Learning Guide</p><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>7.1 Introduction</h2>
+<p>PDF Accessibility Principles are the fundamental practices used to make PDF documents understandable, navigable and usable by people with disabilities.</p>
+<p>These principles help document creators and accessibility specialists identify what needs to be corrected during PDF remediation.</p>
+<p>The most widely recognised accessibility framework is WCAG, which is organised around four principles:</p>
+<p>Perceivable.</p>
+<p>Operable.</p>
+<p>Understandable.</p>
+<p>Robust.</p>
+<p>These are commonly known as the POUR principles.</p>
+<h2>7.2 Principle 1 – Perceivable</h2>
+<h3>Definition</h3>
+<p>Information and user interface components must be presented in ways that users can perceive.</p>
+<p>Users should be able to access information even when they cannot see or hear the original presentation.</p>
+<p>PDF Accessibility Examples</p>
+<p>Provide alternative text for meaningful images.</p>
+<p>Ensure sufficient colour contrast.</p>
+<p>Make text available to screen readers.</p>
+<p>Provide text alternatives for non-text content.</p>
+<p>Identify document language.</p>
+<p>Ensure information is not communicated through colour alone.</p>
+<p>Common Errors</p>
+<div class="table-wrap"><table><tbody>
+<tr><th>Error</th><th>Impact</th><th>Remediation</th></tr>
+<tr><td>Missing alt text</td><td>Image information may be unavailable</td><td>Add appropriate alt text</td></tr>
+<tr><td>Poor colour contrast</td><td>Text may be difficult to distinguish</td><td>Adjust foreground and background colours</td></tr>
+<tr><td>Image-only scanned document</td><td>Text may not be accessible</td><td>Perform OCR and verify text</td></tr>
+<tr><td>Information conveyed only by colour</td><td>Users may miss important meaning</td><td>Add text, symbols or other visual indicators</td></tr>
+<tr><td>Missing language identification</td><td>Pronunciation may be incorrect</td><td>Set the correct language</td></tr>
+</tbody></table></div>
+<p>How to Fix</p>
+<p>Inspect all meaningful images.</p>
+<p>Identify images that need descriptions.</p>
+<p>Add accurate alternative text.</p>
+<p>Check text and background colour contrast.</p>
+<p>Perform OCR on scanned content where necessary.</p>
+<p>Check document language.</p>
+<p>Test the PDF using a screen reader.</p>
+<h2>7.3 Principle 2 – Operable</h2>
+<h3>Definition</h3>
+<p>Users must be able to navigate and interact with the document.</p>
+<p>In a PDF, this includes using keyboard controls to access links, form fields, buttons and other interactive elements.</p>
+<p>PDF Accessibility Examples</p>
+<p>Keyboard-accessible form fields.</p>
+<p>Logical tab order.</p>
+<p>Descriptive bookmarks.</p>
+<p>Navigable headings.</p>
+<p>Functional hyperlinks.</p>
+<p>Accessible form buttons.</p>
+<p>Appropriate focus behaviour.</p>
+<p>Common Errors</p>
+<div class="table-wrap"><table><tbody>
+<tr><th>Error</th><th>Impact</th><th>Remediation</th></tr>
+<tr><td>Incorrect tab order</td><td>Users navigate fields in an unexpected sequence</td><td>Correct form field tab order</td></tr>
+<tr><td>Inaccessible buttons</td><td>Keyboard users cannot operate the control</td><td>Correct button properties and actions</td></tr>
+<tr><td>Broken hyperlinks</td><td>Navigation fails</td><td>Repair the link destination</td></tr>
+<tr><td>Missing bookmarks</td><td>Long documents are harder to navigate</td><td>Add useful bookmarks</td></tr>
+<tr><td>Keyboard trap</td><td>User cannot move away from an interactive component</td><td>Correct the component&#x27;s keyboard behaviour</td></tr>
+</tbody></table></div>
+<p>How to Fix</p>
+<p>Open the PDF in Acrobat Pro.</p>
+<p>Inspect interactive form fields.</p>
+<p>Check the field tab order.</p>
+<p>Test links using the keyboard.</p>
+<p>Verify that buttons perform their intended actions.</p>
+<p>Check keyboard navigation from beginning to end.</p>
+<p>Test using assistive technology.</p>
+<h2>7.4 Principle 3 – Understandable</h2>
+<h3>Definition</h3>
+<p>Information and the operation of user interface components must be understandable.</p>
+<p>The document should use clear language, meaningful structure and predictable navigation.</p>
+<p>PDF Accessibility Examples</p>
+<p>Clear document titles.</p>
+<p>Logical heading hierarchy.</p>
+<p>Descriptive links.</p>
+<p>Meaningful form labels.</p>
+<p>Clear instructions.</p>
+<p>Correct language identification.</p>
+<p>Consistent content structure.</p>
+<p>Common Errors</p>
+<div class="table-wrap"><table><tbody>
+<tr><th>Error</th><th>Impact</th><th>Remediation</th></tr>
+<tr><td>Unclear document title</td><td>Users cannot easily identify the document</td><td>Add a meaningful title</td></tr>
+<tr><td>Incorrect heading sequence</td><td>Document structure becomes confusing</td><td>Repair heading hierarchy</td></tr>
+<tr><td>Vague link text</td><td>Destination is unclear</td><td>Replace with descriptive link text</td></tr>
+<tr><td>Missing form instructions</td><td>Users may not know what to enter</td><td>Provide clear instructions</td></tr>
+<tr><td>Incorrect language</td><td>Screen readers may pronounce text incorrectly</td><td>Set the appropriate language</td></tr>
+</tbody></table></div>
+<p>How to Fix</p>
+<p>Review the document title.</p>
+<p>Check heading hierarchy.</p>
+<p>Inspect hyperlink descriptions.</p>
+<p>Review form labels and tooltips.</p>
+<p>Check document language.</p>
+<p>Confirm that instructions are clear.</p>
+<p>Test navigation and comprehension with assistive technology.</p>
+<h2>7.5 Principle 4 – Robust</h2>
+<h3>Definition</h3>
+<p>Content must be compatible with a wide range of user agents and assistive technologies.</p>
+<p>For PDF documents, this requires an appropriate document structure and standards-based implementation.</p>
+<p>PDF Accessibility Examples</p>
+<p>Correct PDF tags.</p>
+<p>Valid structure tree.</p>
+<p>Appropriate role mapping.</p>
+<p>Correctly encoded text.</p>
+<p>Valid document language information.</p>
+<p>Properly identified figures and tables.</p>
+<p>Compatibility with supported screen readers.</p>
+<p>Common Errors</p>
+<div class="table-wrap"><table><tbody>
+<tr><th>Error</th><th>Impact</th><th>Remediation</th></tr>
+<tr><td>Invalid tag structure</td><td>Assistive technology may interpret content incorrectly</td><td>Repair the structure tree</td></tr>
+<tr><td>Incorrect role mapping</td><td>Custom tags may not be interpreted properly</td><td>Correct role mapping</td></tr>
+<tr><td>Broken Unicode text</td><td>Characters may be announced incorrectly</td><td>Correct text encoding and font mapping</td></tr>
+<tr><td>Missing structure elements</td><td>Content relationships may be lost</td><td>Add appropriate structural elements</td></tr>
+<tr><td>Incorrect PDF/UA metadata</td><td>Conformance information may be inaccurate</td><td>Correct metadata after verifying actual conformance</td></tr>
+</tbody></table></div>
+<h2>7.6 POUR Principles – Quick Reference</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Principle</th><th>Main question</th><th>PDF example</th></tr>
+<tr><td>Perceivable</td><td>Can users access the information?</td><td>Alt text, OCR, contrast</td></tr>
+<tr><td>Operable</td><td>Can users navigate and interact?</td><td>Keyboard navigation, form fields</td></tr>
+<tr><td>Understandable</td><td>Can users understand the content?</td><td>Headings, clear labels, language</td></tr>
+<tr><td>Robust</td><td>Can assistive technology interpret the content?</td><td>Valid tags and structure</td></tr>
+</tbody></table></div>
+<h2>7.7 Testing and Validation</h2>
+<p>Use a combination of:</p>
+<p>Adobe Acrobat Pro Accessibility Check.</p>
+<p>PAC validation.</p>
+<p>CommonLook inspection.</p>
+<p>axesPDF inspection.</p>
+<p>NVDA screen reader testing.</p>
+<p>JAWS screen reader testing.</p>
+<p>Keyboard-only testing.</p>
+<p>Manual content inspection.</p>
+<p>Remember that passing one automated check does not prove that all four accessibility principles have been satisfied.</p>
+<h2>7.8 Final Checklist</h2>
+<p>Information is perceivable.</p>
+<p>Interactive content is operable.</p>
+<p>Content is understandable.</p>
+<p>Structure is robust.</p>
+<p>Screen reader testing is complete.</p>
+<p>Keyboard testing is complete.</p>
+<p>Relevant accessibility requirements have been reviewed.</p><div class="pagination no-print"><a class="btn secondary" href="topic-006.html">← Previous Topic</a><a class="btn" href="topic-008.html">Next Topic →</a></div></article></div></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>

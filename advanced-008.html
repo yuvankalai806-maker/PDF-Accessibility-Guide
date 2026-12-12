@@ -1,0 +1,97 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ActualText and Alt Entries | Advanced Learning</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="top"><div class="topin"><div style="display:flex;align-items:center;gap:14px"><a class="brand" href="../index.html"><span class="brandmark">♧</span><span>PDF Accessibility<small>KNOWLEDGE HUB</small></span></a><span class="tools"><button class="iconbtn" onclick="setTheme()" aria-label="Toggle theme">◐ Theme</button></span></div><nav class="nav"><a class="" href="../knowledge-center/index.html">Knowledge Center</a><a class="" href="../toolkit.html">Toolkit</a><a class="" href="../error-library.html">Error Library</a><a class="active" href="../learning-center.html">Learning Center</a><a class="" href="../about.html">About</a></nav></div></header><main class="wrap"><article class="content" id="topicContent"><div class="crumb"><a href="../learning-center.html">Learning Center</a> / Advanced Topic 08</div><div class="eyebrow">ADVANCED LEARNING · TOPIC 08</div><h1>ActualText and Alt Entries</h1><div class="actions no-print"><button class="btn" onclick="copyTopic()">▣ Copy Content</button><button class="btn secondary" onclick="printTopic()">⎙ Print Topic</button></div><h2>102.1 Introduction</h2>
+<p>ActualText and Alt are two important entries used in tagged PDF accessibility.</p>
+<p>They provide additional text information associated with structure elements or marked content.</p>
+<p>They are useful when the displayed content does not adequately communicate the intended meaning to assistive technology.</p>
+<p>However, ActualText and Alt serve different purposes and should not be used interchangeably.</p>
+<h2>102.2 What Is ActualText?</h2>
+<p>ActualText provides replacement text for marked content or a structure element.</p>
+<p>It can be used when the actual underlying content does not represent the intended readable text correctly.</p>
+<h3>Examples include:</h3>
+<p>Special character combinations.</p>
+<p>Complex symbols.</p>
+<p>Content that needs a corrected textual representation.</p>
+<p>Certain mathematical or symbolic expressions.</p>
+<p>Text represented through unusual glyph sequences.</p>
+<h2>102.3 What Is Alt?</h2>
+<p>Alt is an alternative description associated with a structure element.</p>
+<p>It is commonly used to provide an accessible description of a figure or other content whose meaning cannot be understood from the underlying text alone.</p>
+<p>For example, a meaningful chart may need an alternative description explaining what it communicates.</p>
+<h2>102.4 Difference Between ActualText and Alt</h2>
+<div class="table-wrap"><table><tbody>
+<tr><th>Feature</th><th>ActualText</th><th>Alt</th></tr>
+<tr><td>Purpose</td><td>Supplies replacement text</td><td>Supplies an alternative description</td></tr>
+<tr><td>Common use</td><td>Correct text representation</td><td>Description of meaningful content</td></tr>
+<tr><td>Example</td><td>Replacing unusual glyph content with readable text</td><td>Describing a chart or figure</td></tr>
+<tr><td>Main consideration</td><td>Preserve the intended textual content</td><td>Communicate the purpose and meaning</td></tr>
+</tbody></table></div>
+<h2>102.5 ActualText Example</h2>
+<p>Simplified marked-content example:</p>
+<p>/Span &lt;&lt; /ActualText (Accessible replacement text) &gt;&gt; BDC</p>
+<p>...</p>
+<p>EMC</p>
+<p>This illustrates an ActualText property associated with marked content.</p>
+<p>The replacement text should accurately represent the intended content. It must not omit or change essential meaning.</p>
+<h2>102.6 Alt Entry Example</h2>
+<p>A simplified structure element may contain an alternative description:</p>
+<p>&lt;&lt;</p>
+<p>/Type /StructElem</p>
+<p>/S /Figure</p>
+<p>/Alt (Diagram showing the document workflow)</p>
+<p>&gt;&gt;</p>
+<p>This illustrates a Figure structure element with an alternative description.</p>
+<h2>102.7 When to Use ActualText</h2>
+<p>Consider ActualText when:</p>
+<p>The underlying character sequence is not readable as intended.</p>
+<p>Special glyphs need a more accurate text representation.</p>
+<p>A text sequence has an unusual visual encoding.</p>
+<p>The intended textual output differs from the extracted character sequence.</p>
+<p>Do not use ActualText as a shortcut to conceal an incorrectly tagged document.</p>
+<h2>102.8 When to Use Alt</h2>
+<p>Use Alt when a meaningful non-text element needs an accessible description.</p>
+<h3>Examples:</h3>
+<p>Informative charts.</p>
+<p>Meaningful diagrams.</p>
+<p>Images that communicate information.</p>
+<p>Figures requiring a concise explanation.</p>
+<p>Decorative images generally should not receive unnecessary descriptions that add noise.</p>
+<h2>102.9 ActualText and Mathematical Equations</h2>
+<p>Mathematical equations can contain complex symbols, operators, superscripts, subscripts, and relationships.</p>
+<p>A simple text replacement may not preserve the full mathematical meaning.</p>
+<p>Where necessary, provide a carefully prepared accessible representation and test how it is announced by the target assistive technologies.</p>
+<h2>102.10 Common Errors</h2>
+<p>Missing alternative descriptions.</p>
+<p>Alt text that only says &quot;image&quot; or &quot;picture&quot;.</p>
+<p>Alt text that is too long or unrelated.</p>
+<p>ActualText that changes the original meaning.</p>
+<p>ActualText used to replace entire sections unnecessarily.</p>
+<p>Duplicate or conflicting descriptions.</p>
+<p>Meaningful content treated as decorative.</p>
+<p>Incorrectly assigned alternative text on a structure element.</p>
+<h2>102.11 Step-by-Step Correction</h2>
+<p>Identify the figure, symbol, or text sequence.</p>
+<p>Determine what information the user needs.</p>
+<p>Decide whether ActualText or Alt is appropriate.</p>
+<p>Prepare an accurate replacement or description.</p>
+<p>Apply it using an appropriate PDF remediation tool or workflow.</p>
+<p>Inspect the structure element.</p>
+<p>Check for conflicting text alternatives.</p>
+<p>Run PDF accessibility validation.</p>
+<p>Test with NVDA or JAWS.</p>
+<p>Confirm that the announcement communicates the intended meaning.</p>
+<h2>102.12 Practical Example</h2>
+<p>Visual content: A chart comparing annual sales.</p>
+<p>Weak alternative description:</p>
+<p>Chart</p>
+<p>More useful alternative description:</p>
+<p>Bar chart comparing annual sales, showing an increase from the first year to the third year.</p>
+<p>For a complex chart, a concise alternative description may need to be supplemented by detailed information in the surrounding document.</p>
+<h2>102.13 Quality Assurance Checklist</h2>
+<p>ActualText accurately represents intended text.</p>
+<p>Alt describes meaningful non-text content.</p>
+<p>Decorative content is not unnecessarily described.</p>
+<p>Descriptions are relevant and concise.</p>
+<p>No important information is omitted.</p>
+<p>No conflicting descriptions are present.</p>
+<p>Screen reader announcements are tested.</p>
+<p>PDF validation is completed.</p>
+<div class="pagination no-print"><a class="btn secondary" href="advanced-007.html">← Previous</a><a class="btn" href="advanced-009.html">Next →</a></div></article></main><footer class="footer">PDF Accessibility Knowledge Hub · Created by Kalaivanan S.</footer><script src="../assets/app.js"></script></body></html>
